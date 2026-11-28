@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mira el mundo con ojos de animal, en directo · Zoolens</title>
-<meta name="description" content="Mira con ojos de animal: arrastra la línea y ve una foto como un perro, gato o abeja, en directo con la cámara del iPhone. Muy pronto.">
+<meta name="description" content="Mira con ojos de animal: arrastra la línea y ve una foto como un perro, gato o abeja, en directo con la cámara del móvil. Para iPhone y Android.">
 <link rel="canonical" href="https://xaviheras.github.io/zoolens/es/">
 <link rel="alternate" hreflang="en" href="https://xaviheras.github.io/zoolens/">
 <link rel="alternate" hreflang="es" href="https://xaviheras.github.io/zoolens/es/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Zoolens">
 <meta property="og:title" content="Mira el mundo con ojos de animal, en directo · Zoolens">
-<meta property="og:description" content="Mira con ojos de animal: arrastra la línea y ve una foto como un perro, gato o abeja, en directo con la cámara del iPhone. Muy pronto.">
+<meta property="og:description" content="Mira con ojos de animal: arrastra la línea y ve una foto como un perro, gato o abeja, en directo con la cámara del móvil. Para iPhone y Android.">
 <meta property="og:url" content="https://xaviheras.github.io/zoolens/es/">
 <meta property="og:image" content="https://xaviheras.github.io/zoolens/og/home-es.jpg">
 <meta property="og:image:width" content="1200">
@@ -77,7 +77,7 @@ p{margin:0 0 1rem}
 .lyr{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .lyr.plain{clip-path:inset(0 calc(100% - var(--x) * 1%) 0 0)}
 .lyr>*,.lyr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% var(--oy);-webkit-user-drag:none}
-.lyr .mirror{transform:scaleX(-1)}
+.lyr .mirror{transform:scaleX(-1);transform-origin:50% 50%}
 .lyr.in{opacity:0}
 .lyr.fade{transition:opacity var(--fade,280ms) ease-out}
 .ctl{position:absolute;z-index:4}
@@ -255,6 +255,11 @@ details li{padding:.5rem 0;border-top:1px solid var(--line)}
 .article{max-width:44rem}
 .q{padding:2rem 0 1rem}
 .q h2{margin-top:0}
+.srcs details{border-top:1px solid var(--line);margin-top:1rem}
+.srcs summary{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;font-size:1rem;font-weight:700;color:var(--sec);cursor:pointer;list-style:none}
+.srcs summary::-webkit-details-marker{display:none}
+.srcs summary::before{content:'+';display:inline-block;width:1rem;text-align:center}
+.srcs details[open] summary::before{content:'–'}
 .sources{font-size:1rem;color:var(--sec);padding-left:1.5rem}
 .sources li{margin-bottom:.5rem}
 .byline{font-size:1rem;color:var(--sec)}
@@ -353,7 +358,9 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 .ws-fields .ln{min-width:32mm}
 .ws-boxes div{min-height:55mm}
 .ws-ans{break-before:page;border:0;margin:0;padding:0}
-}</style>
+}
+.stores{display:flex;flex-wrap:wrap;gap:.75rem;margin:.75rem 0 1rem}
+.news{font-weight:800;margin:1.25rem 0 .25rem}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://xaviheras.github.io/zoolens/es/#website","name":"Zoolens","url":"https://xaviheras.github.io/zoolens/es/","inLanguage":"es","publisher":{"@id":"https://xaviheras.github.io/zoolens/#maker"}},{"@type":"Person","@id":"https://xaviheras.github.io/zoolens/#maker","name":"Xavi Heras","url":"https://xaviheras.github.io/zoolens/"}]}</script>
 <script type="application/json" id="zl">{"lang":"es","img":"../img/","assets":"../assets/","t":{"working":"Procesando, en esta pestaña…","done":"Hecho. Nada ha salido de esta pestaña.","camOn":"Cámara encendida. La imagen se queda en esta pestaña; no se graba ni se envía nada.","camBlocked":"La cámara está bloqueada. Puedes usar una foto.","noCam":"Este navegador no puede usar la cámara aquí. Puedes usar una foto.","heic":"Este navegador no puede abrir fotos HEIC. Prueba con un JPEG o un PNG.","badFile":"Ese archivo no es una imagen que este navegador pueda abrir. Prueba con un JPEG o un PNG.","camPaused":"Cámara parada para ahorrar batería.","camRestart":"Volver a encenderla","premiumNote":"El camarón mantis es Premium, así que aquí es una imagen fija. Con tu propia imagen puedes probar Perro, Gato y Abeja.","stays":"Tu imagen se queda en esta pestaña del navegador. No se graba ni se envía nada.","dogStill":"Los perros se fijan en el movimiento: en la app, lo que se mueve se ve nítido; en una foto fija nada se mueve, así que la vista sale algo más apagada y suave.","blurNote":"El desenfoque está exagerado para que se note en pantalla.","likeItNone":"¿Te gusta? La app lo hace en directo, con 35 animales más.","likeIt":"¿Te gusta? La app lo hace en directo, con 35 animales más. Avísame cuando salga","yourPhoto":"Tu foto, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourCam":"Tu cámara, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourEyes":"Tus ojos","markLine":"Zoolens · una simulación","shareText":"Visto con ojos de animal con Zoolens","camWhy":"Para ver tu cámara como podría verla %s, el navegador te pedirá la cámara. La imagen se queda en esta pestaña. No se graba ni se envía nada.","months":["Recién nacido","1 mes","2 meses","3 meses","4 meses","5 meses","6 meses","7 meses","8 meses","9 meses","10 meses","11 meses","12 meses"]},"eyes":{"dog":{"name":"Perro","who":"un perro","scene":"dog","lab":"Perro \u003cspan class=\"free\">Gratis\u003c/span>","cap":"\u003cb>Perro\u003c/b> · El rojo y el verde se parecen; los azules y amarillos se mantienen.","aria":"Compara tus ojos con los de un perro","vt":"%d % vista de perro","vis":"Visión de perro","file":"zoolens-vision-de-perro.jpg","premium":false,"alt":"A la derecha, la misma foto con el efecto Perro de Zoolens: la pelota roja se acerca al color de la hierba."},"cat":{"name":"Gato","who":"un gato","scene":"dog","lab":"Gato \u003cspan class=\"free\">Gratis\u003c/span>","cap":"\u003cb>Gato\u003c/b> · También confunde el rojo y el verde, con menos detalle y colores más apagados.","aria":"Compara tus ojos con los de un gato","vt":"%d % vista de gato","vis":"Visión de gato","file":"zoolens-vision-de-gato.jpg","premium":false,"alt":"A la derecha, la misma foto con el efecto Gato: menos detalle, colores más apagados y la pelota roja cerca del color de la hierba."},"bee":{"name":"Abeja","who":"una abeja","scene":"flowers","lab":"Abeja \u003cspan class=\"free\">Gratis\u003c/span>","cap":"\u003cb>Abeja\u003c/b> · Colores falsos en un panal de facetas: los verdes se vuelven rojizos y el rojo casi desaparece.","aria":"Compara tus ojos con los de una abeja","vt":"%d % vista de abeja","vis":"Visión de abeja","file":"zoolens-vision-de-abeja.jpg","premium":false,"alt":"A la derecha, la misma foto con el efecto Abeja: un panal borroso de facetas en colores falsos."},"mantis":{"name":"Camarón mantis","who":"un camarón mantis","scene":"flowers","lab":"Camarón mantis \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Camarón mantis\u003c/b> · Colores agrupados en bandas planas y vivas. Aquí, una imagen fija; en la app, en directo. En esta web no se puede comprar nada.","aria":"Compara tus ojos con los de un camarón mantis","vt":"%d % vista de camarón mantis","vis":"Visión de camarón mantis","file":"zoolens-vision-de-camaron-mantis.jpg","premium":true,"alt":"A la derecha, la misma foto con el efecto Camarón mantis: los colores agrupados en bandas planas y vivas."}},"scenes":{"dog":{"alt":"A la izquierda, la foto como la vemos las personas: un cachorro blanco con una pelota roja sobre tréboles."},"flowers":{"alt":"A la izquierda, flores de prado como las vemos las personas: amapolas rojas, acianos azules y margaritas."},"chart":{"alt":"A la izquierda, un gráfico circular con porciones roja, verde, azul y naranja, como lo ve la mayoría."},"face":{"alt":"A la izquierda, una cara como la vemos las personas."}},"signup":"none","social":false}</script>
 <script src="../assets/site.js" defer></script>
@@ -362,14 +369,14 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 <a class="skip" href="#main">Saltar al contenido</a>
 <header class="hdr"><div class="wrap">
  <a class="brand" href="../es/" aria-label="Inicio de Zoolens"><svg class="logo-l" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#151244"/><circle cx="50" cy="50" r="36" fill="#F7F4E6"/><circle cx="50" cy="50" r="31" fill="#E7C547"/><path fill="#151244" d="M50 24 C57 36 57 64 50 76 C43 64 43 36 50 24 Z"/><circle cx="62" cy="35" r="4.5" fill="#FFFFFF"/></svg><svg class="logo-d" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#F7F4E6"/><circle cx="50" cy="50" r="46.5" fill="#151244"/><circle cx="50" cy="50" r="36" fill="#F7F4E6"/><circle cx="50" cy="50" r="31" fill="#E7C547"/><path fill="#151244" d="M50 24 C57 36 57 64 50 76 C43 64 43 36 50 24 Z"/><circle cx="62" cy="35" r="4.5" fill="#FFFFFF"/></svg><span class="word">Zoolens</span></a>
- <nav aria-label="Idioma y lista de aviso">
+ <nav aria-label="Idioma y newsletter">
   <a class="pill" href="../" hreflang="en" lang="en">English</a>
  </nav>
 </div></header>
 <main id="main">
 <div class="wrap">
 <section class="hero" aria-labelledby="h1">
- <div class="head"><h1 id="h1">Mira el mundo con ojos de animal</h1><p class="lead mob">Una app de cámara en directo para iPhone, sin cuenta. Perro, Gato, Abeja y 12 ojos humanos son gratis; sus fotos llevan una marca.</p><p class="lead desk">Zoolens convierte la cámara de tu iPhone en los ojos de un perro, de una abeja o de un camarón mantis, en directo. Arrastra la línea de la imagen para comparar.</p></div>
+ <div class="head"><h1 id="h1">Mira el mundo con ojos de animal</h1><p class="lead mob">Una app de cámara en directo para iPhone y Android, sin cuenta. Perro, Gato, Abeja y 12 ojos humanos son gratis; sus fotos llevan una marca.</p><p class="lead desk">Zoolens convierte la cámara de tu móvil en los ojos de un perro, de una abeja o de un camarón mantis, en directo. Arrastra la línea de la imagen para comparar.</p></div>
  <div class="demo" id="demo" data-demo data-sweep data-eyes="dog,cat,bee,mantis">
   <div class="split" data-split data-scene="dog" data-vt="%d % vista de perro">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../img/dog-dog-sq.avif"><source type="image/webp" srcset="../img/dog-dog-sq.webp"><img src="../img/dog-dog-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-human-p45.jpg"><source type="image/avif" srcset="../img/dog-human-sq.avif"><source type="image/webp" srcset="../img/dog-human-sq.webp"><img src="../img/dog-human-sq.jpg" width="800" height="800" alt="A la izquierda, la foto como la vemos las personas: un cachorro blanco con una pelota roja sobre tréboles. A la derecha, la misma foto con el efecto Perro de Zoolens: la pelota roja se acerca al color de la hierba." fetchpriority="high" decoding="async"></picture></div></div>
@@ -390,7 +397,9 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 <input type="file" accept="image/*" class="sr" tabindex="-1" aria-hidden="true">
  </div>
  <div class="signup" id="signup">
- <p class="status">Próximamente en el App Store, para iPhone. Muy pronto podrás apuntarte para recibir un aviso.</p>
+ <p class="status">Gratis en el App Store y en Google Play.</p>
+ <p class="stores"><a class="btn store" href="https://www.apple.com/app-store/" rel="noopener">Descárgalo en el App Store</a> <a class="btn store ghost" href="https://play.google.com/store/apps" rel="noopener">Disponible en Google Play</a></p>
+ <p class="fine">La newsletter de Zoolens abre muy pronto.</p>
 </div>
  <div class="freebox"><p><strong>Perro, Gato, Abeja y 12 ojos humanos son gratis.</strong> Otros 35 animales vienen en packs. Las fotos y vídeos gratis llevan una marca, y cada día tienes gratis una foto premium o un vídeo de 10 segundos. <a href="#prices">Qué es gratis y qué es de pago</a></p></div>
 </section>
@@ -464,7 +473,7 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 <div class="story-end"><button type="button" class="btn" data-totry><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg>Prueba Perro, Gato o Abeja con tu foto</button></div>
 </div>
 <section class="sect wrap" aria-labelledby="live-h"><div class="prose1">
- <h2 id="live-h">En directo, en tu cámara</h2><p>Apunta con tu iPhone a lo que quieras y la imagen cambia en directo. Desliza para cambiar de ojos. Haz fotos y vídeos con el efecto; se guardan en tus Fotos.</p><p>La app funciona con la cámara en directo; no edita fotos de tu fototeca. La demo de arriba te deja probar la idea con una foto.</p>
+ <h2 id="live-h">En directo, en tu cámara</h2><p>Apunta con el móvil a lo que quieras y la imagen cambia en directo. Desliza para cambiar de ojos. Haz fotos y vídeos con el efecto; se guardan en tu móvil.</p><p>La app funciona con la cámara en directo; no edita fotos de tu fototeca. La demo de arriba te deja probar la idea con una foto.</p>
 </div></section>
 <section class="sect wrap" aria-labelledby="packs-h">
  <h2 id="packs-h">35 animales más, en 7 packs</h2><p>Los animales premium vienen en packs de cinco, o todos juntos con un plan. Son imágenes fijas hechas con los efectos de la app; en la app van en directo.</p>
@@ -489,24 +498,26 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
  <h2 id="mark-h">La marca de las fotos gratis</h2><p>Las fotos y vídeos gratis llevan una marca: el nombre de la vista arriba a la izquierda, como «Visión de perro · Zoolens · mira como un animal», y un pequeño «Zoolens» abajo a la derecha.</p><p>La marca no es diminuta: su título mide más o menos una veinteava parte del ancho de la foto, para que se lea qué vista es.</p><p>Un pack la quita para sus cinco animales. Cualquier plan la quita en todos. En la app, el botón dice «Quitar la marca con Premium».</p>
 </div></section>
 <section class="sect wrap" id="prices" aria-labelledby="prices-h">
- <h2 id="prices-h">Gratis y de pago</h2><p>Precios previstos en euros, IVA incluido. El App Store muestra el precio final de tu país antes de pagar.</p>
+ <h2 id="prices-h">Gratis y de pago</h2><p>Precios en euros, IVA incluido. El App Store y Google Play muestran el precio final de tu país antes de pagar.</p>
  <div class="plans"><div class="plan"><h3>Gratis</h3><ul><li><span class="p">Perro, Gato, Abeja</span><span class="u">y 12 ojos humanos, con la marca</span></li><li><span class="p">1 al día</span><span class="u">foto premium o vídeo de 10 segundos, con la marca</span></li></ul></div><div class="plan"><h3>Pago único</h3><ul><li><span class="p">3,99 € por pack</span><span class="u">5 animales, para siempre, sin la marca</span></li><li><span class="p">29,99 € De por vida</span><span class="u">todos los animales, también los futuros. Sin suscripción ni renovaciones.</span></li></ul></div><div class="plan"><h3>O suscripción</h3><ul><li><span class="p">19,99 € al año</span><span class="u">7 días gratis, luego anual. Todos los animales, sin marca.</span></li><li><span class="p">4,99 € a la semana</span><span class="u">3 días gratis, luego semanal. Todos los animales, sin marca.</span></li></ul></div></div>
  <div class="prose1" style="margin-top:1.5rem">
-  <div class="fineprint"><p>Las suscripciones se renuevan hasta que las canceles en Ajustes > tu nombre > Suscripciones. Para evitar un cobro, cancela al menos 24 horas antes de que acabe la prueba o el periodo en curso.</p><p>Antes de empezar una prueba, la app muestra la fecha del primer cobro.</p><p>Los planes nunca se abren solos: solo cuando tocas algo que los pide, como un animal bloqueado o «Quitar la marca con Premium».</p><p>Y la pantalla de planes siempre ofrece «Seguir gratis con Humano, Perro, Gato y Abeja».</p><p>¿Ya compraste algo? «Restaurar compras» lo recupera en un iPhone nuevo.</p></div>
+  <div class="fineprint"><p>Las suscripciones se renuevan hasta que las canceles: en iPhone, en Ajustes > tu nombre > Suscripciones; en Android, en Google Play > tu perfil > Pagos y suscripciones > Suscripciones. Para evitar un cobro, cancela al menos 24 horas antes de que acabe la prueba o el periodo en curso.</p><p>Antes de empezar una prueba, la app muestra la fecha del primer cobro.</p><p>Los planes nunca se abren solos: solo cuando tocas algo que los pide, como un animal bloqueado o «Quitar la marca con Premium».</p><p>Y la pantalla de planes siempre ofrece «Seguir gratis con Humano, Perro, Gato y Abeja».</p><p>¿Ya compraste algo? «Restaurar compras» lo recupera en un móvil nuevo.</p></div>
  </div>
 </section>
 <section class="sect wrap" aria-labelledby="fam-h"><div class="cols" style="align-items:start">
- <div><h2 id="fam-h">Para familias</h2><ul class="checks"><li>Sin anuncios.</li><li>Sin cuenta y sin registro en la app.</li><li>Si la cuenta de Apple de tu hijo usa «Solicitar la compra», la compra espera a que la apruebes.</li><li>La visión de bebé y las vistas de daltonismo son simulaciones, no pruebas de la vista.</li></ul></div>
- <div><h2>Solo iPhone</h2><p>Para iPhone, con iOS 17 o posterior. No hay versión para Android. La demo de esta página funciona en cualquier móvil u ordenador.</p></div>
+ <div><h2 id="fam-h">Para familias</h2><ul class="checks"><li>Sin anuncios.</li><li>Sin cuenta y sin registro en la app.</li><li>Si la cuenta de Apple de tu hijo usa «Solicitar la compra», o su cuenta de Google tiene la aprobación de compras de Family Link, la compra espera a que la apruebes.</li><li>La visión de bebé y las vistas de daltonismo son simulaciones, no pruebas de la vista.</li></ul></div>
+ <div><h2>iPhone y Android</h2><p>Para iPhone (iOS 17 o posterior) y Android. La demo de esta página funciona en cualquier móvil u ordenador.</p></div>
 </div></section>
 <section class="sect wrap" aria-labelledby="priv-h">
- <h2 id="priv-h">Tu privacidad</h2><ul class="checks"><li>Las fotos y vídeos se quedan en tu móvil, salvo que los compartas.</li><li>Sin anuncios, sin seguimiento y sin cuenta en la app.</li><li>El micrófono solo sirve para el sonido de tus vídeos. La app lo pide la primera vez que grabas; si dices que no, los vídeos salen sin sonido.</li><li>Esta web no usa cookies ni analítica. La demo funciona dentro de esta pestaña del navegador y nunca sube tu imagen.</li></ul>
+ <h2 id="priv-h">Tu privacidad</h2><ul class="checks"><li>Las fotos y vídeos se quedan en tu móvil, salvo que los compartas.</li><li>Sin anuncios, sin seguimiento y sin cuenta en la app.</li><li>El micrófono solo sirve para el sonido de tus vídeos. La app lo pide la primera vez que grabas; si dices que no, los vídeos salen sin sonido.</li><li>La demo de esta web funciona dentro de esta pestaña del navegador y nunca sube tu imagen.</li></ul>
  <p style="margin-top:1rem"><a href="../privacy/#es">Lee la política de privacidad completa</a></p>
 </section>
 <section class="sect wrap" aria-labelledby="close-h"><div class="closing">
- <h2 id="close-h">Avísame cuando salga</h2>
+ <h2 id="close-h">Consigue Zoolens</h2>
  <div class="signup">
- <p class="status">Próximamente en el App Store, para iPhone. Muy pronto podrás apuntarte para recibir un aviso.</p>
+ <p class="status">Gratis en el App Store y en Google Play.</p>
+ <p class="stores"><a class="btn store" href="https://www.apple.com/app-store/" rel="noopener">Descárgalo en el App Store</a> <a class="btn store ghost" href="https://play.google.com/store/apps" rel="noopener">Disponible en Google Play</a></p>
+ <p class="fine">La newsletter de Zoolens abre muy pronto.</p>
 </div>
  <div class="freebox"><p><strong>Perro, Gato, Abeja y 12 ojos humanos son gratis.</strong> Otros 35 animales vienen en packs. Las fotos y vídeos gratis llevan una marca, y cada día tienes gratis una foto premium o un vídeo de 10 segundos. <a href="#prices">Qué es gratis y qué es de pago</a></p></div>
 </div></section>
@@ -516,7 +527,7 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
   <div><h2>Aprende</h2><ul><li><a href="../es/como-ven-los-perros/">Cómo ven los perros</a></li><li><a href="../es/como-ven-los-gatos/">Cómo ven los gatos</a></li><li><a href="../es/como-ven-las-abejas/">Cómo ven las abejas</a></li><li><a href="../es/simulador-daltonismo/">Simulador de daltonismo</a></li><li><a href="../es/como-ve-un-bebe/">Cómo ve un bebé</a></li><li><a href="../es/como-ven-los-peces/">Cómo ven los peces</a></li><li><a href="../es/como-ven-los-pajaros/">Cómo ven los pájaros</a></li><li><a href="../es/como-ven-los-animales/">Cómo ven los animales</a></li></ul></div>
   <div><h2>Zoolens</h2><ul><li><a href="../es/para-docentes/">Para docentes</a></li><li><a href="../es/prensa/">Prensa</a></li><li><a href="../es/soporte/">Soporte</a></li><li><a href="../privacy/#es">Privacidad</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Condiciones (licencia estándar de Apple)</a></li></ul></div>
  </div>
- <p>Sin cookies. Sin analítica. La demo nunca sube tu imagen. Los efectos son simulaciones basadas en estudios de visión, no mediciones.</p>
+ <p>La demo nunca sube tu imagen. Los efectos son simulaciones basadas en estudios de visión, no mediciones.</p>
  <p>Hecho por Xavi Heras, el desarrollador de Zoolens. Fotos: Sushil Basnet y Fran Taylor en Unsplash.</p>
 </div></footer>
 </body>
