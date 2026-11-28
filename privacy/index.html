@@ -48,7 +48,7 @@ a{color:var(--link);text-underline-offset:.18em}
 h1,h2,h3{hyphens:auto;-webkit-hyphens:auto}
 .chip{max-width:100%;flex-wrap:wrap}
 .hdr.tight .word{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.brand{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;font:800 1.25rem/1 var(--display);color:var(--text);text-decoration:none;margin-right:auto}
+.brand{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;min-width:2.75rem;font:800 1.25rem/1 var(--display);color:var(--text);text-decoration:none;margin-right:auto}
 .brand svg{width:1.75rem;height:1.75rem;flex:none}
 .brand .logo-d{display:none}
 @media (prefers-color-scheme:dark){.brand .logo-l{display:none}.brand .logo-d{display:block}}
@@ -252,11 +252,13 @@ details li{padding:.5rem 0;border-top:1px solid var(--line)}
 .article{max-width:44rem}
 .q{padding:2rem 0 1rem}
 .q h2{margin-top:0}
-.srcs details{border-top:1px solid var(--line);margin-top:1rem}
-.srcs summary{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;font-size:1rem;font-weight:700;color:var(--sec);cursor:pointer;list-style:none}
+.srcs details{margin-top:1rem;padding:0}
+.srcs summary{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 1rem;font-size:1rem;font-weight:700;color:var(--sec);cursor:pointer;list-style:none}
 .srcs summary::-webkit-details-marker{display:none}
 .srcs summary::before{content:'+';display:inline-block;width:1rem;text-align:center}
 .srcs details[open] summary::before{content:'–'}
+.srcs .sources{font-size:.8125rem;line-height:1.5;margin:0;padding:0 1rem 1rem 2.25rem}
+.srcs .sources li{margin-bottom:.375rem;padding:0;border:0}
 .sources{font-size:1rem;color:var(--sec);padding-left:1.5rem}
 .sources li{margin-bottom:.5rem}
 .byline{font-size:1rem;color:var(--sec)}
@@ -356,8 +358,14 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 .ws-boxes div{min-height:55mm}
 .ws-ans{break-before:page;border:0;margin:0;padding:0}
 }
-.stores{display:flex;flex-wrap:wrap;gap:.75rem;margin:.75rem 0 1rem}
-.news{font-weight:800;margin:1.25rem 0 .25rem}</style>
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:.75rem 0 1rem}
+.stores a{display:inline-flex;min-height:2.75rem;align-items:center}
+.stores img{display:block;height:40px;width:auto}
+.foot-stores{margin:0 0 1.5rem}
+.newsletter{background:var(--card);border-top:1px solid var(--line);padding:2.5rem 0 2.75rem;margin-top:3rem}
+.newsletter h2{margin:0 0 .5rem}
+.newsletter .field{max-width:34rem}
+.newsletter label{display:block;font-weight:700;margin:1rem 0 .375rem}</style>
 </head>
 <body>
 <a class="skip" href="#en">Skip to the text · <span lang="es">Saltar al texto</span></a>
@@ -421,7 +429,23 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
  <p>Preguntas sobre privacidad: <a href="mailto:xaviherasguerrero@gmail.com">xaviherasguerrero@gmail.com</a></p>
 </section>
 </div></main>
+<section class="newsletter" id="newsletter" aria-labelledby="email-25-h" data-signup><div class="wrap">
+ <h2 id="email-25-h">The Zoolens newsletter</h2>
+ <p>New animals, tips and the science behind them, about once a month. Unsubscribe any time.</p>
+ <form action="#" method="post" novalidate>
+  <label for="email-25">Your email</label>
+  <div class="field"><input id="email-25" type="email" name="email" autocomplete="email" inputmode="email" required spellcheck="false" autocapitalize="off" aria-describedby="email-25-err email-25-how"><button class="btn" type="submit">Subscribe</button></div>
+  <p class="err" id="email-25-err" data-err role="alert" hidden>Please enter an email address, like name@example.com.</p>
+  <p class="fine" id="email-25-how">We only use your email to send you the newsletter. <a href="../privacy/#newsletter">How we handle your email</a></p>
+ </form>
+ <div class="done" data-done tabindex="-1" role="status" hidden>
+  <p><strong>Almost done:</strong> check your inbox and confirm with the link we just emailed to <span data-addr></span>.</p>
+  <p class="fine">Nothing after a few minutes? Look in your spam folder.</p>
+  <button type="button" class="linkbtn" data-again>Use another address</button>
+ </div>
+</div></section>
 <footer lang="en"><div class="wrap">
+ <p class="stores foot-stores"><a href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a> <a href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a></p>
  <div class="cols3 two">
   <div><h2>Learn</h2><ul><li><a href="../how-dogs-see/">How dogs see</a></li><li><a href="../how-cats-see/">How cats see</a></li><li><a href="../how-bees-see/">How bees see</a></li><li><a href="../color-blind-simulator/">Colour-blind simulator</a></li><li><a href="../how-babies-see/">How babies see</a></li><li><a href="../how-fish-see/">How fish see</a></li><li><a href="../how-birds-see/">How birds see</a></li><li><a href="../how-animals-see/">How animals see</a></li></ul></div>
   <div><h2>Zoolens</h2><ul><li><a href="../for-teachers/">For teachers</a></li><li><a href="../press/">Press</a></li><li><a href="../support/">Support</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms (Apple’s standard licence)</a></li></ul></div>
