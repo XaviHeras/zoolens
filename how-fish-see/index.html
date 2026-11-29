@@ -290,14 +290,7 @@ details li{padding:.5rem 0;border-top:1px solid var(--line)}
 .zoo li:first-child{border-top:0}
 .zoo .say{display:block;color:var(--sec)}
 .zoo .more{margin-top:1.5rem}
-footer{border-top:1px solid var(--line);padding:2.5rem 0 calc(2.5rem + env(safe-area-inset-bottom));color:var(--sec);font-size:1rem;margin-top:3rem}
-footer .cols3{display:grid;gap:1rem}
-@media (min-width:60rem){footer .cols3{grid-template-columns:repeat(3,1fr)}footer .cols3.two{grid-template-columns:repeat(2,1fr)}}
 .prose1{max-width:46rem}
-footer h2{font-size:1.0625rem;margin:0 0 .25rem;color:var(--text)}
-footer ul{list-style:none;padding:0;margin:0}
-footer li a{display:inline-flex;align-items:center;min-height:2.75rem;min-width:2.75rem}
-footer p{margin:.75rem 0 0}
 .prose{max-width:44rem;padding-bottom:2rem}
 .prose h2{margin-top:2.5rem}
 .prose h3{margin-top:1.5rem}
@@ -362,7 +355,7 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 .ws-ans{break-before:page;border:0;margin:0;padding:0}
 }
 .foot-stores{margin:0 0 1.5rem}
-.newsletter{background:var(--card);border-top:1px solid var(--line);padding:2.5rem 0 2.75rem;margin-top:3rem}
+.newsletter{background:var(--card);border-top:1px solid var(--line);padding:2.25rem 0 2.5rem;margin-top:3rem}
 .newsletter h2{margin:0 0 .5rem}
 .newsletter .field{max-width:34rem}
 .newsletter label{display:block;font-weight:700;margin:1rem 0 .375rem}
@@ -385,7 +378,92 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
 .getbar[hidden]{display:none}
 .getbar p{margin:0;flex:1;font-size:1rem}
 .getbar .x{min-width:2.75rem;min-height:2.75rem;border:0;background:none;font-size:1.5rem;line-height:1;color:var(--sec);cursor:pointer}
-@media (max-width:30rem){.xs-hide{display:none}}</style>
+@media (max-width:30rem){.xs-hide{display:none}}
+.sect{padding-top:2.25rem;padding-bottom:2.25rem}
+.hero{padding-bottom:2.25rem}
+@media (min-width:60rem){.sect{padding-top:3.5rem;padding-bottom:3.5rem}h2{font-size:1.625rem}h1{font-size:2.75rem}}
+.more-link{margin-top:1.25rem}
+@media (min-width:60rem){
+.sect>.prose1{max-width:none;display:grid;grid-template-columns:minmax(0,22rem) minmax(0,46rem);column-gap:4rem}
+.sect>.prose1>h2{grid-column:1;grid-row:1/span 6}
+.sect>.prose1>*:not(h2){grid-column:2}
+.trustcols{align-items:start}
+}
+.band{padding:2.5rem 0}
+@media (min-width:60rem){.band{padding:3.5rem 0}}
+.band-white{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-bottom:2.5rem}
+@media (min-width:60rem){.band-white{padding-bottom:3.5rem}}
+.band-white+.sect,.band+.sect,.band+.band{border-top:0}
+.story-intro{padding-top:2.25rem;border-top:0}
+@media (min-width:60rem){.story-intro{padding-top:3.5rem}}
+.story-intro p{margin-bottom:1rem}
+.band-dark{background:#151244;color:#F7F4E6}
+.band-dark h2,.band-dark h3{color:#F7F4E6}
+.band-dark>.wrap>p{color:#C4C2E4}
+.band-dark .plan{background:#1F1C5C;border-color:rgba(247,244,230,.18);color:#F7F4E6}
+.band-dark .plan li{border-color:rgba(247,244,230,.18)}
+.band-dark .plan .u{color:#C4C2E4}
+.band-dark .terms-line{color:#C4C2E4;margin:1rem 0 0;font-size:1rem}
+.band-dark a{color:#E7C547}
+.band-gold{background:#E7C547;color:#151244}
+.band-gold h2,.band-gold .status,.band-gold .also,.band-gold .qr p{color:#151244}
+.band-gold .also a{color:#151244}
+.band-gold .closing{background:transparent;border:0;padding:0;border-radius:0}
+.band-gold .closing h2{margin:0}
+.band-gold .status{margin:.375rem 0 0;font-weight:700}
+.band-gold .qr svg{border-radius:.5rem}
+@media (min-width:56rem){
+.band-gold .closing{display:grid;grid-template-columns:auto 1fr;column-gap:3rem;align-items:center}
+.band-gold .closing>h2{grid-column:1;grid-row:1;align-self:end}
+.band-gold .signup{display:contents}
+.band-gold .status{grid-column:1;grid-row:2;align-self:start}
+.band-gold .stores{grid-column:2;grid-row:1/3;display:flex;justify-content:flex-end;align-items:center;gap:2.5rem;margin:0}
+.band-gold .badges{flex-wrap:nowrap}
+.band-gold .qr{margin:0;gap:.75rem;padding-left:2.5rem;border-left:1px solid rgba(21,18,68,.25)}
+.band-gold .qr svg{width:84px;height:84px}
+.band-gold .qr p{max-width:8.5rem;font-size:1rem}
+}
+.band-gold+.newsletter{margin-top:0}
+@media (prefers-color-scheme:dark){.band-dark{background:#0C0A2E}.band-white{background:var(--soft)}}
+.story.cards .chapters,.plans,.ptiles{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:.875rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.5rem;margin-left:calc(-1 * var(--m));margin-right:calc(-1 * var(--m));padding-left:var(--m);padding-right:var(--m);scroll-padding:0 var(--m)}
+.ptiles{grid-auto-columns:64%;margin-top:1rem}
+.ptiles .tile{scroll-snap-align:start;margin:0}
+.ptiles .pic{aspect-ratio:1/1}
+.ptiles .pic img{width:100%;height:100%;object-fit:cover}
+.plan{scroll-snap-align:start;padding:1rem 1.125rem}
+.plan li{padding:.5rem 0}
+.plan .p{font-size:1.125rem}
+.story.cards{display:block}
+.story.cards .chapter{position:relative;scroll-snap-align:start;min-height:0;padding:0;background:var(--bg);border:1px solid var(--line);border-radius:1.25rem;overflow:hidden;display:block}
+.story.cards .chapter .still{display:block;margin:0}
+.story.cards .chapter .still .split{border-radius:0;aspect-ratio:4/3;height:auto;margin:0}
+.story.cards .chapter .txt{padding:.875rem 1rem 1.125rem}
+.story.cards .chapter h2{font-size:1.1875rem;line-height:1.25}
+.story.cards .chapter p{font-size:1rem;margin:.5rem 0 0}
+.story-end{padding:1.25rem 0 0}
+@media (min-width:60rem){
+.story.cards{display:block}
+.story.cards .chapters{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:0}
+.plans{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}
+.ptiles{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}
+}
+footer{background:#151244;color:#C4C2E4;font-size:1rem;padding:2.25rem 0 calc(1.5rem + env(safe-area-inset-bottom))}
+footer a{color:#F7F4E6}
+footer .brand{color:#F7F4E6;font-size:1.25rem}
+footer .brand .logo-l{display:none}footer .brand .logo-d{display:block}
+footer .f-top{display:grid;gap:1rem;padding-bottom:1.25rem;border-bottom:1px solid rgba(247,244,230,.18)}
+footer .f-brand p{margin:.375rem 0 0}
+footer .foot-stores{margin:0}
+footer .also{color:#C4C2E4}
+footer .f-links{display:flex;flex-wrap:wrap;column-gap:1.25rem;margin-top:1rem;align-items:center}
+footer .f-links a{display:inline-flex;align-items:center;min-height:2.75rem;min-width:2.75rem}
+footer .f-h{font-weight:800;color:#F7F4E6;width:100%}
+@media (min-width:60rem){footer .f-top{grid-template-columns:1fr auto;align-items:center}footer .f-h{width:auto;margin-right:.5rem}}
+@media (prefers-color-scheme:dark){footer{background:#0C0A2E}}
+.closing{background:#E7C547;border-color:#E7C547;color:#151244}
+.closing h2,.closing .status,.closing .also,.closing .qr p,.closing p{color:#151244}
+.closing a{color:#151244}
+.closing .freebox{background:rgba(255,255,255,.6)}</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do fish see the world?","description":"Most fish see in colour, and some, like the goldfish, also see ultraviolet. But fish eyes vary more than any other animal’s: a shark has only one kind of colour cone. Under water, red light fades first, so the deeper a fish lives, the bluer its world.","inLanguage":"en","datePublished":"2026-11-28","dateModified":"2026-11-28","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/fish-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-fish-see/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How fish see","item":"https://xaviheras.github.io/zoolens/how-fish-see/"}]}]</script>
 <script type="application/json" id="zl">{"lang":"en","img":"../img/","assets":"../assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can still use a photo.","noCam":"This browser can’t use a camera here. You can still use a photo.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{"goldfish":{"name":"Goldfish","who":"a goldfish","scene":"flowers","lab":"Goldfish \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Goldfish\u003c/b> · Extra-vivid colour and a wide, curved view; the ultraviolet part is estimated. A still here; live in the app.","aria":"Compare your eyes with a goldfish’s","vt":"%d% goldfish view","premium":true,"alt":"Right: the same photo with the Goldfish effect: extra-vivid colour."},"shark":{"name":"Shark","who":"a shark","scene":"dog","lab":"Shark \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Shark\u003c/b> · A blurry view in shades of one colour; where skin tones suggest something alive, a blue glow (an idea, not a sense). A still here; live in the app.","aria":"Compare your eyes with a shark’s","vt":"%d% shark view","premium":true,"alt":"Right: the same photo with the Shark effect: blurry and almost one colour, with a blue glow on the puppy."}},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
 <script src="../assets/site.js" defer></script>
@@ -475,16 +553,15 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
  </div>
 </div></section>
 <footer><div class="wrap">
- <div class="stores foot-stores" id="get-foot">
+ <div class="f-top">
+  <div class="f-brand"><a class="brand" href="../"><svg class="logo-l" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#151244"/><circle cx="50" cy="50" r="36" fill="#F7F4E6"/><circle cx="50" cy="50" r="31" fill="#E7C547"/><path fill="#151244" d="M50 24 C57 36 57 64 50 76 C43 64 43 36 50 24 Z"/><circle cx="62" cy="35" r="4.5" fill="#FFFFFF"/></svg><svg class="logo-d" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#F7F4E6"/><circle cx="50" cy="50" r="46.5" fill="#151244"/><circle cx="50" cy="50" r="36" fill="#F7F4E6"/><circle cx="50" cy="50" r="31" fill="#E7C547"/><path fill="#151244" d="M50 24 C57 36 57 64 50 76 C43 64 43 36 50 24 Z"/><circle cx="62" cy="35" r="4.5" fill="#FFFFFF"/></svg><span class="word">Zoolens</span></a><p>See the world through animal eyes. Made by Xavi Heras.</p><p><a href="mailto:xaviherasguerrero@gmail.com">xaviherasguerrero@gmail.com</a></p></div>
+  <div class="stores foot-stores" id="get-foot">
  <p class="badges"><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a> <a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a></p>
  <p class="also also-ios">Also available on <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">Also available on <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
 </div>
- <div class="cols3 two">
-  <div><h2>Learn</h2><ul><li><a href="../how-dogs-see/">How dogs see</a></li><li><a href="../how-cats-see/">How cats see</a></li><li><a href="../how-bees-see/">How bees see</a></li><li><a href="../color-blind-simulator/">Colour-blind simulator</a></li><li><a href="../how-babies-see/">How babies see</a></li><li><a href="../how-fish-see/">How fish see</a></li><li><a href="../how-birds-see/">How birds see</a></li><li><a href="../how-animals-see/">How animals see</a></li></ul></div>
-  <div><h2>Zoolens</h2><ul><li><a href="../for-teachers/">For teachers</a></li><li><a href="../press/">Press</a></li><li><a href="../support/">Support</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms (Apple’s standard licence)</a></li></ul></div>
  </div>
- <p>The demo never uploads your picture. Effects are simulations based on vision research, not measurements.</p>
- <p>Made by Xavi Heras, the developer of Zoolens. Photos: Sushil Basnet and Fran Taylor on Unsplash.</p>
+ <nav class="f-links" aria-label="Learn"><span class="f-h">Learn</span> <a href="../how-dogs-see/">How dogs see</a> <a href="../how-cats-see/">How cats see</a> <a href="../how-bees-see/">How bees see</a> <a href="../color-blind-simulator/">Colour-blind simulator</a> <a href="../how-babies-see/">How babies see</a> <a href="../how-fish-see/">How fish see</a> <a href="../how-birds-see/">How birds see</a> <a href="../how-animals-see/">How animals see</a></nav>
+ <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span> <a href="../for-teachers/">For teachers</a> <a href="../press/">Press</a> <a href="../support/">Support</a> <a href="../privacy/">Privacy</a> <a href="../terms/">Terms of use</a></nav>
 </div></footer>
 <div class="getbar" data-getbar hidden><p><strong>Zoolens</strong> · Free</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Close">×</button></div>
 <script>(function(){var d=document,r=d.documentElement,os=/os-ios/.test(r.className)?'ios':/os-android/.test(r.className)?'android':'';

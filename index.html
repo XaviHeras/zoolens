@@ -290,14 +290,7 @@ details li{padding:.5rem 0;border-top:1px solid var(--line)}
 .zoo li:first-child{border-top:0}
 .zoo .say{display:block;color:var(--sec)}
 .zoo .more{margin-top:1.5rem}
-footer{border-top:1px solid var(--line);padding:2.5rem 0 calc(2.5rem + env(safe-area-inset-bottom));color:var(--sec);font-size:1rem;margin-top:3rem}
-footer .cols3{display:grid;gap:1rem}
-@media (min-width:60rem){footer .cols3{grid-template-columns:repeat(3,1fr)}footer .cols3.two{grid-template-columns:repeat(2,1fr)}}
 .prose1{max-width:46rem}
-footer h2{font-size:1.0625rem;margin:0 0 .25rem;color:var(--text)}
-footer ul{list-style:none;padding:0;margin:0}
-footer li a{display:inline-flex;align-items:center;min-height:2.75rem;min-width:2.75rem}
-footer p{margin:.75rem 0 0}
 .prose{max-width:44rem;padding-bottom:2rem}
 .prose h2{margin-top:2.5rem}
 .prose h3{margin-top:1.5rem}
@@ -362,7 +355,7 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 .ws-ans{break-before:page;border:0;margin:0;padding:0}
 }
 .foot-stores{margin:0 0 1.5rem}
-.newsletter{background:var(--card);border-top:1px solid var(--line);padding:2.5rem 0 2.75rem;margin-top:3rem}
+.newsletter{background:var(--card);border-top:1px solid var(--line);padding:2.25rem 0 2.5rem;margin-top:3rem}
 .newsletter h2{margin:0 0 .5rem}
 .newsletter .field{max-width:34rem}
 .newsletter label{display:block;font-weight:700;margin:1rem 0 .375rem}
@@ -385,7 +378,92 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
 .getbar[hidden]{display:none}
 .getbar p{margin:0;flex:1;font-size:1rem}
 .getbar .x{min-width:2.75rem;min-height:2.75rem;border:0;background:none;font-size:1.5rem;line-height:1;color:var(--sec);cursor:pointer}
-@media (max-width:30rem){.xs-hide{display:none}}</style>
+@media (max-width:30rem){.xs-hide{display:none}}
+.sect{padding-top:2.25rem;padding-bottom:2.25rem}
+.hero{padding-bottom:2.25rem}
+@media (min-width:60rem){.sect{padding-top:3.5rem;padding-bottom:3.5rem}h2{font-size:1.625rem}h1{font-size:2.75rem}}
+.more-link{margin-top:1.25rem}
+@media (min-width:60rem){
+.sect>.prose1{max-width:none;display:grid;grid-template-columns:minmax(0,22rem) minmax(0,46rem);column-gap:4rem}
+.sect>.prose1>h2{grid-column:1;grid-row:1/span 6}
+.sect>.prose1>*:not(h2){grid-column:2}
+.trustcols{align-items:start}
+}
+.band{padding:2.5rem 0}
+@media (min-width:60rem){.band{padding:3.5rem 0}}
+.band-white{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-bottom:2.5rem}
+@media (min-width:60rem){.band-white{padding-bottom:3.5rem}}
+.band-white+.sect,.band+.sect,.band+.band{border-top:0}
+.story-intro{padding-top:2.25rem;border-top:0}
+@media (min-width:60rem){.story-intro{padding-top:3.5rem}}
+.story-intro p{margin-bottom:1rem}
+.band-dark{background:#151244;color:#F7F4E6}
+.band-dark h2,.band-dark h3{color:#F7F4E6}
+.band-dark>.wrap>p{color:#C4C2E4}
+.band-dark .plan{background:#1F1C5C;border-color:rgba(247,244,230,.18);color:#F7F4E6}
+.band-dark .plan li{border-color:rgba(247,244,230,.18)}
+.band-dark .plan .u{color:#C4C2E4}
+.band-dark .terms-line{color:#C4C2E4;margin:1rem 0 0;font-size:1rem}
+.band-dark a{color:#E7C547}
+.band-gold{background:#E7C547;color:#151244}
+.band-gold h2,.band-gold .status,.band-gold .also,.band-gold .qr p{color:#151244}
+.band-gold .also a{color:#151244}
+.band-gold .closing{background:transparent;border:0;padding:0;border-radius:0}
+.band-gold .closing h2{margin:0}
+.band-gold .status{margin:.375rem 0 0;font-weight:700}
+.band-gold .qr svg{border-radius:.5rem}
+@media (min-width:56rem){
+.band-gold .closing{display:grid;grid-template-columns:auto 1fr;column-gap:3rem;align-items:center}
+.band-gold .closing>h2{grid-column:1;grid-row:1;align-self:end}
+.band-gold .signup{display:contents}
+.band-gold .status{grid-column:1;grid-row:2;align-self:start}
+.band-gold .stores{grid-column:2;grid-row:1/3;display:flex;justify-content:flex-end;align-items:center;gap:2.5rem;margin:0}
+.band-gold .badges{flex-wrap:nowrap}
+.band-gold .qr{margin:0;gap:.75rem;padding-left:2.5rem;border-left:1px solid rgba(21,18,68,.25)}
+.band-gold .qr svg{width:84px;height:84px}
+.band-gold .qr p{max-width:8.5rem;font-size:1rem}
+}
+.band-gold+.newsletter{margin-top:0}
+@media (prefers-color-scheme:dark){.band-dark{background:#0C0A2E}.band-white{background:var(--soft)}}
+.story.cards .chapters,.plans,.ptiles{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:.875rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.5rem;margin-left:calc(-1 * var(--m));margin-right:calc(-1 * var(--m));padding-left:var(--m);padding-right:var(--m);scroll-padding:0 var(--m)}
+.ptiles{grid-auto-columns:64%;margin-top:1rem}
+.ptiles .tile{scroll-snap-align:start;margin:0}
+.ptiles .pic{aspect-ratio:1/1}
+.ptiles .pic img{width:100%;height:100%;object-fit:cover}
+.plan{scroll-snap-align:start;padding:1rem 1.125rem}
+.plan li{padding:.5rem 0}
+.plan .p{font-size:1.125rem}
+.story.cards{display:block}
+.story.cards .chapter{position:relative;scroll-snap-align:start;min-height:0;padding:0;background:var(--bg);border:1px solid var(--line);border-radius:1.25rem;overflow:hidden;display:block}
+.story.cards .chapter .still{display:block;margin:0}
+.story.cards .chapter .still .split{border-radius:0;aspect-ratio:4/3;height:auto;margin:0}
+.story.cards .chapter .txt{padding:.875rem 1rem 1.125rem}
+.story.cards .chapter h2{font-size:1.1875rem;line-height:1.25}
+.story.cards .chapter p{font-size:1rem;margin:.5rem 0 0}
+.story-end{padding:1.25rem 0 0}
+@media (min-width:60rem){
+.story.cards{display:block}
+.story.cards .chapters{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:0}
+.plans{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}
+.ptiles{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;margin-left:0;margin-right:0;padding:0}
+}
+footer{background:#151244;color:#C4C2E4;font-size:1rem;padding:2.25rem 0 calc(1.5rem + env(safe-area-inset-bottom))}
+footer a{color:#F7F4E6}
+footer .brand{color:#F7F4E6;font-size:1.25rem}
+footer .brand .logo-l{display:none}footer .brand .logo-d{display:block}
+footer .f-top{display:grid;gap:1rem;padding-bottom:1.25rem;border-bottom:1px solid rgba(247,244,230,.18)}
+footer .f-brand p{margin:.375rem 0 0}
+footer .foot-stores{margin:0}
+footer .also{color:#C4C2E4}
+footer .f-links{display:flex;flex-wrap:wrap;column-gap:1.25rem;margin-top:1rem;align-items:center}
+footer .f-links a{display:inline-flex;align-items:center;min-height:2.75rem;min-width:2.75rem}
+footer .f-h{font-weight:800;color:#F7F4E6;width:100%}
+@media (min-width:60rem){footer .f-top{grid-template-columns:1fr auto;align-items:center}footer .f-h{width:auto;margin-right:.5rem}}
+@media (prefers-color-scheme:dark){footer{background:#0C0A2E}}
+.closing{background:#E7C547;border-color:#E7C547;color:#151244}
+.closing h2,.closing .status,.closing .also,.closing .qr p,.closing p{color:#151244}
+.closing a{color:#151244}
+.closing .freebox{background:rgba(255,255,255,.6)}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://xaviheras.github.io/zoolens/#website","name":"Zoolens","url":"https://xaviheras.github.io/zoolens/","inLanguage":"en","publisher":{"@id":"https://xaviheras.github.io/zoolens/#maker"}},{"@type":"Person","@id":"https://xaviheras.github.io/zoolens/#maker","name":"Xavi Heras","url":"https://xaviheras.github.io/zoolens/"}]}</script>
 <script type="application/json" id="zl">{"lang":"en","img":"img/","assets":"assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can still use a photo.","noCam":"This browser can’t use a camera here. You can still use a photo.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{"dog":{"name":"Dog","who":"a dog","scene":"dog","lab":"Dog \u003cspan class=\"free\">Free\u003c/span>","cap":"\u003cb>Dog\u003c/b> · Reds and greens look alike; blues and yellows stay.","aria":"Compare your eyes with a dog’s","vt":"%d% dog view","vis":"Dog vision","file":"zoolens-dog-vision.jpg","premium":false,"alt":"Right: the same photo with Zoolens’s Dog effect: the red ball fades towards the colour of the grass."},"cat":{"name":"Cat","who":"a cat","scene":"dog","lab":"Cat \u003cspan class=\"free\">Free\u003c/span>","cap":"\u003cb>Cat\u003c/b> · Red and green look alike too, with softer detail and quieter colour.","aria":"Compare your eyes with a cat’s","vt":"%d% cat view","vis":"Cat vision","file":"zoolens-cat-vision.jpg","premium":false,"alt":"Right: the same photo with the Cat effect: softer detail, quieter colour, and the red ball close to the grass."},"bee":{"name":"Bee","who":"a bee","scene":"flowers","lab":"Bee \u003cspan class=\"free\">Free\u003c/span>","cap":"\u003cb>Bee\u003c/b> · False colour through a honeycomb of facets: greens turn red-orange and red almost vanishes.","aria":"Compare your eyes with a bee’s","vt":"%d% bee view","vis":"Bee vision","file":"zoolens-bee-vision.jpg","premium":false,"alt":"Right: the same photo with the Bee effect: a blurry honeycomb of facets in false colour."},"mantis":{"name":"Mantis shrimp","who":"a mantis shrimp","scene":"flowers","lab":"Mantis shrimp \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Mantis shrimp\u003c/b> · Colours sorted into bold, flat bands. A still here; live in the app. Nothing can be bought on this website.","aria":"Compare your eyes with a mantis shrimp’s","vt":"%d% mantis shrimp view","vis":"Mantis shrimp vision","file":"zoolens-mantis-shrimp-vision.jpg","premium":true,"alt":"Right: the same photo with the Mantis shrimp effect: colours snapped into bold, flat bands."}},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
 <script src="assets/site.js" defer></script>
@@ -432,13 +510,9 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
  <div class="freebox"><p><strong>Dog, Cat, Bee and the 12 human views are free</strong>, with our mark. And every day you get one premium photo or video on us. <a href="#prices">See prices</a></p></div>
 </section>
 </div>
-<section class="story-intro wrap" aria-labelledby="story-h"><h2 id="story-h">Four ways of seeing</h2><p>Scroll down: only the eyes change.</p></section>
-<div class="wrap"><div class="story" data-story>
- <div class="stage-wrap" aria-hidden="true"><div class="split static" data-split data-scene="dog">
- <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="img/dog-cat-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="img/dog-cat-p45.webp"><source media="(min-width: 960px)" srcset="img/dog-cat-p45.jpg"><source type="image/avif" srcset="img/dog-cat-sq.avif"><source type="image/webp" srcset="img/dog-cat-sq.webp"><img src="img/dog-cat-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="img/dog-human-p45.jpg"><source type="image/avif" srcset="img/dog-human-sq.avif"><source type="image/webp" srcset="img/dog-human-sq.webp"><img src="img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
- <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Cat <span class="free">Free</span></span>
- <div class="ctl line" aria-hidden="true"></div>
-</div></div>
+<div class="band-white">
+<section class="story-intro wrap" aria-labelledby="story-h"><h2 id="story-h">Four ways of seeing</h2><p>Same scene, other eyes.</p></section>
+<div class="wrap"><div class="story cards">
  <div class="chapters">
 <article class="chapter" data-eye="cat" data-scene="dog" data-lab="Cat &lt;span class=&quot;free&quot;&gt;Free&lt;/span&gt;" aria-labelledby="ch0">
   <div class="still" aria-hidden="true"><div class="split static" data-split data-scene="dog">
@@ -489,7 +563,6 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
    <div class="core"><p class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.5 12c2.5-4 5.6-6 9.5-6s7 2 9.5 6c-2.5 4-5.6 6-9.5 6s-7-2-9.5-6z"/><circle cx="12" cy="12" r="3"/><path d="m4 20 16-16"/></svg>Red-blind · <span class="free">Free</span></p>
    <h2 id="ch3">What if you couldn’t see red?</h2>
    <p>The poppies blend into the grass. It’s one of 12 human views, all free.</p></div>
-   <ul class="eyes" aria-label="The 12 human views in the app"><li><a href="how-babies-see/">Baby vision</a></li><li><a href="color-blind-simulator/">Red-blind</a></li><li><a href="color-blind-simulator/">Green-blind</a></li><li><a href="color-blind-simulator/">Blue-blind</a></li><li><a href="color-blind-simulator/">No colour</a></li><li><span>Short-sighted</span></li><li><span>Astigmatism</span></li><li><span>Human night vision</span></li><li><span>Super human</span></li><li><span>Macular degeneration</span></li><li><span>Glaucoma</span></li><li><span>Cataract (older eyes)</span></li></ul>
    <p class="sr">Meadow flowers: your eyes on the left; on the right, as someone red-blind might see them, the poppies dark and close to the green.</p>
   </div>
  </article>
@@ -497,41 +570,26 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
 </div>
 <div class="story-end"><button type="button" class="btn" data-totry><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg>Try it with your own photo</button></div>
 </div>
+</div>
 <section class="sect wrap" aria-labelledby="live-h"><div class="prose1">
  <h2 id="live-h">Point and look</h2><p>Point your phone at anything and the picture changes instantly. Swipe from one animal to the next and save photos or videos with the effect.</p><p>It works with the live camera, not with photos you already have.</p><p>Tap (i) and we’ll tell you in two lines how it sees.</p>
 </div></section>
 <section class="sect wrap" aria-labelledby="packs-h">
- <h2 id="packs-h">Not enough? There are 35 more animals</h2><p>In 7 packs of five, or all together with a plan. Here you see them as photos; in the app they’re live.</p>
- <div class="packs">
-  <figure class="feature" data-solo><div class="split" data-split data-scene="flowers" data-vt="%d% mantis shrimp view" style="--x:34">
- <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="img/flowers-mantis-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="img/flowers-mantis-p45.webp"><source media="(min-width: 960px)" srcset="img/flowers-mantis-p45.jpg"><source type="image/avif" srcset="img/flowers-mantis-sq.avif"><source type="image/webp" srcset="img/flowers-mantis-sq.webp"><img src="img/flowers-mantis-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="img/flowers-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="img/flowers-human-p45.webp"><source media="(min-width: 960px)" srcset="img/flowers-human-p45.jpg"><source type="image/avif" srcset="img/flowers-human-sq.avif"><source type="image/webp" srcset="img/flowers-human-sq.webp"><img src="img/flowers-human-sq.jpg" width="800" height="800" alt="Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies. Right: the same photo with the Mantis shrimp effect: colours snapped into bold, flat bands." loading="lazy" decoding="async"></picture></div></div>
- <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Mantis shrimp <span class="prem">Premium</span></span>
- <div class="ctl line" aria-hidden="true"></div>
- <div class="ctl handle" data-handle role="slider" tabindex="0" aria-label="Compare your eyes with a mantis shrimp’s" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" aria-valuetext="60% mantis shrimp view"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16c3.2-5.2 7.4-7.8 12.5-7.8S25.3 10.8 28.5 16c-3.2 5.2-7.4 7.8-12.5 7.8S6.7 21.2 3.5 16z"/><circle cx="16" cy="16" r="4.2" fill="currentColor" stroke="none"/><path d="M1.5 9.5 0 16l1.5 6.5M30.5 9.5 32 16l-1.5 6.5" stroke-width="1.6"/></svg></div>
-</div><figcaption class="cap"><b>Mantis shrimp</b> · Sea pack. Twelve colour channels, turned into bold bands.</figcaption></figure>
-  <div class="more">
-   <div class="tiles one"><figure class="tile"><div class="pic"><picture><source type="image/avif" srcset="img/flowers-butterfly-tile.avif"><source type="image/webp" srcset="img/flowers-butterfly-tile.webp"><img src="img/flowers-butterfly-tile.jpg" width="600" height="600" alt="Meadow flowers through the Butterfly effect: vivid colour through a fine honeycomb of facets." loading="lazy" decoding="async"></picture><span class="tag"><span class="prem">Premium</span></span></div><figcaption><b>Butterfly</b> · Bugs pack. Vivid colour through thousands of tiny facets.</figcaption></figure></div>
-   <p style="margin-top:1.5rem"><a class="btn ghost" href="how-animals-see/">See all 35 animals</a></p>
-  </div>
- </div>
+ <h2 id="packs-h">Not enough? There are 35 more animals</h2><p>From the shark to the butterfly, each one sees the world its own way. Here as photos; in the app, live.</p>
+ <div class="ptiles"><figure class="tile"><div class="pic"><picture><source type="image/avif" srcset="img/flowers-mantis-sq.avif"><source type="image/webp" srcset="img/flowers-mantis-sq.webp"><img src="img/flowers-mantis-sq.jpg" width="800" height="800" alt="Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies. Right: the same photo with the Mantis shrimp effect: colours snapped into bold, flat bands." loading="lazy" decoding="async"></picture><span class="tag"><span class="prem">Premium</span></span></div><figcaption><b>Mantis shrimp</b> · Sea pack. Twelve colour channels, turned into bold bands.</figcaption></figure><figure class="tile"><div class="pic"><picture><source type="image/avif" srcset="img/flowers-butterfly-tile.avif"><source type="image/webp" srcset="img/flowers-butterfly-tile.webp"><img src="img/flowers-butterfly-tile.jpg" width="600" height="600" alt="Meadow flowers through the Butterfly effect: vivid colour through a fine honeycomb of facets." loading="lazy" decoding="async"></picture><span class="tag"><span class="prem">Premium</span></span></div><figcaption><b>Butterfly</b> · Bugs pack. Vivid colour through thousands of tiny facets.</figcaption></figure><figure class="tile"><div class="pic"><picture><source type="image/avif" srcset="img/dog-shark-sq.avif"><source type="image/webp" srcset="img/dog-shark-sq.webp"><img src="img/dog-shark-sq.jpg" width="800" height="800" alt="Left: the photo as people see it, a white puppy holding a red ball on clover. Right: the same photo with the Shark effect: blurry and almost one colour, with a blue glow on the puppy." loading="lazy" decoding="async"></picture><span class="tag"><span class="prem">Premium</span></span></div><figcaption><b>Shark</b> · Sea pack. A blurry grey-green world.</figcaption></figure><figure class="tile"><div class="pic"><picture><source type="image/avif" srcset="img/flowers-parrot-sq.avif"><source type="image/webp" srcset="img/flowers-parrot-sq.webp"><img src="img/flowers-parrot-sq.jpg" width="800" height="800" alt="Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies. Right: the same photo with the Parrot effect: vivid colour with a violet glow." loading="lazy" decoding="async"></picture><span class="tag"><span class="prem">Premium</span></span></div><figcaption><b>Parrot</b> · Birds pack. Four kinds of colour cones; you have three.</figcaption></figure></div>
+ <p class="more-link"><a class="btn ghost" href="how-animals-see/">See all 35 animals</a></p>
 </section>
-<section class="sect wrap" id="prices" aria-labelledby="prices-h">
- <h2 id="prices-h">What’s free and what isn’t</h2><p>Prices in euros, VAT included. The store shows the final price for your country before you pay.</p>
+<section class="band band-dark" id="prices" aria-labelledby="prices-h"><div class="wrap">
+ <h2 id="prices-h">Plans</h2><p>Prices in euros, VAT included. The store shows the final price for your country before you pay.</p>
  <div class="plans"><div class="plan"><h3>Free</h3><ul><li><span class="p">Dog, Cat, Bee</span><span class="u">and 12 human views, with the mark</span></li><li><span class="p">1 a day</span><span class="u">a premium photo or a 10-second video, with the mark</span></li></ul></div><div class="plan"><h3>Buy once</h3><ul><li><span class="p">€3.99 a pack</span><span class="u">5 animals, yours to keep, no mark</span></li><li><span class="p">€29.99 lifetime</span><span class="u">every animal, including the ones still to come. Pay once.</span></li></ul></div><div class="plan"><h3>Or subscribe</h3><ul><li><span class="p">€19.99 a year</span><span class="u">7 days free, then it renews every year. Everything, no mark.</span></li><li><span class="p">€4.99 a week</span><span class="u">3 days free, then it renews every week. Everything, no mark.</span></li></ul></div></div>
- <div class="prose1" style="margin-top:1.5rem">
-  <h3>Free photos carry our mark</h3><p>Top left it says which view it is, like ‘Dog vision · Zoolens · see like an animal’, and bottom right there’s a small ‘Zoolens’. A pack removes it for its five animals; any plan, for all of them.</p>
-  <div class="fineprint"><p>Subscriptions renew automatically until you cancel. To avoid a charge, cancel at least 24 hours before the trial or the current period ends. On iPhone: Settings > your name > Subscriptions. On Android: Google Play > your profile > Payments & subscriptions > Subscriptions.</p><p>Before you start a trial, the app tells you the date of the first charge.</p><p>The plans only open when you tap something that asks for them, like a locked animal. And you can always keep using Human, Dog, Cat and Bee for free.</p><p>New phone? ‘Restore purchases’ brings back what you’ve already paid for.</p></div>
- </div>
-</section>
-<section class="sect wrap" aria-labelledby="fam-h"><div class="cols" style="align-items:start">
- <div><h2 id="fam-h">If your kids use it</h2><ul class="checks"><li>No ads and no account.</li><li>If you’ve turned on Ask to Buy (Apple) or purchase approvals in Family Link (Google), any purchase waits for your yes.</li><li>Baby vision and the colour-blind views are simulations, not eye tests.</li></ul></div>
- <div><h2>iPhone and Android</h2><p>For iPhone (iOS 17 or later) and Android. The demo on this page works on any phone or computer.</p></div>
+ <p class="terms-line">Subscriptions renew automatically and you can cancel any time from your store. <a href="terms/">Terms of use</a></p>
 </div></section>
-<section class="sect wrap" aria-labelledby="priv-h">
- <h2 id="priv-h">Your photos are yours</h2><ul class="checks"><li>They stay on your phone unless you share them.</li><li>No ads, no tracking and no account.</li><li>The microphone is only used for sound in your videos. If you don’t allow it, videos record without sound.</li><li>The demo on this website never uploads your picture anywhere.</li></ul>
- <p style="margin-top:1rem"><a href="privacy/">Read the privacy policy</a></p>
-</section>
-<section class="sect wrap" aria-labelledby="close-h"><div class="closing">
+<section class="sect wrap" aria-labelledby="fam-h"><div class="cols trustcols">
+ <div><h2 id="fam-h">If your kids use it</h2><ul class="checks"><li>No ads and no account.</li><li>If you’ve turned on Ask to Buy (Apple) or purchase approvals in Family Link (Google), any purchase waits for your yes.</li><li>Baby vision and the colour-blind views are simulations, not eye tests.</li></ul></div>
+ <div><h2 id="priv-h">Your photos are yours</h2><ul class="checks"><li>They stay on your phone unless you share them.</li><li>No ads, no tracking and no account.</li><li>The microphone is only used for sound in your videos. If you don’t allow it, videos record without sound.</li><li>The demo on this website never uploads your picture anywhere.</li></ul>
+ <p class="more-link"><a href="privacy/">Read the privacy policy</a></p></div>
+</div></section>
+<section class="band band-gold" aria-labelledby="close-h"><div class="wrap"><div class="closing">
  <h2 id="close-h">Want to try it on your phone?</h2>
  <div class="signup">
  <p class="status">Free on the App Store and Google Play.</p>
@@ -540,8 +598,7 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
  <p class="also also-ios">Also available on <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">Also available on <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
 </div>
 </div>
-</div></section>
-<div class="wrap"><p class="fine pagenote">These are simulations based on vision science. Ultraviolet, heat and the electric sense are estimated or imagined, and some effects are exaggerated so they show on a screen. The human views are not a medical test: if you’re worried about your eyes, see an optician or eye doctor.</p></div>
+</div></div></section>
 </main>
 <section class="newsletter" id="newsletter" aria-labelledby="email-1-h" data-signup><div class="wrap">
  <h2 id="email-1-h">The Zoolens newsletter</h2>
@@ -559,16 +616,15 @@ html.os-ios .b-and,html.os-android .b-ios{display:none}
  </div>
 </div></section>
 <footer><div class="wrap">
- <div class="stores foot-stores" id="get-foot">
+ <div class="f-top">
+  <div class="f-brand"><a class="brand" href="./"><svg class="logo-l" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#151244"/><circle cx="50" cy="50" r="36" fill="#F7F4E6"/><circle cx="50" cy="50" r="31" fill="#E7C547"/><path fill="#151244" d="M50 24 C57 36 57 64 50 76 C43 64 43 36 50 24 Z"/><circle cx="62" cy="35" r="4.5" fill="#FFFFFF"/></svg><svg class="logo-d" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#F7F4E6"/><circle cx="50" cy="50" r="46.5" fill="#151244"/><circle cx="50" cy="50" r="36" fill="#F7F4E6"/><circle cx="50" cy="50" r="31" fill="#E7C547"/><path fill="#151244" d="M50 24 C57 36 57 64 50 76 C43 64 43 36 50 24 Z"/><circle cx="62" cy="35" r="4.5" fill="#FFFFFF"/></svg><span class="word">Zoolens</span></a><p>See the world through animal eyes. Made by Xavi Heras.</p><p><a href="mailto:xaviherasguerrero@gmail.com">xaviherasguerrero@gmail.com</a></p></div>
+  <div class="stores foot-stores" id="get-foot">
  <p class="badges"><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a> <a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a></p>
  <p class="also also-ios">Also available on <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">Also available on <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
 </div>
- <div class="cols3 two">
-  <div><h2>Learn</h2><ul><li><a href="how-dogs-see/">How dogs see</a></li><li><a href="how-cats-see/">How cats see</a></li><li><a href="how-bees-see/">How bees see</a></li><li><a href="color-blind-simulator/">Colour-blind simulator</a></li><li><a href="how-babies-see/">How babies see</a></li><li><a href="how-fish-see/">How fish see</a></li><li><a href="how-birds-see/">How birds see</a></li><li><a href="how-animals-see/">How animals see</a></li></ul></div>
-  <div><h2>Zoolens</h2><ul><li><a href="for-teachers/">For teachers</a></li><li><a href="press/">Press</a></li><li><a href="support/">Support</a></li><li><a href="privacy/">Privacy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms (Apple’s standard licence)</a></li></ul></div>
  </div>
- <p>The demo never uploads your picture. Effects are simulations based on vision research, not measurements.</p>
- <p>Made by Xavi Heras, the developer of Zoolens. Photos: Sushil Basnet and Fran Taylor on Unsplash.</p>
+ <nav class="f-links" aria-label="Learn"><span class="f-h">Learn</span> <a href="how-dogs-see/">How dogs see</a> <a href="how-cats-see/">How cats see</a> <a href="how-bees-see/">How bees see</a> <a href="color-blind-simulator/">Colour-blind simulator</a> <a href="how-babies-see/">How babies see</a> <a href="how-fish-see/">How fish see</a> <a href="how-birds-see/">How birds see</a> <a href="how-animals-see/">How animals see</a></nav>
+ <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span> <a href="for-teachers/">For teachers</a> <a href="press/">Press</a> <a href="support/">Support</a> <a href="privacy/">Privacy</a> <a href="terms/">Terms of use</a></nav>
 </div></footer>
 <div class="getbar" data-getbar hidden><p><strong>Zoolens</strong> · Free</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Close">×</button></div>
 <script>(function(){var d=document,r=d.documentElement,os=/os-ios/.test(r.className)?'ios':/os-android/.test(r.className)?'android':'';
