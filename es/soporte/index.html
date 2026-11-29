@@ -463,7 +463,22 @@ footer .f-h{font-weight:800;color:#F7F4E6;width:100%}
 .closing{background:#E7C547;border-color:#E7C547;color:#151244}
 .closing h2,.closing .status,.closing .also,.closing .qr p,.closing p{color:#151244}
 .closing a{color:#151244}
-.closing .freebox{background:rgba(255,255,255,.6)}</style>
+.closing .freebox{background:rgba(255,255,255,.6)}
+@media (min-width:60rem){.story.cards .chapters{grid-template-columns:repeat(3,1fr)}}
+dialog.sheet{width:min(40rem,calc(100% - 2rem));max-height:min(85vh,44rem);padding:1.25rem 1.5rem 1.5rem;border:0;border-radius:1.25rem;background:var(--card);color:var(--text);box-shadow:0 20px 60px rgba(21,18,68,.35)}
+dialog.sheet::backdrop{background:rgba(21,18,68,.55)}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.sheet-head h2{margin:0}
+.sheet .x{min-width:2.75rem;min-height:2.75rem;border:0;background:none;font-size:1.75rem;line-height:1;color:var(--sec);cursor:pointer}
+.sheet-free{margin:.75rem 0 1rem}
+.packlist{margin:0;display:grid;gap:.75rem}
+@media (min-width:36rem){.packlist{grid-template-columns:1fr 1fr;column-gap:1.5rem}}
+.packlist dt{font-weight:800}
+.packlist dd{margin:.125rem 0 0;color:var(--sec)}
+.chips.compact{flex-wrap:nowrap}
+.chips.compact .chip{padding:0 .75rem}
+.chip .star{color:#B8930F;flex:none}
+@media (prefers-color-scheme:dark){.chip .star{color:#E7C547}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/es/"},{"@type":"ListItem","position":2,"name":"Soporte","item":"https://xaviheras.github.io/zoolens/es/soporte/"}]}</script>
 <script type="application/json" id="zl">{"lang":"es","img":"../../img/","assets":"../../assets/","t":{"working":"Procesando, en esta pestaña…","done":"Hecho. Nada ha salido de esta pestaña.","camOn":"Cámara encendida. La imagen se queda en esta pestaña; no se graba ni se envía nada.","camBlocked":"La cámara está bloqueada. Puedes usar una foto.","noCam":"Este navegador no puede usar la cámara aquí. Puedes usar una foto.","heic":"Este navegador no puede abrir fotos HEIC. Prueba con un JPEG o un PNG.","badFile":"Ese archivo no es una imagen que este navegador pueda abrir. Prueba con un JPEG o un PNG.","camPaused":"Cámara parada para ahorrar batería.","camRestart":"Volver a encenderla","premiumNote":"El camarón mantis es Premium, así que aquí es una imagen fija. Con tu propia imagen puedes probar Perro, Gato y Abeja.","stays":"Tu imagen se queda en esta pestaña del navegador. No se graba ni se envía nada.","dogStill":"Los perros se fijan en el movimiento: en la app, lo que se mueve se ve nítido; en una foto fija nada se mueve, así que la vista sale algo más apagada y suave.","blurNote":"El desenfoque está exagerado para que se note en pantalla.","likeItNone":"¿Te gusta? La app lo hace en directo, con 35 animales más.","likeIt":"¿Te gusta? La app lo hace en directo, con 35 animales más. Avísame cuando salga","yourPhoto":"Tu foto, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourCam":"Tu cámara, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourEyes":"Tus ojos","markLine":"Zoolens · una simulación","shareText":"Visto con ojos de animal con Zoolens","camWhy":"Para ver tu cámara como podría verla %s, el navegador te pedirá la cámara. La imagen se queda en esta pestaña. No se graba ni se envía nada.","months":["Recién nacido","1 mes","2 meses","3 meses","4 meses","5 meses","6 meses","7 meses","8 meses","9 meses","10 meses","11 meses","12 meses"]},"eyes":{},"scenes":{"dog":{"alt":"A la izquierda, la foto como la vemos las personas: un cachorro blanco con una pelota roja sobre tréboles."},"flowers":{"alt":"A la izquierda, flores de prado como las vemos las personas: amapolas rojas, acianos azules y margaritas."},"chart":{"alt":"A la izquierda, un gráfico circular con porciones roja, verde, azul y naranja, como lo ve la mayoría."},"face":{"alt":"A la izquierda, una cara como la vemos las personas."}},"signup":"none","social":false}</script>
 <script src="../../assets/site.js" defer></script>
@@ -505,7 +520,7 @@ footer .f-h{font-weight:800;color:#F7F4E6;width:100%}
   <label for="email-23">Tu correo</label>
   <div class="field"><input id="email-23" type="email" name="email" autocomplete="email" inputmode="email" required spellcheck="false" autocapitalize="off" aria-describedby="email-23-err email-23-how"><button class="btn" type="submit">Suscribirme</button></div>
   <p class="err" id="email-23-err" data-err role="alert" hidden>Escribe una dirección de correo, como nombre@ejemplo.com.</p>
-  <p class="fine" id="email-23-how">Solo usamos tu correo para enviarte la newsletter. <a href="../../privacy/#newsletter">Cómo tratamos tu correo</a></p>
+  <p class="fine" id="email-23-how">Solo usamos tu correo para enviarte la newsletter. <a href="../../es/privacidad/#newsletter-data">Cómo tratamos tu correo</a></p>
  </form>
  <div class="done" data-done tabindex="-1" role="status" hidden>
   <p><strong>Ya casi está:</strong> mira tu bandeja de entrada y confirma con el enlace que acabamos de enviar a <span data-addr></span>.</p>
@@ -522,7 +537,7 @@ footer .f-h{font-weight:800;color:#F7F4E6;width:100%}
 </div>
  </div>
  <nav class="f-links" aria-label="Aprende"><span class="f-h">Aprende</span> <a href="../../es/como-ven-los-perros/">Cómo ven los perros</a> <a href="../../es/como-ven-los-gatos/">Cómo ven los gatos</a> <a href="../../es/como-ven-las-abejas/">Cómo ven las abejas</a> <a href="../../es/simulador-daltonismo/">Simulador de daltonismo</a> <a href="../../es/como-ve-un-bebe/">Cómo ve un bebé</a> <a href="../../es/como-ven-los-peces/">Cómo ven los peces</a> <a href="../../es/como-ven-los-pajaros/">Cómo ven los pájaros</a> <a href="../../es/como-ven-los-animales/">Cómo ven los animales</a></nav>
- <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span> <a href="../../es/para-docentes/">Para docentes</a> <a href="../../es/prensa/">Prensa</a> <a href="../../es/soporte/">Soporte</a> <a href="../../privacy/#es">Privacidad</a> <a href="../../es/condiciones/">Condiciones de uso</a></nav>
+ <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span> <a href="../../es/para-docentes/">Para docentes</a> <a href="../../es/prensa/">Prensa</a> <a href="../../es/soporte/">Soporte</a> <a href="../../es/privacidad/">Privacidad</a> <a href="../../es/condiciones/">Condiciones de uso</a></nav>
 </div></footer>
 <div class="getbar" data-getbar hidden><p><strong>Zoolens</strong> · Gratis</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../../assets/stores/app-store-es.svg" alt="Consíguelo en el App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../../assets/stores/google-play-es.webp" alt="Disponible en Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Cerrar">×</button></div>
 <script>(function(){var d=document,r=d.documentElement,os=/os-ios/.test(r.className)?'ios':/os-android/.test(r.className)?'android':'';
@@ -533,6 +548,7 @@ if(!bar)return;var closed=false;try{closed=sessionStorage.getItem('zl-getbar')==
 var seen=0,past=false;function upd(){bar.hidden=!(past&&!seen&&!closed);}
 addEventListener('scroll',function(){var p=scrollY>innerHeight*0.9;if(p!==past){past=p;upd();}},{passive:true});
 if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){seen+=e.isIntersecting?1:-1;if(seen<0)seen=0;});upd();});d.querySelectorAll('.stores,#newsletter').forEach(function(el){io.observe(el)});}
-bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('zl-getbar','x')}catch(e){}});})();</script>
+bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('zl-getbar','x')}catch(e){}});})();
+(function(){var d=document;d.querySelectorAll('[data-dialog]').forEach(function(a){var dl=d.getElementById(a.getAttribute('data-dialog'));if(!dl||!dl.showModal)return;a.addEventListener('click',function(e){e.preventDefault();dl.showModal();});dl.addEventListener('click',function(e){if(e.target===dl||e.target.closest('[data-dialog-close]'))dl.close();});});})();</script>
 </body>
 </html>

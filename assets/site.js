@@ -273,8 +273,8 @@ $$('[data-solo] [data-split]').forEach(function (el) { new Split(el); });
 $$('[data-totry]').forEach(function (b) {
 b.addEventListener('click', function () {
 var d = demos[0]; if (!d) return;
+d.camera(b);
 d.el.scrollIntoView({ behavior: RM.matches ? 'auto' : 'smooth', block: 'start' });
-setTimeout(function () { d.openChooser(true); }, RM.matches ? 0 : 500);
 });
 });
 function pinner(box, opts) {

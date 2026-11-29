@@ -463,7 +463,22 @@ footer .f-h{font-weight:800;color:#F7F4E6;width:100%}
 .closing{background:#E7C547;border-color:#E7C547;color:#151244}
 .closing h2,.closing .status,.closing .also,.closing .qr p,.closing p{color:#151244}
 .closing a{color:#151244}
-.closing .freebox{background:rgba(255,255,255,.6)}</style>
+.closing .freebox{background:rgba(255,255,255,.6)}
+@media (min-width:60rem){.story.cards .chapters{grid-template-columns:repeat(3,1fr)}}
+dialog.sheet{width:min(40rem,calc(100% - 2rem));max-height:min(85vh,44rem);padding:1.25rem 1.5rem 1.5rem;border:0;border-radius:1.25rem;background:var(--card);color:var(--text);box-shadow:0 20px 60px rgba(21,18,68,.35)}
+dialog.sheet::backdrop{background:rgba(21,18,68,.55)}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.sheet-head h2{margin:0}
+.sheet .x{min-width:2.75rem;min-height:2.75rem;border:0;background:none;font-size:1.75rem;line-height:1;color:var(--sec);cursor:pointer}
+.sheet-free{margin:.75rem 0 1rem}
+.packlist{margin:0;display:grid;gap:.75rem}
+@media (min-width:36rem){.packlist{grid-template-columns:1fr 1fr;column-gap:1.5rem}}
+.packlist dt{font-weight:800}
+.packlist dd{margin:.125rem 0 0;color:var(--sec)}
+.chips.compact{flex-wrap:nowrap}
+.chips.compact .chip{padding:0 .75rem}
+.chip .star{color:#B8930F;flex:none}
+@media (prefers-color-scheme:dark){.chip .star{color:#E7C547}}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"Support","item":"https://xaviheras.github.io/zoolens/support/"}]}</script>
 <script type="application/json" id="zl">{"lang":"en","img":"../img/","assets":"../assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can still use a photo.","noCam":"This browser can’t use a camera here. You can still use a photo.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
 <script src="../assets/site.js" defer></script>
@@ -505,7 +520,7 @@ footer .f-h{font-weight:800;color:#F7F4E6;width:100%}
   <label for="email-10">Your email</label>
   <div class="field"><input id="email-10" type="email" name="email" autocomplete="email" inputmode="email" required spellcheck="false" autocapitalize="off" aria-describedby="email-10-err email-10-how"><button class="btn" type="submit">Subscribe</button></div>
   <p class="err" id="email-10-err" data-err role="alert" hidden>Please enter an email address, like name@example.com.</p>
-  <p class="fine" id="email-10-how">We only use your email to send you the newsletter. <a href="../privacy/#newsletter">How we handle your email</a></p>
+  <p class="fine" id="email-10-how">We only use your email to send you the newsletter. <a href="../privacy/#newsletter-data">How we handle your email</a></p>
  </form>
  <div class="done" data-done tabindex="-1" role="status" hidden>
   <p><strong>Almost done:</strong> check your inbox and confirm with the link we just emailed to <span data-addr></span>.</p>
@@ -533,6 +548,7 @@ if(!bar)return;var closed=false;try{closed=sessionStorage.getItem('zl-getbar')==
 var seen=0,past=false;function upd(){bar.hidden=!(past&&!seen&&!closed);}
 addEventListener('scroll',function(){var p=scrollY>innerHeight*0.9;if(p!==past){past=p;upd();}},{passive:true});
 if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){seen+=e.isIntersecting?1:-1;if(seen<0)seen=0;});upd();});d.querySelectorAll('.stores,#newsletter').forEach(function(el){io.observe(el)});}
-bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('zl-getbar','x')}catch(e){}});})();</script>
+bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('zl-getbar','x')}catch(e){}});})();
+(function(){var d=document;d.querySelectorAll('[data-dialog]').forEach(function(a){var dl=d.getElementById(a.getAttribute('data-dialog'));if(!dl||!dl.showModal)return;a.addEventListener('click',function(e){e.preventDefault();dl.showModal();});dl.addEventListener('click',function(e){if(e.target===dl||e.target.closest('[data-dialog-close]'))dl.close();});});})();</script>
 </body>
 </html>
