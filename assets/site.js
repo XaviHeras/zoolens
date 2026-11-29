@@ -319,7 +319,7 @@ function paint() { if (!sp) return; var own = d.mode !== 'sample'; sp.classList.
 doc.addEventListener('zl:own', paint);
 pinner(box, {
 stage: '.stage-col', text: '.q .core', items: '.q', deskOnly: box.hasAttribute('data-desk-pin'),
-on: function (q) { fx = q.getAttribute('data-fx') || ''; paint(); },
+on: function (q) { fx = q.getAttribute('data-fx') || ''; paint(); var e = q.getAttribute('data-eye'); if (e && d && d.mode === 'sample' && e !== d.eye) d.pick(e); },
 off: function () { fx = ''; paint(); },
 });
 });

@@ -478,7 +478,22 @@ dialog.sheet::backdrop{background:rgba(21,18,68,.55)}
 .chips.compact{flex-wrap:nowrap}
 .chips.compact .chip{padding:0 .75rem}
 .chip .star{color:#B8930F;flex:none}
-@media (prefers-color-scheme:dark){.chip .star{color:#E7C547}}</style>
+@media (prefers-color-scheme:dark){.chip .star{color:#E7C547}}
+.q{padding:1.5rem 0 .25rem}
+.q p:last-child{margin-bottom:.5rem}
+@media (min-width:60rem){.topic.pinned .q{padding:1.75rem 0 .75rem}.topic.pinned[data-sweep] .q[data-fx]{min-height:min(32vh,16rem)}}
+.qbtn{margin:.25rem 0 .75rem}
+.pnote{margin:.75rem 0 0;max-width:40rem}
+.topic .bridge{margin:1.25rem 0 .5rem}
+.after{padding-bottom:2.5rem}
+.after .srcs{padding-top:1rem}
+.tblwrap{overflow-x:auto}
+main:has(>.band-gold:last-child)+.newsletter{margin-top:0;border-top:0}
+footer .f-links{display:grid;grid-template-columns:minmax(0,1fr);column-gap:1.5rem;align-items:start}
+footer .f-h{display:flex;align-items:center;min-height:2.75rem;width:auto;margin:0}
+footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
+@media (min-width:60rem){footer .f-links{grid-template-columns:6.5rem minmax(0,1fr)}}
+.qbtn .btn{flex:0 0 auto}</style>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
@@ -510,7 +525,7 @@ dialog.sheet::backdrop{background:rgba(21,18,68,.55)}
  <p>La demo funciona dentro de la pestaña de tu navegador. Tu foto o la imagen de tu cámara se procesa ahí y nunca se sube; no se graba nada.</p>
  <p>La web está alojada en GitHub Pages. Cuando la visitas, GitHub registra y guarda tu dirección IP por motivos de seguridad, tengas o no cuenta en GitHub. Consulta la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">Declaración de privacidad de GitHub</a>.</p>
  <h2 id="newsletter-data">La newsletter (solo si te suscribes)</h2>
- <p>Si te suscribes en esta web, usamos tu correo para una sola cosa: enviarte la newsletter de Zoolens (animales nuevos, trucos y la ciencia que hay detrás, más o menos una vez al mes). Primero recibes un correo de confirmación, y nada más hasta que confirmes.</p>
+ <p>Si te suscribes en esta web, usamos tu correo para una sola cosa: enviarte la newsletter de Zoolens (animales nuevos, curiosidades sobre cómo ven y lo que estamos preparando, más o menos una vez al mes). Primero recibes un correo de confirmación, y nada más hasta que confirmes.</p>
  <ul><li><strong>Responsable:</strong> Xavi Heras, desarrollador de Zoolens, España. Contacto: <a href="mailto:xaviherasguerrero@gmail.com">xaviherasguerrero@gmail.com</a>.</li><li><strong>Qué guardamos:</strong> tu correo, la fecha en que te apuntaste y confirmaste, y nada más.</li><li><strong>Base legal:</strong> tu consentimiento (art. 6.1.a RGPD), que confirmas con el enlace del correo de confirmación. Puedes retirarlo cuando quieras.</li><li><strong>Seguimiento:</strong> hemos desactivado el seguimiento de aperturas y clics.</li><li><strong>Plazo:</strong> mientras estés suscrito. Cuando te das de baja, borramos tu dirección en un plazo de 30 días.</li><li><strong>Tus derechos:</strong> date de baja con el enlace de cualquier correo, o escríbenos para ver, corregir o borrar tus datos, u oponerte. Puedes reclamar ante la AEPD (aepd.es) o la autoridad de tu país.</li><li>Si tienes menos de 14 años, pide permiso a tu madre, padre o tutor antes de apuntarte.</li></ul>
  <h2>Cambios</h2>
  <p>Si esto cambia algún día, por ejemplo si la app añade una función que usa tu información de otra manera, esta página se actualizará antes y cambiará la fecha de arriba.</p>
@@ -540,8 +555,8 @@ dialog.sheet::backdrop{background:rgba(21,18,68,.55)}
  <p class="also also-ios">También disponible en <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">También disponible en <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
 </div>
  </div>
- <nav class="f-links" aria-label="Aprende"><span class="f-h">Aprende</span> <a href="../../es/como-ven-los-perros/">Cómo ven los perros</a> <a href="../../es/como-ven-los-gatos/">Cómo ven los gatos</a> <a href="../../es/como-ven-las-abejas/">Cómo ven las abejas</a> <a href="../../es/simulador-daltonismo/">Simulador de daltonismo</a> <a href="../../es/como-ve-un-bebe/">Cómo ve un bebé</a> <a href="../../es/como-ven-los-peces/">Cómo ven los peces</a> <a href="../../es/como-ven-los-pajaros/">Cómo ven los pájaros</a> <a href="../../es/como-ven-los-animales/">Cómo ven los animales</a></nav>
- <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span> <a href="../../es/para-docentes/">Para docentes</a> <a href="../../es/prensa/">Prensa</a> <a href="../../es/soporte/">Soporte</a> <a href="../../es/privacidad/">Privacidad</a> <a href="../../es/condiciones/">Condiciones de uso</a></nav>
+ <nav class="f-links" aria-label="Aprende"><span class="f-h">Aprende</span><span class="f-list"><a href="../../es/como-ven-los-perros/">Cómo ven los perros</a> <a href="../../es/como-ven-los-gatos/">Cómo ven los gatos</a> <a href="../../es/como-ven-las-abejas/">Cómo ven las abejas</a> <a href="../../es/simulador-daltonismo/">Simulador de daltonismo</a> <a href="../../es/como-ve-un-bebe/">Cómo ve un bebé</a> <a href="../../es/como-ven-los-peces/">Cómo ven los peces</a> <a href="../../es/como-ven-los-pajaros/">Cómo ven los pájaros</a> <a href="../../es/como-ven-los-animales/">Cómo ven los animales</a></span></nav>
+ <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span><span class="f-list"><a href="../../es/para-docentes/">Para docentes</a> <a href="../../es/prensa/">Prensa</a> <a href="../../es/soporte/">Soporte</a> <a href="../../es/privacidad/">Privacidad</a> <a href="../../es/condiciones/">Condiciones de uso</a></span></nav>
 </div></footer>
 <div class="getbar" data-getbar hidden><p><strong>Zoolens</strong> · Gratis</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../../assets/stores/app-store-es.svg" alt="Consíguelo en el App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../../assets/stores/google-play-es.webp" alt="Disponible en Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Cerrar">×</button></div>
 <script>(function(){var d=document,r=d.documentElement,os=/os-ios/.test(r.className)?'ios':/os-android/.test(r.className)?'android':'';
