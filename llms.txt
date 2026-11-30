@@ -1,0 +1,33 @@
+# Zoolens
+
+> Zoolens is a camera app for iPhone and Android that shows the world live as 39 animals might see it, from a dog to a mantis shrimp, plus 12 kinds of human sight, such as colour blindness or a baby’s eyes. Free on the App Store and Google Play.
+
+The effects are simulations based on vision research, not measurements: ultraviolet, heat, polarised light and the bat's sonar are estimated or imagined, and the human visions are not a medical test. Made by Xavi Heras. Every page exists in English and Spanish.
+
+## How animals and people see (English)
+- [How dogs see](https://xaviheras.github.io/zoolens/how-dogs-see/): How dogs see: blues and yellows, but reds and greens look alike. Detail is softer, about 20/75 against our 20/20. Try the simulation with your camera.
+- [How cats see](https://xaviheras.github.io/zoolens/how-cats-see/): How cats see: muted blues and yellows, reds and greens alike, softer detail than ours and far better sight in dim light. Try it with your camera.
+- [How bees see](https://xaviheras.github.io/zoolens/how-bees-see/): How bees see: ultraviolet, blue and green, almost no red, through compound eyes. Zoolens shows a false-colour simulation of flowers. Try it on camera.
+- [Colour-blind simulator](https://xaviheras.github.io/zoolens/color-blind-simulator/): Color blind simulator: point your camera and see the world as red-green or blue-yellow colour blindness might look. The picture stays in this tab.
+- [How babies see](https://xaviheras.github.io/zoolens/how-babies-see/): How a baby sees, month by month: blurry at birth, following moving things by about 2 months and seeing colours well by 4 to 5. Try the simulation.
+- [How fish see](https://xaviheras.github.io/zoolens/how-fish-see/): How fish see: most see colour, some see ultraviolet, and water steals red light first. Compare a goldfish and a shark with a simulation on a photo.
+- [How birds see](https://xaviheras.github.io/zoolens/how-birds-see/): How birds see: four kinds of colour cones, many with ultraviolet, eagles twice as sharp as us and pigeons seeing almost all around. See a simulation.
+- [How animals see](https://xaviheras.github.io/zoolens/how-animals-see/): How animals see: dog, bee, shark, mantis shrimp and 35 more, each with what it sees and what a simulation can’t show. Try the free eyes on your camera.
+
+## Cómo ven los animales y las personas (español)
+- [Cómo ven los perros](https://xaviheras.github.io/zoolens/es/como-ven-los-perros/): Cómo ven los perros: azules y amarillos, pero rojo y verde se parecen. El detalle es más borroso, 20/75 frente a 20/20. Prueba la simulación con tu cámara.
+- [Cómo ven los gatos](https://xaviheras.github.io/zoolens/es/como-ven-los-gatos/): Cómo ven los gatos: azules y amarillos apagados, el rojo y el verde parecidos, menos detalle que nosotros y mucha más vista con poca luz. Pruébalo en directo.
+- [Cómo ven las abejas](https://xaviheras.github.io/zoolens/es/como-ven-las-abejas/): Cómo ven las abejas: ultravioleta, azul y verde, casi nada de rojo, con ojos compuestos. Zoolens muestra una simulación en colores falsos. Prueba con la cámara.
+- [Simulador de daltonismo](https://xaviheras.github.io/zoolens/es/simulador-daltonismo/): Simulador de daltonismo: apunta la cámara y mira el mundo como alguien con daltonismo rojo-verde o azul-amarillo. La imagen no sale de esta pestaña.
+- [Cómo ve un bebé](https://xaviheras.github.io/zoolens/es/como-ve-un-bebe/): Cómo ve un bebé mes a mes: borroso al nacer, sigue lo que se mueve hacia los 2 meses y ve bien los colores a los 4 o 5. Mira la simulación con tu cámara.
+- [Cómo ven los peces](https://xaviheras.github.io/zoolens/es/como-ven-los-peces/): Cómo ven los peces: casi todos ven colores, algunos el ultravioleta, y el agua se come primero el rojo. Compara un pez dorado y un tiburón en una foto.
+- [Cómo ven los pájaros](https://xaviheras.github.io/zoolens/es/como-ven-los-pajaros/): Cómo ven los pájaros: cuatro tipos de conos de color, muchos con ultravioleta; el águila ve el doble de nítido y la paloma, casi todo alrededor. Míralo.
+- [Cómo ven los animales](https://xaviheras.github.io/zoolens/es/como-ven-los-animales/): Cómo ven los animales: perro, abeja, tiburón, camarón mantis y 35 más, cada uno con lo que ve y lo que la simulación no puede mostrar. Pruébalo gratis.
+
+## About the app
+- [Home](https://xaviheras.github.io/zoolens/): See through animal eyes: drag the line to see a photo as a dog, cat or bee might, live with your phone camera. iPhone and Android, Dog, Cat, Bee free.
+- [Press kit](https://xaviheras.github.io/zoolens/press/): Press kit for Zoolens, the camera app for iPhone and Android with 39 animal eyes and 12 human visions: key facts, prices, images, logos and contact.
+- [For teachers](https://xaviheras.github.io/zoolens/for-teachers/): Three classroom activities on sight, colour and light, with a free demo that runs in the browser, no account and no uploads. Includes a printable worksheet.
+- [Terms of use](https://xaviheras.github.io/zoolens/terms/): what's free, the plans and their conditions
+- [Support](https://xaviheras.github.io/zoolens/support/): Zoolens help for iPhone and Android: contact, restoring purchases, cancelling a subscription, camera and microphone access, and the demo on this site.
+- [Privacy](https://xaviheras.github.io/zoolens/privacy/)
