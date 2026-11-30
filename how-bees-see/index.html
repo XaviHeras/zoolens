@@ -524,7 +524,76 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .act-card .dl{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
 .act-card .dl .fine{margin:0}
 .acts-foot{margin:2rem 0 2.5rem;max-width:44rem}
-.act-card h3{hyphens:manual;-webkit-hyphens:manual}</style>
+.act-card h3{hyphens:manual;-webkit-hyphens:manual}
+.kicker{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .5rem}
+.post-tag{display:inline-flex;align-items:center;min-height:1.75rem;padding:0 .625rem;border-radius:999px;background:var(--soft);color:var(--text);font:800 .9375rem/1 var(--display)}
+.post-card{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden}
+.post-card .split{margin:0;border-radius:0;aspect-ratio:4/3;cursor:auto}
+.post-card .lab{font-size:.875rem;padding:.2rem .6rem}
+.post-card .lab .free,.post-card .lab .prem{font-size:.8125rem}
+.post-body{padding:1.125rem 1.25rem 1.375rem}
+.post-body p{margin:0;color:var(--sec);font-size:1rem;line-height:1.5}
+.post-body .kicker{margin-bottom:.5rem}
+.post-h{font:800 1.25rem/1.3 var(--display);margin:0 0 .5rem}
+.post-h a{color:var(--text);text-decoration:none}
+.post-h a::after{content:"";position:absolute;inset:0}
+.post-h a:focus-visible{outline:0}
+.post-card:focus-within{outline:3px solid var(--focus);outline-offset:3px}
+.post-card.feat{margin:2rem 0 0}
+.post-card.feat .post-h{font-size:1.75rem;line-height:1.2}
+.post-card.feat .post-body p{font-size:1.0625rem}
+.post-card .more{margin-top:.75rem;font:800 1.0625rem/1 var(--display);color:var(--link)}
+@media (min-width:60rem){.post-card.feat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}.post-card.feat .split{aspect-ratio:4/3}.post-card.feat .post-body{padding:2rem 2.5rem}.post-card.feat .post-h{font-size:2.25rem}}
+.posts{margin-top:3rem}
+.post-grid{display:grid;gap:1.5rem;margin-top:1.25rem}
+@media (min-width:40rem){.post-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:60rem){.post-grid{grid-template-columns:repeat(3,1fr);gap:2.25rem}}
+.blog-try{margin-top:3.5rem}
+.landings{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+@media (min-width:60rem){.landings{grid-template-columns:repeat(4,1fr)}}
+.landings a{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:3.25rem;padding:0 1.125rem;border-radius:1rem;background:var(--card);border:1px solid var(--line);font:800 1.0625rem/1.2 var(--display);color:var(--text);text-decoration:none}
+.landings a span{color:var(--link)}
+.post{display:grid;gap:0}
+@media (min-width:60rem){.post{grid-template-columns:minmax(0,44rem) minmax(0,17rem);column-gap:4rem;align-items:start}}
+.post-main{max-width:44rem;padding-top:1rem}
+.post-main h1{margin-top:.5rem}
+.post-main h2{margin:2.5rem 0 .75rem}
+.post-main ul{padding-left:1.25rem}
+.post-main li{margin:.375rem 0}
+.post-date{color:var(--sec);font-size:1rem;margin:0 0 1.25rem}
+.k{font:800 .875rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em;color:var(--sec);margin:0 0 .375rem}
+.inshort{padding:1.125rem 1.25rem;border-radius:1.25rem;background:var(--soft);margin:0 0 1.5rem}
+.inshort p:last-child{margin:0;font-size:1.1875rem;line-height:1.55}
+.post-fig{margin:0 0 2rem}
+.post-fig .split{margin:0;border-radius:1.5rem;aspect-ratio:1/1;cursor:auto;max-width:34rem}
+.post-fig figcaption{font-size:1rem;color:var(--sec);margin-top:.625rem;line-height:1.5}
+.post-fig figcaption b{color:var(--text)}
+.post-toc{padding:1rem 1.25rem;border-radius:1.25rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
+.post-toc ol{margin:0;padding-left:1.25rem}
+.post-toc li{margin:0}
+.post-toc a{display:inline-flex;align-items:center;min-height:2.75rem}
+.post-try{margin:2.5rem 0 1rem;padding:1.5rem;border-radius:1.5rem;background:#151244;color:#F7F4E6}
+.post-try h2{color:#F7F4E6;margin:0 0 .5rem;font-size:1.5rem}
+.post-try p{color:#C4C2E4}
+.post-try .row{margin:1rem 0 0}
+.post-try .row .btn{flex:0 1 auto}
+@media (prefers-color-scheme:dark){.post-try{background:#1F1C5C}}
+.post-get{padding:1.125rem 1.25rem;border-radius:1.25rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
+.post-get p{font-size:1rem;color:var(--sec);margin:0 0 .5rem}
+.post-get .stores{margin:.5rem 0 0}
+.post-side{display:none}
+@media (min-width:60rem){.post-side{display:block;position:sticky;top:calc(var(--hh) + 1.5rem);margin-top:3rem}.toc-m{display:none}}
+.keep{margin-top:3rem}
+.keep-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.keep-head h2{margin:0}
+.arrows{display:flex;gap:.5rem;margin:0}
+.arrow{width:3rem;height:3rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);display:grid;place-items:center;cursor:pointer}
+.arrow svg{width:1.25rem;height:1.25rem}
+.arrow:disabled{opacity:.4;cursor:default}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.25rem;padding:.25rem .25rem 1rem;scrollbar-width:thin}
+.rail .post-card{scroll-snap-align:start}
+@media (min-width:40rem){.rail{grid-auto-columns:calc((100% - 2.5rem) / 2.4)}}
+@media (min-width:60rem){.rail{grid-auto-columns:calc((100% - 4.5rem) / 3.2);gap:2.25rem}}</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do bees see flowers?","description":"Bees see ultraviolet, blue and green, and almost no red. And they see it all blurry, through eyes made of many tiny facets. Zoolens estimates it and shows it to you in false colour, as a honeycomb.","inLanguage":"en","datePublished":"2026-11-14","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/bees-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-bees-see/","mentions":{"@type":"MobileApplication","@id":"https://xaviheras.github.io/zoolens/#app","name":"Zoolens"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How bees see","item":"https://xaviheras.github.io/zoolens/how-bees-see/"}]}]</script>
 <script type="application/json" id="zl">{"lang":"en","img":"../img/","assets":"../assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can allow it in your browser’s settings.","noCam":"This browser can’t use a camera here. Try another browser or your phone.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{"bee":{"name":"Bee","who":"a bee","scene":"flowers","lab":"Bee \u003cspan class=\"free\">Free\u003c/span>","cap":"\u003cb>Bee\u003c/b> · False colour through a honeycomb of facets: greens turn red-orange and red almost vanishes.","aria":"Compare your eyes with a bee’s","vt":"%d% bee view","vis":"Bee vision","file":"zoolens-bee-vision.jpg","premium":false,"alt":"Right: the same photo with the Bee effect: a blurry honeycomb of facets in false colour."}},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
 <script src="../assets/site.js" defer></script>
@@ -634,7 +703,7 @@ h1{hyphens:manual;-webkit-hyphens:manual}
  <p class="also also-ios">Also available on <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">Also available on <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
 </div>
  </div>
- <nav class="f-links" aria-label="Learn"><span class="f-h">Learn</span><span class="f-list"><a href="../how-dogs-see/">How dogs see</a> <a href="../how-cats-see/">How cats see</a> <a href="../how-bees-see/">How bees see</a> <a href="../color-blind-simulator/">Colour-blind simulator</a> <a href="../how-babies-see/">How babies see</a> <a href="../how-fish-see/">How fish see</a> <a href="../how-birds-see/">How birds see</a> <a href="../how-animals-see/">How animals see</a></span></nav>
+ <nav class="f-links" aria-label="Learn"><span class="f-h">Learn</span><span class="f-list"><a href="../how-dogs-see/">How dogs see</a> <a href="../how-cats-see/">How cats see</a> <a href="../how-bees-see/">How bees see</a> <a href="../color-blind-simulator/">Colour-blind simulator</a> <a href="../how-babies-see/">How babies see</a> <a href="../how-fish-see/">How fish see</a> <a href="../how-birds-see/">How birds see</a> <a href="../how-animals-see/">How animals see</a> <a href="../blog/">Blog</a></span></nav>
  <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span><span class="f-list"><a href="../for-teachers/">For teachers</a> <a href="../press/">Press</a> <a href="../support/">Support</a> <a href="../privacy/">Privacy</a> <a href="../terms/">Terms of use</a></span></nav>
 </div></footer>
 <div class="getbar" data-getbar hidden><p><strong>Zoolens</strong> · Free</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Close">×</button></div>

@@ -24,6 +24,20 @@ The effects are simulations based on vision research, not measurements: ultravio
 - [Cómo ven los pájaros](https://xaviheras.github.io/zoolens/es/como-ven-los-pajaros/): Cómo ven los pájaros: cuatro tipos de conos de color, muchos con ultravioleta; el águila ve el doble de nítido y la paloma, casi todo alrededor. Míralo.
 - [Cómo ven los animales](https://xaviheras.github.io/zoolens/es/como-ven-los-animales/): Cómo ven los animales: perro, abeja, tiburón, camarón mantis y 35 más, cada uno con lo que ve y lo que la simulación no puede mostrar. Pruébalo gratis.
 
+## Blog
+- [Blog](https://xaviheras.github.io/zoolens/blog/): Questions about how dogs, cats, cattle and colour-blind people see, answered with sources and with pictures made with the Zoolens app.
+- [Do colour-blind glasses work?](https://xaviheras.github.io/zoolens/blog/color-blind-glasses/): Colour-blind glasses change how colours look, but they don't cure colour blindness. What independent studies found, and who they may help.
+- [Why are more men colour-blind? And women?](https://xaviheras.github.io/zoolens/blog/colour-blindness-in-women/): Red-green colour blindness is inherited on the X chromosome. That's why it affects about 8 in 100 men and about 4 in 1,000 women of European ancestry.
+- [Can dogs and cats see TV?](https://xaviheras.github.io/zoolens/blog/can-dogs-see-tv/): Dogs notice flicker faster than we do and see a screen in blues and yellows. What studies say about dogs, cats and the television, old and new.
+- [Why do dogs' and cats' eyes glow in photos?](https://xaviheras.github.io/zoolens/blog/why-animal-eyes-glow/): Behind the retina they have a layer that reflects light, the tapetum lucidum. It helps them see in dim light and makes their eyes glow in a flash.
+- [Do bulls hate red?](https://xaviheras.github.io/zoolens/blog/do-bulls-hate-red/): Bulls don't see red the way we do: like dogs, they have two kinds of cones. What makes a bull charge is mostly movement, not the colour.
+- [Blog](https://xaviheras.github.io/zoolens/es/blog/): Preguntas sobre la visión de perros, gatos, toros y personas daltónicas, respondidas con fuentes y con imágenes hechas con la app Zoolens.
+- [¿Funcionan las gafas para daltónicos?](https://xaviheras.github.io/zoolens/es/blog/gafas-para-daltonicos/): Las gafas para daltónicos cambian cómo se ven los colores, pero no curan el daltonismo. Qué dicen los estudios y para quién pueden servir.
+- [¿Por qué hay más hombres daltónicos? ¿Y las mujeres?](https://xaviheras.github.io/zoolens/es/blog/daltonismo-en-mujeres/): El daltonismo rojo-verde se hereda en el cromosoma X. Por eso afecta a unos 8 de cada 100 hombres y a unas 4 de cada 1.000 mujeres de origen europeo.
+- [¿Ven la tele los perros y los gatos?](https://xaviheras.github.io/zoolens/es/blog/ven-la-tele-los-perros/): Los perros notan el parpadeo más rápido que nosotros y ven la pantalla en azules y amarillos. Qué dicen los estudios sobre perros, gatos y la tele.
+- [¿Por qué brillan los ojos de perros y gatos en las fotos?](https://xaviheras.github.io/zoolens/es/blog/por-que-brillan-los-ojos/): Detrás de la retina tienen una capa que refleja la luz, el tapetum lucidum. Les ayuda a ver con poca luz y hace que sus ojos brillen con el flash.
+- [¿Al toro le enfada el rojo?](https://xaviheras.github.io/zoolens/es/blog/toro-color-rojo/): El toro no ve el rojo como nosotros: tiene dos tipos de conos, como el perro. Lo que le hace embestir es sobre todo el movimiento, no el color.
+
 ## About the app
 - [Home](https://xaviheras.github.io/zoolens/): See through animal eyes: drag the line to see a photo as a dog, cat or bee might, live with your phone camera. iPhone and Android, Dog, Cat, Bee free.
 - [Press kit](https://xaviheras.github.io/zoolens/press/): Press kit for Zoolens, the camera app for iPhone and Android with 39 animal eyes and 12 human visions: key facts, prices, images, logos and contact.

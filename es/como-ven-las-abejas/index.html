@@ -524,7 +524,76 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .act-card .dl{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
 .act-card .dl .fine{margin:0}
 .acts-foot{margin:2rem 0 2.5rem;max-width:44rem}
-.act-card h3{hyphens:manual;-webkit-hyphens:manual}</style>
+.act-card h3{hyphens:manual;-webkit-hyphens:manual}
+.kicker{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .5rem}
+.post-tag{display:inline-flex;align-items:center;min-height:1.75rem;padding:0 .625rem;border-radius:999px;background:var(--soft);color:var(--text);font:800 .9375rem/1 var(--display)}
+.post-card{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden}
+.post-card .split{margin:0;border-radius:0;aspect-ratio:4/3;cursor:auto}
+.post-card .lab{font-size:.875rem;padding:.2rem .6rem}
+.post-card .lab .free,.post-card .lab .prem{font-size:.8125rem}
+.post-body{padding:1.125rem 1.25rem 1.375rem}
+.post-body p{margin:0;color:var(--sec);font-size:1rem;line-height:1.5}
+.post-body .kicker{margin-bottom:.5rem}
+.post-h{font:800 1.25rem/1.3 var(--display);margin:0 0 .5rem}
+.post-h a{color:var(--text);text-decoration:none}
+.post-h a::after{content:"";position:absolute;inset:0}
+.post-h a:focus-visible{outline:0}
+.post-card:focus-within{outline:3px solid var(--focus);outline-offset:3px}
+.post-card.feat{margin:2rem 0 0}
+.post-card.feat .post-h{font-size:1.75rem;line-height:1.2}
+.post-card.feat .post-body p{font-size:1.0625rem}
+.post-card .more{margin-top:.75rem;font:800 1.0625rem/1 var(--display);color:var(--link)}
+@media (min-width:60rem){.post-card.feat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}.post-card.feat .split{aspect-ratio:4/3}.post-card.feat .post-body{padding:2rem 2.5rem}.post-card.feat .post-h{font-size:2.25rem}}
+.posts{margin-top:3rem}
+.post-grid{display:grid;gap:1.5rem;margin-top:1.25rem}
+@media (min-width:40rem){.post-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:60rem){.post-grid{grid-template-columns:repeat(3,1fr);gap:2.25rem}}
+.blog-try{margin-top:3.5rem}
+.landings{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+@media (min-width:60rem){.landings{grid-template-columns:repeat(4,1fr)}}
+.landings a{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:3.25rem;padding:0 1.125rem;border-radius:1rem;background:var(--card);border:1px solid var(--line);font:800 1.0625rem/1.2 var(--display);color:var(--text);text-decoration:none}
+.landings a span{color:var(--link)}
+.post{display:grid;gap:0}
+@media (min-width:60rem){.post{grid-template-columns:minmax(0,44rem) minmax(0,17rem);column-gap:4rem;align-items:start}}
+.post-main{max-width:44rem;padding-top:1rem}
+.post-main h1{margin-top:.5rem}
+.post-main h2{margin:2.5rem 0 .75rem}
+.post-main ul{padding-left:1.25rem}
+.post-main li{margin:.375rem 0}
+.post-date{color:var(--sec);font-size:1rem;margin:0 0 1.25rem}
+.k{font:800 .875rem/1.2 var(--display);text-transform:uppercase;letter-spacing:.06em;color:var(--sec);margin:0 0 .375rem}
+.inshort{padding:1.125rem 1.25rem;border-radius:1.25rem;background:var(--soft);margin:0 0 1.5rem}
+.inshort p:last-child{margin:0;font-size:1.1875rem;line-height:1.55}
+.post-fig{margin:0 0 2rem}
+.post-fig .split{margin:0;border-radius:1.5rem;aspect-ratio:1/1;cursor:auto;max-width:34rem}
+.post-fig figcaption{font-size:1rem;color:var(--sec);margin-top:.625rem;line-height:1.5}
+.post-fig figcaption b{color:var(--text)}
+.post-toc{padding:1rem 1.25rem;border-radius:1.25rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
+.post-toc ol{margin:0;padding-left:1.25rem}
+.post-toc li{margin:0}
+.post-toc a{display:inline-flex;align-items:center;min-height:2.75rem}
+.post-try{margin:2.5rem 0 1rem;padding:1.5rem;border-radius:1.5rem;background:#151244;color:#F7F4E6}
+.post-try h2{color:#F7F4E6;margin:0 0 .5rem;font-size:1.5rem}
+.post-try p{color:#C4C2E4}
+.post-try .row{margin:1rem 0 0}
+.post-try .row .btn{flex:0 1 auto}
+@media (prefers-color-scheme:dark){.post-try{background:#1F1C5C}}
+.post-get{padding:1.125rem 1.25rem;border-radius:1.25rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
+.post-get p{font-size:1rem;color:var(--sec);margin:0 0 .5rem}
+.post-get .stores{margin:.5rem 0 0}
+.post-side{display:none}
+@media (min-width:60rem){.post-side{display:block;position:sticky;top:calc(var(--hh) + 1.5rem);margin-top:3rem}.toc-m{display:none}}
+.keep{margin-top:3rem}
+.keep-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.keep-head h2{margin:0}
+.arrows{display:flex;gap:.5rem;margin:0}
+.arrow{width:3rem;height:3rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);display:grid;place-items:center;cursor:pointer}
+.arrow svg{width:1.25rem;height:1.25rem}
+.arrow:disabled{opacity:.4;cursor:default}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.25rem;padding:.25rem .25rem 1rem;scrollbar-width:thin}
+.rail .post-card{scroll-snap-align:start}
+@media (min-width:40rem){.rail{grid-auto-columns:calc((100% - 2.5rem) / 2.4)}}
+@media (min-width:60rem){.rail{grid-auto-columns:calc((100% - 4.5rem) / 3.2);gap:2.25rem}}</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"¿Cómo ven las abejas las flores?","description":"Las abejas ven el ultravioleta, el azul y el verde, y casi nada de rojo. Y lo ven todo borroso, con ojos hechos de muchas facetas diminutas. Zoolens lo estima y te lo enseña en colores falsos, como un panal.","inLanguage":"es","datePublished":"2026-11-14","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/bees-es.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/es/como-ven-las-abejas/","mentions":{"@type":"MobileApplication","@id":"https://xaviheras.github.io/zoolens/#app","name":"Zoolens"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/es/"},{"@type":"ListItem","position":2,"name":"Cómo ven las abejas","item":"https://xaviheras.github.io/zoolens/es/como-ven-las-abejas/"}]}]</script>
 <script type="application/json" id="zl">{"lang":"es","img":"../../img/","assets":"../../assets/","t":{"working":"Procesando, en esta pestaña…","done":"Hecho. Nada ha salido de esta pestaña.","camOn":"Cámara encendida. La imagen se queda en esta pestaña; no se graba ni se envía nada.","camBlocked":"La cámara está bloqueada. Puedes permitirla en los ajustes del navegador.","noCam":"Este navegador no puede usar la cámara aquí. Prueba con otro navegador o con el móvil.","heic":"Este navegador no puede abrir fotos HEIC. Prueba con un JPEG o un PNG.","badFile":"Ese archivo no es una imagen que este navegador pueda abrir. Prueba con un JPEG o un PNG.","camPaused":"Cámara parada para ahorrar batería.","camRestart":"Volver a encenderla","premiumNote":"El camarón mantis es Premium, así que aquí es una imagen fija. Con tu propia imagen puedes probar Perro, Gato y Abeja.","stays":"Tu imagen se queda en esta pestaña del navegador. No se graba ni se envía nada.","dogStill":"Los perros se fijan en el movimiento: en la app, lo que se mueve se ve nítido; en una foto fija nada se mueve, así que la vista sale algo más apagada y suave.","blurNote":"El desenfoque está exagerado para que se note en pantalla.","likeItNone":"¿Te gusta? La app lo hace en directo, con 35 animales más.","likeIt":"¿Te gusta? La app lo hace en directo, con 35 animales más. Avísame cuando salga","yourPhoto":"Tu foto, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourCam":"Tu cámara, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourEyes":"Tus ojos","markLine":"Zoolens · una simulación","shareText":"Visto con ojos de animal con Zoolens","camWhy":"Para ver tu cámara como podría verla %s, el navegador te pedirá la cámara. La imagen se queda en esta pestaña. No se graba ni se envía nada.","months":["Recién nacido","1 mes","2 meses","3 meses","4 meses","5 meses","6 meses","7 meses","8 meses","9 meses","10 meses","11 meses","12 meses"]},"eyes":{"bee":{"name":"Abeja","who":"una abeja","scene":"flowers","lab":"Abeja \u003cspan class=\"free\">Gratis\u003c/span>","cap":"\u003cb>Abeja\u003c/b> · Colores falsos en un panal de facetas: los verdes se vuelven rojizos y el rojo casi desaparece.","aria":"Compara tus ojos con los de una abeja","vt":"%d % vista de abeja","vis":"Visión de abeja","file":"zoolens-vision-de-abeja.jpg","premium":false,"alt":"A la derecha, la misma foto con el efecto Abeja: un panal borroso de facetas en colores falsos."}},"scenes":{"dog":{"alt":"A la izquierda, la foto como la vemos las personas: un cachorro blanco con una pelota roja sobre tréboles."},"flowers":{"alt":"A la izquierda, flores de prado como las vemos las personas: amapolas rojas, acianos azules y margaritas."},"chart":{"alt":"A la izquierda, un gráfico circular con porciones roja, verde, azul y naranja, como lo ve la mayoría."},"face":{"alt":"A la izquierda, una cara como la vemos las personas."}},"signup":"none","social":false}</script>
 <script src="../../assets/site.js" defer></script>
@@ -611,14 +680,14 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 </div>
 </div></div></section>
 </main>
-<section class="newsletter" id="newsletter" aria-labelledby="email-17-h" data-signup><div class="wrap">
- <h2 id="email-17-h">La newsletter de Zoolens</h2>
+<section class="newsletter" id="newsletter" aria-labelledby="email-23-h" data-signup><div class="wrap">
+ <h2 id="email-23-h">La newsletter de Zoolens</h2>
  <p>Animales nuevos, curiosidades sobre cómo ven y lo que estamos preparando. Más o menos una vez al mes; te das de baja cuando quieras.</p>
  <form action="#" method="post" novalidate>
-  <label for="email-17">Tu correo</label>
-  <div class="field"><input id="email-17" type="email" name="email" autocomplete="email" inputmode="email" required spellcheck="false" autocapitalize="off" aria-describedby="email-17-err email-17-how"><button class="btn" type="submit">Suscribirme</button></div>
-  <p class="err" id="email-17-err" data-err role="alert" hidden>Escribe una dirección de correo, como nombre@ejemplo.com.</p>
-  <p class="fine" id="email-17-how">Solo usamos tu correo para enviarte la newsletter. <a href="../../es/privacidad/#newsletter-data">Cómo tratamos tu correo</a></p>
+  <label for="email-23">Tu correo</label>
+  <div class="field"><input id="email-23" type="email" name="email" autocomplete="email" inputmode="email" required spellcheck="false" autocapitalize="off" aria-describedby="email-23-err email-23-how"><button class="btn" type="submit">Suscribirme</button></div>
+  <p class="err" id="email-23-err" data-err role="alert" hidden>Escribe una dirección de correo, como nombre@ejemplo.com.</p>
+  <p class="fine" id="email-23-how">Solo usamos tu correo para enviarte la newsletter. <a href="../../es/privacidad/#newsletter-data">Cómo tratamos tu correo</a></p>
  </form>
  <div class="done" data-done tabindex="-1" role="status" hidden>
   <p><strong>Ya casi está:</strong> mira tu bandeja de entrada y confirma con el enlace que acabamos de enviar a <span data-addr></span>.</p>
@@ -634,7 +703,7 @@ h1{hyphens:manual;-webkit-hyphens:manual}
  <p class="also also-ios">También disponible en <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">También disponible en <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
 </div>
  </div>
- <nav class="f-links" aria-label="Aprende"><span class="f-h">Aprende</span><span class="f-list"><a href="../../es/como-ven-los-perros/">Cómo ven los perros</a> <a href="../../es/como-ven-los-gatos/">Cómo ven los gatos</a> <a href="../../es/como-ven-las-abejas/">Cómo ven las abejas</a> <a href="../../es/simulador-daltonismo/">Simulador de daltonismo</a> <a href="../../es/como-ve-un-bebe/">Cómo ve un bebé</a> <a href="../../es/como-ven-los-peces/">Cómo ven los peces</a> <a href="../../es/como-ven-los-pajaros/">Cómo ven los pájaros</a> <a href="../../es/como-ven-los-animales/">Cómo ven los animales</a></span></nav>
+ <nav class="f-links" aria-label="Aprende"><span class="f-h">Aprende</span><span class="f-list"><a href="../../es/como-ven-los-perros/">Cómo ven los perros</a> <a href="../../es/como-ven-los-gatos/">Cómo ven los gatos</a> <a href="../../es/como-ven-las-abejas/">Cómo ven las abejas</a> <a href="../../es/simulador-daltonismo/">Simulador de daltonismo</a> <a href="../../es/como-ve-un-bebe/">Cómo ve un bebé</a> <a href="../../es/como-ven-los-peces/">Cómo ven los peces</a> <a href="../../es/como-ven-los-pajaros/">Cómo ven los pájaros</a> <a href="../../es/como-ven-los-animales/">Cómo ven los animales</a> <a href="../../es/blog/">Blog</a></span></nav>
  <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span><span class="f-list"><a href="../../es/para-docentes/">Para docentes</a> <a href="../../es/prensa/">Prensa</a> <a href="../../es/soporte/">Soporte</a> <a href="../../es/privacidad/">Privacidad</a> <a href="../../es/condiciones/">Condiciones de uso</a></span></nav>
 </div></footer>
 <div class="getbar" data-getbar hidden><p><strong>Zoolens</strong> · Gratis</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../../assets/stores/app-store-es.svg" alt="Consíguelo en el App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../../assets/stores/google-play-es.webp" alt="Disponible en Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Cerrar">×</button></div>
