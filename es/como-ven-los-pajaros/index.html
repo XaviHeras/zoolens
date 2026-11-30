@@ -493,8 +493,24 @@ footer .f-links{display:grid;grid-template-columns:minmax(0,1fr);column-gap:1.5r
 footer .f-h{display:flex;align-items:center;min-height:2.75rem;width:auto;margin:0}
 footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 @media (min-width:60rem){footer .f-links{grid-template-columns:6.5rem minmax(0,1fr)}}
-.qbtn .btn{flex:0 0 auto}</style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"¿Cómo ven los pájaros el mundo?","description":"Los pájaros ven más colores que nosotros. Tienen cuatro tipos de conos para el color, cuando la mayoría de las personas tenemos tres, y en muchas aves el cuarto llega al ultravioleta. Algunas ven mucho más nítido que nosotros, como el águila, y otras ven casi todo a su alrededor, como la paloma.","inLanguage":"es","datePublished":"2026-11-28","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/birds-es.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/es/como-ven-los-pajaros/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/es/"},{"@type":"ListItem","position":2,"name":"Cómo ven los pájaros","item":"https://xaviheras.github.io/zoolens/es/como-ven-los-pajaros/"}]}]</script>
+.qbtn .btn{flex:0 0 auto}
+.topic.pinned[data-sweep] .q[data-fx]{min-height:0}
+.zoo-list{border:1px solid var(--line);border-radius:1rem;background:var(--card);overflow:hidden}
+.zoo-list details{border-top:1px solid var(--line)}
+.zoo-list details:first-child{border-top:0}
+.zoo-list summary{list-style:none;cursor:pointer;display:flex;gap:.25rem .75rem;flex-wrap:wrap;align-items:baseline;padding:.75rem 3rem .75rem 1.125rem;min-height:2.75rem;position:relative}
+.zoo-list summary::-webkit-details-marker{display:none}
+.zoo-list summary::after{content:"+";position:absolute;right:1.125rem;top:.6rem;font-weight:700;font-size:1.25rem}
+.zoo-list details[open] summary::after{content:"−"}
+.zoo-list .names{color:var(--sec)}
+.zoo-list details[open] .names{display:none}
+.zoo-list ul{list-style:none;margin:0;padding:0 1.125rem .5rem}
+.zoo-list li{padding:.5rem 0;border-top:1px solid var(--line)}
+.zoo .say{display:block;color:var(--sec)}
+.zoo-list details,.zoo-list details[open]{margin:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
+.zoo-list details:first-child{border-top:0}
+.zoo-list ul{border:0;border-radius:0;background:none;padding:0 1.125rem .5rem}</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"¿Cómo ven los pájaros el mundo?","description":"Los pájaros ven más colores que tú. Tienen cuatro tipos de conos para el color, y en muchos el cuarto llega al ultravioleta. Algunos ven mucho más nítido, como el águila, y otros casi todo a su alrededor, como la paloma.","inLanguage":"es","datePublished":"2026-11-28","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/birds-es.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/es/como-ven-los-pajaros/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/es/"},{"@type":"ListItem","position":2,"name":"Cómo ven los pájaros","item":"https://xaviheras.github.io/zoolens/es/como-ven-los-pajaros/"}]}]</script>
 <script type="application/json" id="zl">{"lang":"es","img":"../../img/","assets":"../../assets/","t":{"working":"Procesando, en esta pestaña…","done":"Hecho. Nada ha salido de esta pestaña.","camOn":"Cámara encendida. La imagen se queda en esta pestaña; no se graba ni se envía nada.","camBlocked":"La cámara está bloqueada. Puedes permitirla en los ajustes del navegador.","noCam":"Este navegador no puede usar la cámara aquí. Prueba con otro navegador o con el móvil.","heic":"Este navegador no puede abrir fotos HEIC. Prueba con un JPEG o un PNG.","badFile":"Ese archivo no es una imagen que este navegador pueda abrir. Prueba con un JPEG o un PNG.","camPaused":"Cámara parada para ahorrar batería.","camRestart":"Volver a encenderla","premiumNote":"El camarón mantis es Premium, así que aquí es una imagen fija. Con tu propia imagen puedes probar Perro, Gato y Abeja.","stays":"Tu imagen se queda en esta pestaña del navegador. No se graba ni se envía nada.","dogStill":"Los perros se fijan en el movimiento: en la app, lo que se mueve se ve nítido; en una foto fija nada se mueve, así que la vista sale algo más apagada y suave.","blurNote":"El desenfoque está exagerado para que se note en pantalla.","likeItNone":"¿Te gusta? La app lo hace en directo, con 35 animales más.","likeIt":"¿Te gusta? La app lo hace en directo, con 35 animales más. Avísame cuando salga","yourPhoto":"Tu foto, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourCam":"Tu cámara, dividida: tus ojos a la izquierda, los del animal a la derecha.","yourEyes":"Tus ojos","markLine":"Zoolens · una simulación","shareText":"Visto con ojos de animal con Zoolens","camWhy":"Para ver tu cámara como podría verla %s, el navegador te pedirá la cámara. La imagen se queda en esta pestaña. No se graba ni se envía nada.","months":["Recién nacido","1 mes","2 meses","3 meses","4 meses","5 meses","6 meses","7 meses","8 meses","9 meses","10 meses","11 meses","12 meses"]},"eyes":{"eagle":{"name":"Águila","who":"un águila","scene":"dog","lab":"Águila \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Águila\u003c/b> · Muy nítida, con colores vivos y el centro ampliado. Aquí, una imagen fija; en la app, en directo.","aria":"Compara tus ojos con los de un águila","vt":"%d % vista de águila","premium":true,"alt":"A la derecha, la misma foto con el efecto Águila: muy nítida, con el centro ampliado."},"parrot":{"name":"Loro","who":"un loro","scene":"flowers","lab":"Loro \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Loro\u003c/b> · Colores vivos con un brillo violeta donde podría verse el ultravioleta (estimado). Aquí, una imagen fija; en la app, en directo.","aria":"Compara tus ojos con los de un loro","vt":"%d % vista de loro","premium":true,"alt":"A la derecha, la misma foto con el efecto Loro: colores vivos con un brillo violeta."}},"scenes":{"dog":{"alt":"A la izquierda, la foto como la vemos las personas: un cachorro blanco con una pelota roja sobre tréboles."},"flowers":{"alt":"A la izquierda, flores de prado como las vemos las personas: amapolas rojas, acianos azules y margaritas."},"chart":{"alt":"A la izquierda, un gráfico circular con porciones roja, verde, azul y naranja, como lo ve la mayoría."},"face":{"alt":"A la izquierda, una cara como la vemos las personas."}},"signup":"none","social":false}</script>
 <script src="../../assets/site.js" defer></script>
 </head>
@@ -511,7 +527,7 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 <div class="wrap">
  <nav class="crumbs" aria-label="Ruta de navegación"><a href="../../es/">Zoolens</a> › <span aria-current="page">Cómo ven los pájaros</span></nav>
  <h1>¿Cómo ven los pájaros el mundo?</h1>
- <p class="answer">Los pájaros ven más colores que nosotros. Tienen cuatro tipos de conos para el color, cuando la mayoría de las personas tenemos tres, y en muchas aves el cuarto llega al ultravioleta. Algunas ven mucho más nítido que nosotros, como el águila, y otras ven casi todo a su alrededor, como la paloma.</p>
+ <p class="answer">Los pájaros ven más colores que tú. Tienen cuatro tipos de conos para el color, y en muchos el cuarto llega al ultravioleta. Algunos ven mucho más nítido, como el águila, y otros casi todo a su alrededor, como la paloma.</p>
  <div class="topic" id="demo" data-topic data-demo data-desk-pin data-facing="environment" data-eyes="eagle,parrot">
   <div class="stage-col"><div class="split" data-split data-scene="dog" data-vt="%d % vista de águila">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-eagle-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-eagle-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-eagle-p45.jpg"><source type="image/avif" srcset="../../img/dog-eagle-sq.avif"><source type="image/webp" srcset="../../img/dog-eagle-sq.webp"><img src="../../img/dog-eagle-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-human-p45.jpg"><source type="image/avif" srcset="../../img/dog-human-sq.avif"><source type="image/webp" srcset="../../img/dog-human-sq.webp"><img src="../../img/dog-human-sq.jpg" width="800" height="800" alt="A la izquierda, la foto como la vemos las personas: un cachorro blanco con una pelota roja sobre tréboles. A la derecha, la misma foto con el efecto Águila: muy nítida, con el centro ampliado." fetchpriority="high" decoding="async"></picture></div></div>
@@ -534,12 +550,12 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 <section class="q" aria-labelledby="q0">
   <div class="txt"><div class="core">
    <h2 id="q0">¿Ven los pájaros el ultravioleta?</h2>
-   <p>Muchos, sí. Las aves tienen cuatro tipos de conos para el color. En algunas, como los pinzones, el cuarto es sensible al ultravioleta; en otras, como las gallinas, su máximo está en el violeta. A diferencia del nuestro, el ojo de un ave deja pasar el ultravioleta hasta la retina. Muchas plumas tienen dibujos ultravioleta que las aves ven y nosotros no.</p></div></div>
+   <p>Muchos, sí. Las aves tienen cuatro tipos de conos para el color: en unas, como los pinzones, el cuarto capta el ultravioleta; en otras, como las gallinas, el violeta. Su ojo deja pasar el ultravioleta hasta la retina, y el tuyo no. Muchas plumas tienen dibujos ultravioleta que ellas ven y tú no.</p></div></div>
  </section>
 <section class="q" aria-labelledby="q1">
   <div class="txt"><div class="core">
    <h2 id="q1">¿Por qué ven tan bien los colores?</h2>
-   <p>Cada cono de color del ojo de un ave tiene delante una gotita de aceite coloreada que funciona como un filtro. Las gotitas estrechan la luz a la que responde cada cono, y eso ayuda a distinguir colores parecidos.</p></div></div>
+   <p>Delante de cada cono tienen una gotita de aceite de color que hace de filtro. Así cada cono responde a una franja más estrecha de luz, y les cuesta menos distinguir colores parecidos.</p></div></div>
  </section>
 <section class="q" data-eye="eagle" aria-labelledby="q2">
   <div class="still" aria-hidden="true"><div class="split static" data-split data-scene="dog">
@@ -559,17 +575,17 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 </div></div>
   <div class="txt"><div class="core">
    <h2 id="q3">¿Cómo ve un loro?</h2>
-   <p>Un loro tiene cuatro tipos de conos para el color, uno de ellos para el ultravioleta, y ve dibujos en las plumas que nosotros no vemos. En Zoolens, la vista de Loro muestra colores vivos con un brillo violeta donde podría verse el ultravioleta; esa parte se estima.</p></div></div>
+   <p>Tiene cuatro tipos de conos, uno para el ultravioleta, y ve en las plumas dibujos que tú no ves. En Zoolens, la vista de Loro tiene colores vivos y un brillo violeta donde podría verse el ultravioleta; esa parte se estima.</p></div></div>
  </section>
 <section class="q" aria-labelledby="q4">
   <div class="txt"><div class="core">
    <h2 id="q4">¿Cuánto ve un pájaro a su alrededor?</h2>
-   <p>Depende de dónde tenga los ojos. Una paloma, con un ojo a cada lado de la cabeza, ve casi todo a su alrededor y nota muy bien el movimiento rápido. Los ojos del búho miran hacia delante y no se pueden mover, así que gira la cabeza.</p></div></div>
+   <p>Depende de dónde tenga los ojos. La paloma, con un ojo a cada lado de la cabeza, ve casi todo a su alrededor y nota muy bien el movimiento rápido. El búho mira hacia delante y no puede mover los ojos, así que gira la cabeza.</p></div></div>
  </section>
 <section class="q" aria-labelledby="q5">
   <div class="txt"><div class="core">
    <h2 id="q5">¿Ve el cernícalo los rastros de los topillos?</h2>
-   <p>Los cernícalos ven el ultravioleta, y los rastros de los topillos lo reflejan. Los científicos han propuesto que eso podría ayudarles a encontrarlos, aunque estudios posteriores lo han puesto en duda.</p></div></div>
+   <p>Los cernícalos ven el ultravioleta, y los rastros de los topillos lo reflejan. Se ha propuesto que eso les ayuda a encontrarlos, aunque estudios posteriores lo han puesto en duda.</p></div></div>
  </section>
    <section class="q" aria-labelledby="tbl-h"><h2 id="tbl-h">Los ojos de las aves, de un vistazo</h2>
   <div class="tblwrap"><table class="facts cmp"><thead><tr><th scope="col">Ave</th><th scope="col">Lo que destaca</th><th scope="col">En Zoolens</th></tr></thead><tbody><tr><th scope="row">Águila</th><td>Unas dos veces más nítida que las personas; dos puntos de máxima nitidez en cada ojo</td><td>Muy nítida, con el centro ampliado</td></tr><tr><th scope="row">Loro</th><td>Cuatro conos de color, uno para el ultravioleta</td><td>Brillo violeta (UV estimado)</td></tr><tr><th scope="row">Paloma</th><td>Ve casi todo a su alrededor</td><td>Vista amplia, rápida para notar el movimiento</td></tr><tr><th scope="row">Cernícalo</th><td>Ve el ultravioleta</td><td>Brillo violeta donde podría verse el UV</td></tr><tr><th scope="row">Búho</th><td>Ve bien con muy poca luz; gira la cabeza</td><td>Muy luminoso en la oscuridad, color débil</td></tr></tbody></table></div></section>

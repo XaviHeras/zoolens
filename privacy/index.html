@@ -493,7 +493,23 @@ footer .f-links{display:grid;grid-template-columns:minmax(0,1fr);column-gap:1.5r
 footer .f-h{display:flex;align-items:center;min-height:2.75rem;width:auto;margin:0}
 footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 @media (min-width:60rem){footer .f-links{grid-template-columns:6.5rem minmax(0,1fr)}}
-.qbtn .btn{flex:0 0 auto}</style>
+.qbtn .btn{flex:0 0 auto}
+.topic.pinned[data-sweep] .q[data-fx]{min-height:0}
+.zoo-list{border:1px solid var(--line);border-radius:1rem;background:var(--card);overflow:hidden}
+.zoo-list details{border-top:1px solid var(--line)}
+.zoo-list details:first-child{border-top:0}
+.zoo-list summary{list-style:none;cursor:pointer;display:flex;gap:.25rem .75rem;flex-wrap:wrap;align-items:baseline;padding:.75rem 3rem .75rem 1.125rem;min-height:2.75rem;position:relative}
+.zoo-list summary::-webkit-details-marker{display:none}
+.zoo-list summary::after{content:"+";position:absolute;right:1.125rem;top:.6rem;font-weight:700;font-size:1.25rem}
+.zoo-list details[open] summary::after{content:"−"}
+.zoo-list .names{color:var(--sec)}
+.zoo-list details[open] .names{display:none}
+.zoo-list ul{list-style:none;margin:0;padding:0 1.125rem .5rem}
+.zoo-list li{padding:.5rem 0;border-top:1px solid var(--line)}
+.zoo .say{display:block;color:var(--sec)}
+.zoo-list details,.zoo-list details[open]{margin:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
+.zoo-list details:first-child{border-top:0}
+.zoo-list ul{border:0;border-radius:0;background:none;padding:0 1.125rem .5rem}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

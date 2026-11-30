@@ -493,8 +493,24 @@ footer .f-links{display:grid;grid-template-columns:minmax(0,1fr);column-gap:1.5r
 footer .f-h{display:flex;align-items:center;min-height:2.75rem;width:auto;margin:0}
 footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 @media (min-width:60rem){footer .f-links{grid-template-columns:6.5rem minmax(0,1fr)}}
-.qbtn .btn{flex:0 0 auto}</style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do bees see flowers?","description":"Bees see ultraviolet, blue and green, but almost no red. Their compound eyes are made of many tiny facets, so the world looks far blurrier to them than to us. Zoolens shows an estimate of it in false colour, through a honeycomb.","inLanguage":"en","datePublished":"2026-11-14","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/bees-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-bees-see/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How bees see","item":"https://xaviheras.github.io/zoolens/how-bees-see/"}]}]</script>
+.qbtn .btn{flex:0 0 auto}
+.topic.pinned[data-sweep] .q[data-fx]{min-height:0}
+.zoo-list{border:1px solid var(--line);border-radius:1rem;background:var(--card);overflow:hidden}
+.zoo-list details{border-top:1px solid var(--line)}
+.zoo-list details:first-child{border-top:0}
+.zoo-list summary{list-style:none;cursor:pointer;display:flex;gap:.25rem .75rem;flex-wrap:wrap;align-items:baseline;padding:.75rem 3rem .75rem 1.125rem;min-height:2.75rem;position:relative}
+.zoo-list summary::-webkit-details-marker{display:none}
+.zoo-list summary::after{content:"+";position:absolute;right:1.125rem;top:.6rem;font-weight:700;font-size:1.25rem}
+.zoo-list details[open] summary::after{content:"−"}
+.zoo-list .names{color:var(--sec)}
+.zoo-list details[open] .names{display:none}
+.zoo-list ul{list-style:none;margin:0;padding:0 1.125rem .5rem}
+.zoo-list li{padding:.5rem 0;border-top:1px solid var(--line)}
+.zoo .say{display:block;color:var(--sec)}
+.zoo-list details,.zoo-list details[open]{margin:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
+.zoo-list details:first-child{border-top:0}
+.zoo-list ul{border:0;border-radius:0;background:none;padding:0 1.125rem .5rem}</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do bees see flowers?","description":"Bees see ultraviolet, blue and green, and almost no red. And they see it all blurry, through eyes made of many tiny facets. Zoolens estimates it and shows it to you in false colour, as a honeycomb.","inLanguage":"en","datePublished":"2026-11-14","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/bees-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-bees-see/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How bees see","item":"https://xaviheras.github.io/zoolens/how-bees-see/"}]}]</script>
 <script type="application/json" id="zl">{"lang":"en","img":"../img/","assets":"../assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can allow it in your browser’s settings.","noCam":"This browser can’t use a camera here. Try another browser or your phone.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{"bee":{"name":"Bee","who":"a bee","scene":"flowers","lab":"Bee \u003cspan class=\"free\">Free\u003c/span>","cap":"\u003cb>Bee\u003c/b> · False colour through a honeycomb of facets: greens turn red-orange and red almost vanishes.","aria":"Compare your eyes with a bee’s","vt":"%d% bee view","vis":"Bee vision","file":"zoolens-bee-vision.jpg","premium":false,"alt":"Right: the same photo with the Bee effect: a blurry honeycomb of facets in false colour."}},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
 <script src="../assets/site.js" defer></script>
 </head>
@@ -511,7 +527,7 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 <div class="wrap">
  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Zoolens</a> › <span aria-current="page">How bees see</span></nav>
  <h1>How do bees see flowers?</h1>
- <p class="answer">Bees see ultraviolet, blue and green, but almost no red. Their compound eyes are made of many tiny facets, so the world looks far blurrier to them than to us. Zoolens shows an estimate of it in false colour, through a honeycomb.</p>
+ <p class="answer">Bees see ultraviolet, blue and green, and almost no red. And they see it all blurry, through eyes made of many tiny facets. Zoolens estimates it and shows it to you in false colour, as a honeycomb.</p>
  <div class="topic" id="demo" data-topic data-demo data-eyes="bee" data-desk-pin data-facing="environment">
   <div class="stage-col"><div class="split" data-split data-scene="flowers" data-vt="%d% bee view">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-bee-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-bee-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-bee-p45.jpg"><source type="image/avif" srcset="../img/flowers-bee-sq.avif"><source type="image/webp" srcset="../img/flowers-bee-sq.webp"><img src="../img/flowers-bee-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-human-p45.jpg"><source type="image/avif" srcset="../img/flowers-human-sq.avif"><source type="image/webp" srcset="../img/flowers-human-sq.webp"><img src="../img/flowers-human-sq.jpg" width="800" height="800" alt="Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies. Right: the same photo with the Bee effect: a blurry honeycomb of facets in false colour." fetchpriority="high" decoding="async"></picture></div></div>
@@ -536,28 +552,28 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
   <div class="txt">
    <div class="core">
    <h2 id="q0">Do bees see red?</h2>
-   <p>Hardly. Bees have colour receptors for ultraviolet, blue and green, and none for red. The picture shifts each colour one step: ultraviolet shows as blue, blue as green and green as red. Red has nowhere left to go, so it almost vanishes.</p></div>
+   <p>Hardly. Bees have colour receptors for ultraviolet, blue and green, and none for red. In the picture each colour shifts one step: ultraviolet shows as blue, blue as green and green as red. Red has nowhere left to go, so it almost vanishes.</p></div>
   </div>
  </section>
 <section class="q" data-fx="" aria-labelledby="q1">
   <div class="txt">
    <div class="core">
    <h2 id="q1">What is ultraviolet, and why can’t the camera see it?</h2>
-   <p>Ultraviolet is light just beyond violet, with wavelengths too short for our eyes to see. Many flowers have ultraviolet patterns that bees can see and we can’t. A phone camera is made to see what we see, so Zoolens estimates ultraviolet from ordinary colour: an estimate, not a measurement.</p><p>Birds see ultraviolet too: <a href="../how-birds-see/">How birds see</a>.</p></div>
+   <p>It’s light just beyond violet, and your eyes can’t see it. Many flowers have ultraviolet patterns: there are flowers in your garden with markings only a bee can see. A phone camera is made to see what you see, so Zoolens estimates ultraviolet from ordinary colour.</p><p>Birds see it too: <a href="../how-birds-see/">How birds see</a>.</p></div>
   </div>
  </section>
 <section class="q" data-fx="" aria-labelledby="q2">
   <div class="txt">
    <div class="core">
    <h2 id="q2">Why is a bee’s view blurry and made of facets?</h2>
-   <p>A bee’s eye is made of many small units, each looking in a slightly different direction, about one to two degrees apart. Each one adds a single spot to the picture, so detail is coarse. The app draws them as a honeycomb, and the blur is exaggerated so it shows on a screen.</p></div>
+   <p>A bee’s eye is made of many small units, each looking in a slightly different direction, one to two degrees apart. Each adds a single spot to the picture, so detail is coarse. The app draws them as a honeycomb, with the blur exaggerated so it shows.</p></div>
   </div>
  </section>
 <section class="q" data-fx="demo" aria-labelledby="q3">
   <div class="txt">
    <div class="core">
    <h2 id="q3">How do bees see people?</h2>
-   <p>Blurry, and in other colours. Use your camera and look at yourself as a bee might. The picture stays in this browser tab. Nothing is recorded or sent.</p></div>
+   <p>Blurry, and in other colours. Stand in front of the camera and see for yourself. The picture stays in this tab: nothing is recorded or sent.</p></div>
    <div class="row qbtn"><button type="button" class="btn ghost" data-cam="demo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8h3.5l1.8-2.5h7.4L17.5 8H21v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg>Try it with your camera</button></div>
   </div>
  </section>

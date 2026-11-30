@@ -493,8 +493,24 @@ footer .f-links{display:grid;grid-template-columns:minmax(0,1fr);column-gap:1.5r
 footer .f-h{display:flex;align-items:center;min-height:2.75rem;width:auto;margin:0}
 footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 @media (min-width:60rem){footer .f-links{grid-template-columns:6.5rem minmax(0,1fr)}}
-.qbtn .btn{flex:0 0 auto}</style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do fish see the world?","description":"Most fish see in colour, and some, like the goldfish, also see ultraviolet. But fish eyes vary more than any other animal’s: a shark has only one kind of colour cone. Under water, red light fades first, so the deeper a fish lives, the bluer its world.","inLanguage":"en","datePublished":"2026-11-28","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/fish-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-fish-see/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How fish see","item":"https://xaviheras.github.io/zoolens/how-fish-see/"}]}]</script>
+.qbtn .btn{flex:0 0 auto}
+.topic.pinned[data-sweep] .q[data-fx]{min-height:0}
+.zoo-list{border:1px solid var(--line);border-radius:1rem;background:var(--card);overflow:hidden}
+.zoo-list details{border-top:1px solid var(--line)}
+.zoo-list details:first-child{border-top:0}
+.zoo-list summary{list-style:none;cursor:pointer;display:flex;gap:.25rem .75rem;flex-wrap:wrap;align-items:baseline;padding:.75rem 3rem .75rem 1.125rem;min-height:2.75rem;position:relative}
+.zoo-list summary::-webkit-details-marker{display:none}
+.zoo-list summary::after{content:"+";position:absolute;right:1.125rem;top:.6rem;font-weight:700;font-size:1.25rem}
+.zoo-list details[open] summary::after{content:"−"}
+.zoo-list .names{color:var(--sec)}
+.zoo-list details[open] .names{display:none}
+.zoo-list ul{list-style:none;margin:0;padding:0 1.125rem .5rem}
+.zoo-list li{padding:.5rem 0;border-top:1px solid var(--line)}
+.zoo .say{display:block;color:var(--sec)}
+.zoo-list details,.zoo-list details[open]{margin:0;padding:0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
+.zoo-list details:first-child{border-top:0}
+.zoo-list ul{border:0;border-radius:0;background:none;padding:0 1.125rem .5rem}</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do fish see the world?","description":"Most fish see in colour, and some, like the goldfish, also see ultraviolet. But fish eyes vary hugely: a shark has only one kind of colour cone. And under water red is the first colour to go, so the deeper a fish lives, the bluer its world.","inLanguage":"en","datePublished":"2026-11-28","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/fish-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-fish-see/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How fish see","item":"https://xaviheras.github.io/zoolens/how-fish-see/"}]}]</script>
 <script type="application/json" id="zl">{"lang":"en","img":"../img/","assets":"../assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can allow it in your browser’s settings.","noCam":"This browser can’t use a camera here. Try another browser or your phone.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{"goldfish":{"name":"Goldfish","who":"a goldfish","scene":"flowers","lab":"Goldfish \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Goldfish\u003c/b> · Extra-vivid colour and a wide, curved view; the ultraviolet part is estimated. A still here; live in the app.","aria":"Compare your eyes with a goldfish’s","vt":"%d% goldfish view","premium":true,"alt":"Right: the same photo with the Goldfish effect: extra-vivid colour."},"shark":{"name":"Shark","who":"a shark","scene":"dog","lab":"Shark \u003cspan class=\"prem\">Premium\u003c/span>","cap":"\u003cspan class=\"prem\">Premium\u003c/span> · \u003cb>Shark\u003c/b> · A blurry view in shades of one colour; where skin tones suggest something alive, a blue glow (an idea, not a sense). A still here; live in the app.","aria":"Compare your eyes with a shark’s","vt":"%d% shark view","premium":true,"alt":"Right: the same photo with the Shark effect: blurry and almost one colour, with a blue glow on the puppy."}},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
 <script src="../assets/site.js" defer></script>
 </head>
@@ -511,7 +527,7 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 <div class="wrap">
  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Zoolens</a> › <span aria-current="page">How fish see</span></nav>
  <h1>How do fish see the world?</h1>
- <p class="answer">Most fish see in colour, and some, like the goldfish, also see ultraviolet. But fish eyes vary more than any other animal’s: a shark has only one kind of colour cone. Under water, red light fades first, so the deeper a fish lives, the bluer its world.</p>
+ <p class="answer">Most fish see in colour, and some, like the goldfish, also see ultraviolet. But fish eyes vary hugely: a shark has only one kind of colour cone. And under water red is the first colour to go, so the deeper a fish lives, the bluer its world.</p>
  <div class="topic" id="demo" data-topic data-demo data-desk-pin data-facing="environment" data-eyes="goldfish,shark">
   <div class="stage-col"><div class="split" data-split data-scene="flowers" data-vt="%d% goldfish view">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-goldfish-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-goldfish-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-goldfish-p45.jpg"><source type="image/avif" srcset="../img/flowers-goldfish-sq.avif"><source type="image/webp" srcset="../img/flowers-goldfish-sq.webp"><img src="../img/flowers-goldfish-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-human-p45.jpg"><source type="image/avif" srcset="../img/flowers-human-sq.avif"><source type="image/webp" srcset="../img/flowers-human-sq.webp"><img src="../img/flowers-human-sq.jpg" width="800" height="800" alt="Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies. Right: the same photo with the Goldfish effect: extra-vivid colour." fetchpriority="high" decoding="async"></picture></div></div>
@@ -534,12 +550,12 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 <section class="q" aria-labelledby="q0">
   <div class="txt"><div class="core">
    <h2 id="q0">Can fish see colour?</h2>
-   <p>Most do. Across fish, the colours they are sensitive to run from ultraviolet to red, and the number of visual pigments goes from 1 to more than 40. In a study of 213 species, the most common case was three kinds of colour cone, like most people. The goldfish has four, one of them for ultraviolet.</p></div></div>
+   <p>Most do. Depending on the species, they see from ultraviolet to red, with anything from 1 to more than 40 visual pigments. In a study of 213 species, the most common case was three kinds of colour cone, like you. The goldfish has four, one for ultraviolet.</p></div></div>
  </section>
 <section class="q" aria-labelledby="q1">
   <div class="txt"><div class="core">
    <h2 id="q1">How do fish see underwater?</h2>
-   <p>Water filters light as it goes down. Red and orange are absorbed near the surface, and blue reaches deepest. That’s why a red fish in deep water looks black: there’s no red light left to bounce off it.</p></div></div>
+   <p>Water eats light colour by colour. Red and orange fade near the surface, and blue reaches deepest. That’s why a red fish in deep water looks black: there’s no red light left for it to reflect.</p></div></div>
  </section>
 <section class="q" data-eye="goldfish" aria-labelledby="q2">
   <div class="still" aria-hidden="true"><div class="split static" data-split data-scene="flowers">
@@ -549,12 +565,12 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 </div></div>
   <div class="txt"><div class="core">
    <h2 id="q2">How does a goldfish see?</h2>
-   <p>With four kinds of colour cones, one for ultraviolet, a goldfish sees a kind of light we can’t. Its round lens gives a wide, curved view. In Zoolens, the Goldfish view shows extra-vivid colour and a curved, wide picture; the ultraviolet part is estimated from ordinary colour.</p></div></div>
+   <p>With four kinds of colour cones, one for ultraviolet, a goldfish sees a kind of light you can’t. Its round lens gives a wide, curved view. In Zoolens, the Goldfish view has extra-vivid colour and a curved picture; the ultraviolet part is estimated from ordinary colour.</p></div></div>
  </section>
 <section class="q" aria-labelledby="q3">
   <div class="txt"><div class="core">
    <h2 id="q3">Why are fish eyes round?</h2>
-   <p>Under water, the front of the eye barely bends light, because water and eye are almost the same. So the work is done by the lens, which in fish is nearly a perfect sphere.</p></div></div>
+   <p>Under water, the front of the eye barely bends light, because water and eye are almost the same. The lens does the work, and in fish it’s nearly a perfect sphere.</p></div></div>
  </section>
 <section class="q" data-eye="shark" aria-labelledby="q4">
   <div class="still" aria-hidden="true"><div class="split static" data-split data-scene="dog">
@@ -564,7 +580,7 @@ footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 </div></div>
   <div class="txt"><div class="core">
    <h2 id="q4">How does a shark see?</h2>
-   <p>Sharks have a single kind of colour cone, so they probably see the world in shades of one colour. In Zoolens, the Shark view is a blurry grey-green. Where skin tones suggest something alive, it adds a flickering blue glow: an idea of its electric sense, not a picture of it.</p></div></div>
+   <p>It has a single kind of colour cone, so it probably sees the world in shades of one colour. In Zoolens it’s a blurry grey-green, and where skin tones suggest something alive, a flickering blue glow appears: an idea of its electric sense, not a picture of it.</p></div></div>
  </section>
    <section class="q" aria-labelledby="tbl-h"><h2 id="tbl-h">Fish eyes at a glance</h2>
   <div class="tblwrap"><table class="facts cmp"><thead><tr><th scope="col">Fish</th><th scope="col">Colour cones</th><th scope="col">What stands out</th></tr></thead><tbody><tr><th scope="row">Goldfish</th><td>4, one for ultraviolet</td><td>Vivid colour, wide curved view</td></tr><tr><th scope="row">Most fish studied</th><td>3 most often</td><td>Varies with where they live</td></tr><tr><th scope="row">Shark</th><td>1</td><td>Shades of one colour</td></tr><tr><th scope="row"><i>People, for comparison</i></th><td><i>3</i></td><td></td></tr></tbody></table></div></section>
