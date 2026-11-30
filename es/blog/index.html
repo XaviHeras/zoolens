@@ -548,11 +548,6 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .post-grid{display:grid;gap:1.5rem;margin-top:1.25rem}
 @media (min-width:40rem){.post-grid{grid-template-columns:1fr 1fr}}
 @media (min-width:60rem){.post-grid{grid-template-columns:repeat(3,1fr);gap:2.25rem}}
-.blog-try{margin-top:3.5rem}
-.landings{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
-@media (min-width:60rem){.landings{grid-template-columns:repeat(4,1fr)}}
-.landings a{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:3.25rem;padding:0 1.125rem;border-radius:1rem;background:var(--card);border:1px solid var(--line);font:800 1.0625rem/1.2 var(--display);color:var(--text);text-decoration:none}
-.landings a span{color:var(--link)}
 .post{display:grid;gap:0}
 @media (min-width:60rem){.post{grid-template-columns:minmax(0,44rem) minmax(0,17rem);column-gap:4rem;align-items:start}}
 .post-main{max-width:44rem;padding-top:1rem}
@@ -568,10 +563,12 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .post-fig .split{margin:0;border-radius:1.5rem;aspect-ratio:1/1;cursor:auto;max-width:34rem}
 .post-fig figcaption{font-size:1rem;color:var(--sec);margin-top:.625rem;line-height:1.5}
 .post-fig figcaption b{color:var(--text)}
-.post-toc{padding:1rem 1.25rem;border-radius:1.25rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
-.post-toc ol{margin:0;padding-left:1.25rem}
-.post-toc li{margin:0}
-.post-toc a{display:inline-flex;align-items:center;min-height:2.75rem}
+.post-toc{padding:.875rem 1.125rem;border-radius:1rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
+.post-toc .k{font-size:.75rem;margin-bottom:.25rem}
+.post-toc ol{margin:0;padding-left:1.125rem;font-size:.9375rem;line-height:1.35;color:var(--sec)}
+.post-toc li{margin:0;padding:.3rem 0}
+.post-toc a{color:var(--sec);text-decoration:none}
+.post-toc a:hover{color:var(--link);text-decoration:underline}
 .post-try{margin:2.5rem 0 1rem;padding:1.5rem;border-radius:1.5rem;background:#151244;color:#F7F4E6}
 .post-try h2{color:#F7F4E6;margin:0 0 .5rem;font-size:1.5rem}
 .post-try p{color:#C4C2E4}
@@ -593,7 +590,11 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .rail{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.25rem;padding:.25rem .25rem 1rem;scrollbar-width:thin}
 .rail .post-card{scroll-snap-align:start}
 @media (min-width:40rem){.rail{grid-auto-columns:calc((100% - 2.5rem) / 2.4)}}
-@media (min-width:60rem){.rail{grid-auto-columns:calc((100% - 4.5rem) / 3.2);gap:2.25rem}}</style>
+@media (min-width:60rem){.rail{grid-auto-columns:calc((100% - 4.5rem) / 3.2);gap:2.25rem}}
+.blog-filter{margin:1.25rem 0 0}
+.blog-filter .n{color:var(--sec);font-weight:600}
+.blog-filter .chip[aria-pressed=true] .n{color:#151244}
+.post-card[hidden]{display:none}</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Blog","name":"Blog: cómo ven los animales (y las personas)","description":"Preguntas concretas, respondidas con fuentes y con imágenes hechas con las mismas fórmulas que la app.","inLanguage":"es","url":"https://xaviheras.github.io/zoolens/es/blog/","author":{"@type":"Person","name":"Xavi Heras"},"blogPost":[{"@type":"BlogPosting","headline":"¿Funcionan las gafas para daltónicos?","url":"https://xaviheras.github.io/zoolens/es/blog/gafas-para-daltonicos/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"¿Por qué hay más hombres daltónicos? ¿Y las mujeres?","url":"https://xaviheras.github.io/zoolens/es/blog/daltonismo-en-mujeres/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"¿Ven la tele los perros y los gatos?","url":"https://xaviheras.github.io/zoolens/es/blog/ven-la-tele-los-perros/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"¿Por qué brillan los ojos de perros y gatos en las fotos?","url":"https://xaviheras.github.io/zoolens/es/blog/por-que-brillan-los-ojos/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"¿Al toro le enfada el rojo?","url":"https://xaviheras.github.io/zoolens/es/blog/toro-color-rojo/","datePublished":"2026-11-30"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://xaviheras.github.io/zoolens/es/blog/"}]}]</script>
 </head>
 <body>
@@ -609,7 +610,8 @@ h1{hyphens:manual;-webkit-hyphens:manual}
  <nav class="crumbs" aria-label="Ruta de navegación"><a href="../../es/">Zoolens</a> › <span aria-current="page">Blog</span></nav>
  <h1>Blog: cómo ven los animales (y las personas)</h1>
  <p class="answer">Preguntas concretas, respondidas con fuentes y con imágenes hechas con las mismas fórmulas que la app.</p>
- <article class="post-card feat">
+ <div class="chips blog-filter" role="group" aria-label="Filtrar artículos por tema" data-filter hidden><button type="button" class="chip" aria-pressed="true" data-cat="all">Todos <span class="n">5</span></button><button type="button" class="chip" aria-pressed="false" data-cat="animals">Animales <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-cat="cb">Daltonismo <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-cat="myths">Mitos <span class="n">1</span></button></div>
+ <article class="post-card feat" data-cat="cb">
   <div class="post-pic"><div class="split static" data-split data-scene="flowers">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/flowers-protanopia-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/flowers-protanopia-p45.webp"><source media="(min-width: 960px)" srcset="../../img/flowers-protanopia-p45.jpg"><source type="image/avif" srcset="../../img/flowers-protanopia-sq.avif"><source type="image/webp" srcset="../../img/flowers-protanopia-sq.webp"><img src="../../img/flowers-protanopia-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/flowers-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/flowers-human-p45.webp"><source media="(min-width: 960px)" srcset="../../img/flowers-human-p45.jpg"><source type="image/avif" srcset="../../img/flowers-human-sq.avif"><source type="image/webp" srcset="../../img/flowers-human-sq.webp"><img src="../../img/flowers-human-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Tus ojos</span><span class="ctl lab lab-r">Sin rojo <span class="free">Gratis</span></span>
@@ -620,7 +622,7 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <p>Cambian cómo se ven los colores, pero no curan el daltonismo. Qué dicen los estudios y para quién pueden servir.</p><p class="more" aria-hidden="true">Leer el artículo →</p></div>
  </article>
  <section class="posts" aria-labelledby="latest-h"><h2 id="latest-h">Últimos artículos</h2>
-  <div class="post-grid"><article class="post-card">
+  <div class="post-grid"><article class="post-card" data-cat="cb">
   <div class="post-pic"><div class="split static" data-split data-scene="chart">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/chart-deuteranopia-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/chart-deuteranopia-p45.webp"><source media="(min-width: 960px)" srcset="../../img/chart-deuteranopia-p45.jpg"><source type="image/avif" srcset="../../img/chart-deuteranopia-sq.avif"><source type="image/webp" srcset="../../img/chart-deuteranopia-sq.webp"><img src="../../img/chart-deuteranopia-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/chart-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/chart-human-p45.webp"><source media="(min-width: 960px)" srcset="../../img/chart-human-p45.jpg"><source type="image/avif" srcset="../../img/chart-human-sq.avif"><source type="image/webp" srcset="../../img/chart-human-sq.webp"><img src="../../img/chart-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Tus ojos</span><span class="ctl lab lab-r">Sin verde <span class="free">Gratis</span></span>
@@ -630,27 +632,27 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <h3 class="post-h"><a href="../../es/blog/daltonismo-en-mujeres/">¿Por qué hay más hombres daltónicos? ¿Y las mujeres?</a></h3>
   <p>Se hereda en el cromosoma X: por eso afecta a unos 8 de cada 100 hombres y a muchas menos mujeres.</p></div>
  </article>
-  <article class="post-card">
+  <article class="post-card" data-cat="animals">
   <div class="post-pic"><div class="split static" data-split data-scene="dog">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../../img/dog-dog-sq.avif"><source type="image/webp" srcset="../../img/dog-dog-sq.webp"><img src="../../img/dog-dog-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-human-p45.jpg"><source type="image/avif" srcset="../../img/dog-human-sq.avif"><source type="image/webp" srcset="../../img/dog-human-sq.webp"><img src="../../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Tus ojos</span><span class="ctl lab lab-r">Perro <span class="free">Gratis</span></span>
  <div class="ctl line" aria-hidden="true"></div>
 </div></div>
-  <div class="post-body"><p class="kicker"><span class="post-tag">Perros y gatos</span></p>
+  <div class="post-body"><p class="kicker"><span class="post-tag">Animales</span></p>
   <h3 class="post-h"><a href="../../es/blog/ven-la-tele-los-perros/">¿Ven la tele los perros y los gatos?</a></h3>
   <p>Los perros notan el parpadeo más rápido que nosotros. Qué ven en la pantalla y qué les llama la atención.</p></div>
  </article>
-  <article class="post-card">
+  <article class="post-card" data-cat="animals">
   <div class="post-pic"><div class="split static" data-split data-scene="dog">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-cat-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-cat-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-cat-p45.jpg"><source type="image/avif" srcset="../../img/dog-cat-sq.avif"><source type="image/webp" srcset="../../img/dog-cat-sq.webp"><img src="../../img/dog-cat-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-human-p45.jpg"><source type="image/avif" srcset="../../img/dog-human-sq.avif"><source type="image/webp" srcset="../../img/dog-human-sq.webp"><img src="../../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Tus ojos</span><span class="ctl lab lab-r">Gato <span class="free">Gratis</span></span>
  <div class="ctl line" aria-hidden="true"></div>
 </div></div>
-  <div class="post-body"><p class="kicker"><span class="post-tag">Perros y gatos</span></p>
+  <div class="post-body"><p class="kicker"><span class="post-tag">Animales</span></p>
   <h3 class="post-h"><a href="../../es/blog/por-que-brillan-los-ojos/">¿Por qué brillan los ojos de perros y gatos en las fotos?</a></h3>
   <p>Una capa detrás de la retina refleja la luz. Por eso ven mejor de noche, y por eso a nosotros nos salen rojos.</p></div>
  </article>
-  <article class="post-card">
+  <article class="post-card" data-cat="myths">
   <div class="post-pic"><div class="split static" data-split data-scene="dog">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../../img/dog-dog-sq.avif"><source type="image/webp" srcset="../../img/dog-dog-sq.webp"><img src="../../img/dog-dog-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../../img/dog-human-p45.jpg"><source type="image/avif" srcset="../../img/dog-human-sq.avif"><source type="image/webp" srcset="../../img/dog-human-sq.webp"><img src="../../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Tus ojos</span><span class="ctl lab lab-r">Perro <span class="free">Gratis</span></span>
@@ -660,8 +662,6 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <h3 class="post-h"><a href="../../es/blog/toro-color-rojo/">¿Al toro le enfada el rojo?</a></h3>
   <p>El ganado no ve el rojo como nosotros. Lo que le hace embestir es sobre todo el movimiento.</p></div>
  </article></div></section>
- <section class="sect blog-try" aria-labelledby="try-h"><h2 id="try-h">Pruébalo con tu foto</h2><p class="lead">Cada animal tiene su página, con la demo gratis en el navegador.</p>
-  <ul class="landings"><li><a href="../../es/como-ven-los-perros/">Cómo ven los perros<span aria-hidden="true">→</span></a></li><li><a href="../../es/como-ven-los-gatos/">Cómo ven los gatos<span aria-hidden="true">→</span></a></li><li><a href="../../es/como-ven-las-abejas/">Cómo ven las abejas<span aria-hidden="true">→</span></a></li><li><a href="../../es/simulador-daltonismo/">Simulador de daltonismo<span aria-hidden="true">→</span></a></li><li><a href="../../es/como-ve-un-bebe/">Cómo ve un bebé<span aria-hidden="true">→</span></a></li><li><a href="../../es/como-ven-los-peces/">Cómo ven los peces<span aria-hidden="true">→</span></a></li><li><a href="../../es/como-ven-los-pajaros/">Cómo ven los pájaros<span aria-hidden="true">→</span></a></li><li><a href="../../es/como-ven-los-animales/">Cómo ven los animales<span aria-hidden="true">→</span></a></li></ul></section>
 </div>
 <section class="band band-gold" aria-labelledby="close-h"><div class="wrap"><div class="closing">
  <h2 id="close-h">¿Lo pruebas en tu móvil?</h2>
@@ -712,5 +712,6 @@ addEventListener('scroll',function(){var p=scrollY>innerHeight*0.9;if(p!==past){
 if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){seen+=e.isIntersecting?1:-1;if(seen<0)seen=0;});upd();});d.querySelectorAll('.stores,#newsletter').forEach(function(el){io.observe(el)});}
 bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('zl-getbar','x')}catch(e){}});})();
 (function(){var d=document;d.querySelectorAll('[data-dialog]').forEach(function(a){var dl=d.getElementById(a.getAttribute('data-dialog'));if(!dl||!dl.showModal)return;a.addEventListener('click',function(e){e.preventDefault();dl.showModal();});dl.addEventListener('click',function(e){if(e.target===dl||e.target.closest('[data-dialog-close]'))dl.close();});});})();</script>
+<script>(function(){var f=document.querySelector('[data-filter]');if(!f)return;f.hidden=false;var b=f.querySelectorAll('button'),c=document.querySelectorAll('.post-card[data-cat]');b.forEach(function(x){x.addEventListener('click',function(){var k=x.dataset.cat;b.forEach(function(y){y.setAttribute('aria-pressed',y===x);});c.forEach(function(e){e.hidden=k!=='all'&&e.dataset.cat!==k;});});});})()</script>
 </body>
 </html>

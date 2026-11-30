@@ -548,11 +548,6 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .post-grid{display:grid;gap:1.5rem;margin-top:1.25rem}
 @media (min-width:40rem){.post-grid{grid-template-columns:1fr 1fr}}
 @media (min-width:60rem){.post-grid{grid-template-columns:repeat(3,1fr);gap:2.25rem}}
-.blog-try{margin-top:3.5rem}
-.landings{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
-@media (min-width:60rem){.landings{grid-template-columns:repeat(4,1fr)}}
-.landings a{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:3.25rem;padding:0 1.125rem;border-radius:1rem;background:var(--card);border:1px solid var(--line);font:800 1.0625rem/1.2 var(--display);color:var(--text);text-decoration:none}
-.landings a span{color:var(--link)}
 .post{display:grid;gap:0}
 @media (min-width:60rem){.post{grid-template-columns:minmax(0,44rem) minmax(0,17rem);column-gap:4rem;align-items:start}}
 .post-main{max-width:44rem;padding-top:1rem}
@@ -568,10 +563,12 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .post-fig .split{margin:0;border-radius:1.5rem;aspect-ratio:1/1;cursor:auto;max-width:34rem}
 .post-fig figcaption{font-size:1rem;color:var(--sec);margin-top:.625rem;line-height:1.5}
 .post-fig figcaption b{color:var(--text)}
-.post-toc{padding:1rem 1.25rem;border-radius:1.25rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
-.post-toc ol{margin:0;padding-left:1.25rem}
-.post-toc li{margin:0}
-.post-toc a{display:inline-flex;align-items:center;min-height:2.75rem}
+.post-toc{padding:.875rem 1.125rem;border-radius:1rem;background:var(--card);border:1px solid var(--line);margin:0 0 1rem}
+.post-toc .k{font-size:.75rem;margin-bottom:.25rem}
+.post-toc ol{margin:0;padding-left:1.125rem;font-size:.9375rem;line-height:1.35;color:var(--sec)}
+.post-toc li{margin:0;padding:.3rem 0}
+.post-toc a{color:var(--sec);text-decoration:none}
+.post-toc a:hover{color:var(--link);text-decoration:underline}
 .post-try{margin:2.5rem 0 1rem;padding:1.5rem;border-radius:1.5rem;background:#151244;color:#F7F4E6}
 .post-try h2{color:#F7F4E6;margin:0 0 .5rem;font-size:1.5rem}
 .post-try p{color:#C4C2E4}
@@ -593,7 +590,11 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .rail{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.25rem;padding:.25rem .25rem 1rem;scrollbar-width:thin}
 .rail .post-card{scroll-snap-align:start}
 @media (min-width:40rem){.rail{grid-auto-columns:calc((100% - 2.5rem) / 2.4)}}
-@media (min-width:60rem){.rail{grid-auto-columns:calc((100% - 4.5rem) / 3.2);gap:2.25rem}}</style>
+@media (min-width:60rem){.rail{grid-auto-columns:calc((100% - 4.5rem) / 3.2);gap:2.25rem}}
+.blog-filter{margin:1.25rem 0 0}
+.blog-filter .n{color:var(--sec);font-weight:600}
+.blog-filter .chip[aria-pressed=true] .n{color:#151244}
+.post-card[hidden]{display:none}</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Blog","name":"Blog: how animals (and people) see","description":"Specific questions, answered with sources and with pictures made with the same maths as the app.","inLanguage":"en","url":"https://xaviheras.github.io/zoolens/blog/","author":{"@type":"Person","name":"Xavi Heras"},"blogPost":[{"@type":"BlogPosting","headline":"Do colour-blind glasses work?","url":"https://xaviheras.github.io/zoolens/blog/color-blind-glasses/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"Why are more men colour-blind? And women?","url":"https://xaviheras.github.io/zoolens/blog/colour-blindness-in-women/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"Can dogs and cats see TV?","url":"https://xaviheras.github.io/zoolens/blog/can-dogs-see-tv/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"Why do dogs' and cats' eyes glow in photos?","url":"https://xaviheras.github.io/zoolens/blog/why-animal-eyes-glow/","datePublished":"2026-11-30"},{"@type":"BlogPosting","headline":"Do bulls hate red?","url":"https://xaviheras.github.io/zoolens/blog/do-bulls-hate-red/","datePublished":"2026-11-30"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://xaviheras.github.io/zoolens/blog/"}]}]</script>
 </head>
 <body>
@@ -609,7 +610,8 @@ h1{hyphens:manual;-webkit-hyphens:manual}
  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Zoolens</a> › <span aria-current="page">Blog</span></nav>
  <h1>Blog: how animals (and people) see</h1>
  <p class="answer">Specific questions, answered with sources and with pictures made with the same maths as the app.</p>
- <article class="post-card feat">
+ <div class="chips blog-filter" role="group" aria-label="Filter posts by topic" data-filter hidden><button type="button" class="chip" aria-pressed="true" data-cat="all">All <span class="n">5</span></button><button type="button" class="chip" aria-pressed="false" data-cat="animals">Animals <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-cat="cb">Colour blindness <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-cat="myths">Myths <span class="n">1</span></button></div>
+ <article class="post-card feat" data-cat="cb">
   <div class="post-pic"><div class="split static" data-split data-scene="flowers">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-protanopia-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-protanopia-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-protanopia-p45.jpg"><source type="image/avif" srcset="../img/flowers-protanopia-sq.avif"><source type="image/webp" srcset="../img/flowers-protanopia-sq.webp"><img src="../img/flowers-protanopia-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-human-p45.jpg"><source type="image/avif" srcset="../img/flowers-human-sq.avif"><source type="image/webp" srcset="../img/flowers-human-sq.webp"><img src="../img/flowers-human-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Red-blind <span class="free">Free</span></span>
@@ -620,7 +622,7 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <p>They change how colours look, but they don't cure colour blindness. What studies say, and who they may help.</p><p class="more" aria-hidden="true">Read the post →</p></div>
  </article>
  <section class="posts" aria-labelledby="latest-h"><h2 id="latest-h">Latest posts</h2>
-  <div class="post-grid"><article class="post-card">
+  <div class="post-grid"><article class="post-card" data-cat="cb">
   <div class="post-pic"><div class="split static" data-split data-scene="chart">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/chart-deuteranopia-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/chart-deuteranopia-p45.webp"><source media="(min-width: 960px)" srcset="../img/chart-deuteranopia-p45.jpg"><source type="image/avif" srcset="../img/chart-deuteranopia-sq.avif"><source type="image/webp" srcset="../img/chart-deuteranopia-sq.webp"><img src="../img/chart-deuteranopia-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/chart-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/chart-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/chart-human-p45.jpg"><source type="image/avif" srcset="../img/chart-human-sq.avif"><source type="image/webp" srcset="../img/chart-human-sq.webp"><img src="../img/chart-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Green-blind <span class="free">Free</span></span>
@@ -630,27 +632,27 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <h3 class="post-h"><a href="../blog/colour-blindness-in-women/">Why are more men colour-blind? And women?</a></h3>
   <p>It's inherited on the X chromosome: that's why it affects about 8 in 100 men and far fewer women.</p></div>
  </article>
-  <article class="post-card">
+  <article class="post-card" data-cat="animals">
   <div class="post-pic"><div class="split static" data-split data-scene="dog">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../img/dog-dog-sq.avif"><source type="image/webp" srcset="../img/dog-dog-sq.webp"><img src="../img/dog-dog-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-human-p45.jpg"><source type="image/avif" srcset="../img/dog-human-sq.avif"><source type="image/webp" srcset="../img/dog-human-sq.webp"><img src="../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Dog <span class="free">Free</span></span>
  <div class="ctl line" aria-hidden="true"></div>
 </div></div>
-  <div class="post-body"><p class="kicker"><span class="post-tag">Dogs and cats</span></p>
+  <div class="post-body"><p class="kicker"><span class="post-tag">Animals</span></p>
   <h3 class="post-h"><a href="../blog/can-dogs-see-tv/">Can dogs and cats see TV?</a></h3>
   <p>Dogs notice flicker faster than we do. What they see on screen, and what catches their eye.</p></div>
  </article>
-  <article class="post-card">
+  <article class="post-card" data-cat="animals">
   <div class="post-pic"><div class="split static" data-split data-scene="dog">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-cat-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-cat-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-cat-p45.jpg"><source type="image/avif" srcset="../img/dog-cat-sq.avif"><source type="image/webp" srcset="../img/dog-cat-sq.webp"><img src="../img/dog-cat-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-human-p45.jpg"><source type="image/avif" srcset="../img/dog-human-sq.avif"><source type="image/webp" srcset="../img/dog-human-sq.webp"><img src="../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Cat <span class="free">Free</span></span>
  <div class="ctl line" aria-hidden="true"></div>
 </div></div>
-  <div class="post-body"><p class="kicker"><span class="post-tag">Dogs and cats</span></p>
+  <div class="post-body"><p class="kicker"><span class="post-tag">Animals</span></p>
   <h3 class="post-h"><a href="../blog/why-animal-eyes-glow/">Why do dogs' and cats' eyes glow in photos?</a></h3>
   <p>A layer behind the retina reflects light. That's why they see better at night, and why ours turn red.</p></div>
  </article>
-  <article class="post-card">
+  <article class="post-card" data-cat="myths">
   <div class="post-pic"><div class="split static" data-split data-scene="dog">
  <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../img/dog-dog-sq.avif"><source type="image/webp" srcset="../img/dog-dog-sq.webp"><img src="../img/dog-dog-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-human-p45.jpg"><source type="image/avif" srcset="../img/dog-human-sq.avif"><source type="image/webp" srcset="../img/dog-human-sq.webp"><img src="../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Dog <span class="free">Free</span></span>
@@ -660,8 +662,6 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <h3 class="post-h"><a href="../blog/do-bulls-hate-red/">Do bulls hate red?</a></h3>
   <p>Cattle don't see red the way we do. What makes a bull charge is mostly movement.</p></div>
  </article></div></section>
- <section class="sect blog-try" aria-labelledby="try-h"><h2 id="try-h">Try it on your photo</h2><p class="lead">Each animal has its own page, with the free demo in your browser.</p>
-  <ul class="landings"><li><a href="../how-dogs-see/">How dogs see<span aria-hidden="true">→</span></a></li><li><a href="../how-cats-see/">How cats see<span aria-hidden="true">→</span></a></li><li><a href="../how-bees-see/">How bees see<span aria-hidden="true">→</span></a></li><li><a href="../color-blind-simulator/">Colour-blind simulator<span aria-hidden="true">→</span></a></li><li><a href="../how-babies-see/">How babies see<span aria-hidden="true">→</span></a></li><li><a href="../how-fish-see/">How fish see<span aria-hidden="true">→</span></a></li><li><a href="../how-birds-see/">How birds see<span aria-hidden="true">→</span></a></li><li><a href="../how-animals-see/">How animals see<span aria-hidden="true">→</span></a></li></ul></section>
 </div>
 <section class="band band-gold" aria-labelledby="close-h"><div class="wrap"><div class="closing">
  <h2 id="close-h">Want to try it on your phone?</h2>
@@ -712,5 +712,6 @@ addEventListener('scroll',function(){var p=scrollY>innerHeight*0.9;if(p!==past){
 if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){seen+=e.isIntersecting?1:-1;if(seen<0)seen=0;});upd();});d.querySelectorAll('.stores,#newsletter').forEach(function(el){io.observe(el)});}
 bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('zl-getbar','x')}catch(e){}});})();
 (function(){var d=document;d.querySelectorAll('[data-dialog]').forEach(function(a){var dl=d.getElementById(a.getAttribute('data-dialog'));if(!dl||!dl.showModal)return;a.addEventListener('click',function(e){e.preventDefault();dl.showModal();});dl.addEventListener('click',function(e){if(e.target===dl||e.target.closest('[data-dialog-close]'))dl.close();});});})();</script>
+<script>(function(){var f=document.querySelector('[data-filter]');if(!f)return;f.hidden=false;var b=f.querySelectorAll('button'),c=document.querySelectorAll('.post-card[data-cat]');b.forEach(function(x){x.addEventListener('click',function(){var k=x.dataset.cat;b.forEach(function(y){y.setAttribute('aria-pressed',y===x);});c.forEach(function(e){e.hidden=k!=='all'&&e.dataset.cat!==k;});});});})()</script>
 </body>
 </html>
