@@ -10,11 +10,11 @@
 <link rel="alternate" hreflang="es" href="https://xaviheras.github.io/zoolens/es/como-ven-los-perros/">
 <link rel="alternate" hreflang="x-default" href="https://xaviheras.github.io/zoolens/how-dogs-see/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F7F4E6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151244" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#151244" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1F1C5C" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Zoolens">
-<meta property="og:title" content="How do dogs see? Try it with your camera">
+<meta property="og:title" content="How do dogs see?">
 <meta property="og:description" content="How dogs see: blues and yellows, but reds and greens look alike. Detail is softer, about 20/75 against our 20/20. Try the simulation with your camera.">
 <meta property="og:url" content="https://xaviheras.github.io/zoolens/how-dogs-see/">
 <meta property="og:image" content="https://xaviheras.github.io/zoolens/og/dogs-en.jpg">
@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<script>(function(d){var u=navigator.userAgent,o=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'ios':/Android/.test(u)?'android':'other';d.className+=' js os-'+o+(location.hash?' hash':'')})(document.documentElement)</script>
+<script>(function(d){var u=navigator.userAgent,q=/[?&]platform=(ios|android|desktop|other)(?![a-z])/.exec(location.search),o=q?(q[1]==='desktop'?'other':q[1]):/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'ios':/Android/.test(u)?'android':'other';d.className+=' js os-'+o+(location.hash?' hash':'')})(document.documentElement)</script>
 <style>:root{--bg:#F7F4E6;--card:#FFFFFF;--soft:#EFEAD3;--text:#151244;--sec:#4A4A6A;--link:#064C55;--gold:#E7C547;--indigo:#151244;
 --line:rgba(21,18,68,.18);--glass:rgba(21,18,68,.75);--btn:#151244;--btntext:#F7F4E6;--focus:#064C55;--err:#8F1D14;--errbg:#FFFFFF;--head:rgba(247,244,230,.92);
 --display:ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif;
@@ -48,7 +48,8 @@ a{color:var(--link);text-underline-offset:.18em}
 .hdr .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem;min-height:var(--hh);padding-top:.375rem;padding-bottom:.375rem}
 .hdr nav{display:flex;flex-wrap:wrap;gap:.5rem}
 .hdr.tall{position:relative}
-h1,h2,h3{hyphens:auto;-webkit-hyphens:auto}
+html{hyphens:manual;-webkit-hyphens:manual}
+h1,h2,h3{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal}
 .chip{max-width:100%;flex-wrap:wrap}
 .hdr.tight .word{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .brand{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;min-width:2.75rem;font:800 1.25rem/1 var(--display);color:var(--text);text-decoration:none;margin-right:auto}
@@ -367,6 +368,7 @@ html,body{background:#fff!important;color:#000!important;font-size:11pt}
 .also{display:none;margin:.375rem 0 0;font-size:1rem;color:var(--sec)}
 .also a{display:inline-block;padding:.625rem 0;margin:-.625rem 0}
 html.os-ios .b-and,html.os-android .b-ios{display:none}
+html.os-ios .badgerow .b-and,html.os-android .badgerow .b-ios{display:inline-flex}
 .os-ios .also-ios,.os-android .also-and{display:block}
 .qr{display:none}
 @media (min-width:56rem){.os-other .qr,html:not(.js) .qr{display:flex;align-items:center;gap:1rem;margin-top:1rem}.qr svg{border-radius:.5rem;flex:none}.qr p{margin:0;max-width:14rem;font-size:1rem;color:var(--sec)}}
@@ -488,7 +490,7 @@ dialog.sheet::backdrop{background:rgba(21,18,68,.55)}
 .after{padding-bottom:2.5rem}
 .after .srcs{padding-top:1rem}
 .tblwrap{overflow-x:auto}
-main:has(>.band-gold:last-child)+.newsletter{margin-top:0;border-top:0}
+main:has(>.band-gold:last-child)+.newsletter,main:has(>.ex-band:last-child)+.newsletter{margin-top:0;border-top:0}
 footer .f-links{display:grid;grid-template-columns:minmax(0,1fr);column-gap:1.5rem;align-items:start}
 footer .f-h{display:flex;align-items:center;min-height:2.75rem;width:auto;margin:0}
 footer .f-list{display:flex;flex-wrap:wrap;column-gap:1.25rem}
@@ -595,9 +597,202 @@ h1{hyphens:manual;-webkit-hyphens:manual}
 .blog-filter{margin:1.25rem 0 0}
 .blog-filter .n{color:var(--sec);font-weight:600}
 .blog-filter .chip[aria-pressed=true] .n{color:#151244}
-.post-card[hidden]{display:none}</style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do dogs see? Try it with your camera","description":"Your dog sees blues and yellows, but reds and greens look alike to them. Fine detail looks softer than it does to you, about 20/75 against 20/20, and they notice movement straight away.","inLanguage":"en","datePublished":"2026-11-14","dateModified":"2026-11-29","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/dogs-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-dogs-see/","mentions":{"@type":"MobileApplication","@id":"https://xaviheras.github.io/zoolens/#app","name":"Zoolens"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How dogs see","item":"https://xaviheras.github.io/zoolens/how-dogs-see/"}]}]</script>
-<script type="application/json" id="zl">{"lang":"en","img":"../img/","assets":"../assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can allow it in your browser’s settings.","noCam":"This browser can’t use a camera here. Try another browser or your phone.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{"dog":{"name":"Dog","who":"a dog","scene":"dog","lab":"Dog \u003cspan class=\"free\">Free\u003c/span>","cap":"\u003cb>Dog\u003c/b> · Reds and greens look alike; blues and yellows stay.","aria":"Compare your eyes with a dog’s","vt":"%d% dog view","vis":"Dog vision","file":"zoolens-dog-vision.jpg","premium":false,"alt":"Right: the same photo with Zoolens’s Dog effect: the red ball fades towards the colour of the grass."}},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
+.post-card[hidden]{display:none}
+:root{--ease:cubic-bezier(.2,.8,.25,1);--lime:#D6DB3E}
+.hdr{background:#151244;border-bottom:1px solid rgba(247,244,230,.24);-webkit-backdrop-filter:none;backdrop-filter:none}
+@media (prefers-color-scheme:dark){.hdr{background:#1F1C5C}}
+.hdr .brand{color:#F7F4E6}
+.hdr .brand .logo-l{display:none}.hdr .brand .logo-d{display:block}
+.hdr .pill{color:#F7F4E6;border-color:rgba(247,244,230,.4)}
+.hdr .pill.solid{background:#E7C547;border-color:#E7C547;color:#151244}
+.hdr :focus-visible{outline-color:#E7C547}
+.getbar.dock{opacity:0;visibility:hidden;transition:opacity .32s var(--ease),visibility 0s linear .32s}
+.getbar.dock.on{opacity:1;visibility:visible;transition:opacity .32s var(--ease)}
+.dock p{font:800 1rem/1.3 var(--display)}
+.dock a,html.os-ios .dock .b-and,html.os-android .dock .b-ios{display:none}
+html.os-ios .dock .b-ios,html.os-android .dock .b-and{display:inline-flex}
+html.has-dock footer{padding-bottom:calc(6.25rem + env(safe-area-inset-bottom))}
+@media (prefers-reduced-motion:reduce){.getbar.dock,.getbar.dock.on{transition-duration:.12s}}
+.badgerow{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:1rem 0 0}
+.badgerow a{display:inline-flex;align-items:center;min-height:2.75rem}
+.badgerow img{height:52px;width:auto}
+.os-ios .badgerow .b-and img{height:44px}
+.os-android .badgerow .b-and{order:-1}
+.os-android .badgerow .b-ios img{height:44px}
+.ex{--m:1rem;font-size:1.0625rem;line-height:1.5}
+.ex h1{font:800 clamp(1.75rem,7.4vw,3.25rem)/1.12 var(--display);margin:1rem 0 .875rem;letter-spacing:-.01em}
+.ex h2{font:800 clamp(1.5rem,6vw,2.375rem)/1.2 var(--display);margin:0 0 .75rem}
+.ex h3{font:800 1.1875rem/1.3 var(--display);margin:1.5rem 0 .375rem}
+.ex p{margin:0 0 .875rem}
+.ex .label{font-size:1rem;line-height:1.45;color:var(--sec);margin:.625rem 0 0;padding-top:.5rem;border-top:2px solid var(--text);max-width:40rem}
+.ex .label b{font-weight:800;color:var(--text);font-family:var(--display)}
+.ex .label .linkbtn{display:inline-flex;font-size:1rem;font-weight:800;min-height:2.75rem;vertical-align:middle}
+.ex .fine{font-size:1rem;color:var(--sec)}
+.ex .free{font-size:1rem}
+.ex-sect{padding:2.5rem 0}
+.ex-sect+.ex-sect{border-top:1px solid var(--line)}
+.ex-soft{background:var(--soft)}
+.ex-soft+.ex-sect,.ex-gold+.ex-sect,.ex-band+*{border-top:0}
+.ex-gold{background:#E7C547;color:#151244}
+.ex-gold h2,.ex-gold h3,.ex-gold p,.ex-gold .fine,.ex-gold .note{color:#151244}
+.ex-gold a{color:#151244}
+.ex-gold :focus-visible{outline-color:#151244}
+.ex-gold .btn.gold{background:#151244;border-color:#151244;color:#F7F4E6}
+.photo-todo{margin:0 0 .75rem;padding:.75rem 1rem;border:3px dashed #D1267A;border-radius:.875rem;background:#FFF0F6;color:#5A0B30;font-size:1rem;line-height:1.45;max-width:44rem}
+.photo-todo b{color:#A0124F}
+.ex .btn.gold{min-height:3rem}
+.ex .btn.gold span{pointer-events:none}
+.ex .checks li::before{border-color:currentColor}
+.ex .checks li{line-height:1.45}
+.ex-plate{margin:0}
+.ex .split{margin:0 calc(-1 * var(--m));border-radius:0;aspect-ratio:auto}
+.ex .split .lyr img{object-position:50% 50%}
+@media (min-width:36rem){.ex .split{margin:0;border-radius:1.25rem}}
+.bar:empty,.ex .bar:not(:has(*:not([hidden]))){display:none}
+.ex .note{margin:.75rem 0 0}
+.ex-hero{padding:0 0 1.5rem}
+.hero-demo .ex-copy{padding-bottom:.75rem}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:0}
+.door{display:inline-flex;align-items:center;justify-content:center;gap:.375rem;min-height:3rem;padding:.375rem .5rem;border-radius:999px;border:2px solid var(--text);background:transparent;color:var(--text);font:800 1.0625rem/1.15 var(--display);cursor:pointer;transition:background-color .32s var(--ease),color .32s var(--ease),transform .12s ease-out;flex-wrap:wrap;text-align:center}
+.door[aria-checked=true]{background:#151244;border-color:#151244;color:#F7F4E6}
+@media (prefers-color-scheme:dark){.door[aria-checked=true]{background:#F7F4E6;border-color:#F7F4E6;color:#151244}}
+.door:active{transform:translateY(2px)}
+.door .free{font-size:1rem;line-height:1.35}
+.hero-demo .label{min-height:4.7em}
+.trust{font:800 1rem/1.3 var(--display);margin:.25rem 0 0!important}
+.hero-demo .split{height:280px}
+.l-hero .split{height:300px}
+@media (max-height:700px){.hero-demo .split{height:max(240px,calc(100svh - 24.5rem))}}
+.ex .handle{top:50%}
+.ex-try h3{margin-top:1.75rem}
+.ex-try .btn{margin-top:.25rem}
+.views{list-style:none;padding:0;margin:.25rem 0 0;color:var(--sec);line-height:2}
+.views li{display:inline;white-space:nowrap}
+.views li:not(:last-child)::after{content:"·";margin-left:.375rem;color:var(--sec)}
+.views a{font-weight:700}
+.cb-demo .chips{margin:0 0 .75rem}
+.cb-demo .split{aspect-ratio:4/3}
+.cb-demo .split.sbs .lyr>*,.cb-demo .split.sbs .lyr img{object-fit:cover}
+.cb-demo .split[data-scene=chart]{background:#F7F4E6}
+.cb-demo .split[data-scene=chart] .lyr img{object-fit:contain}
+.cb-demo .split{view-transition-name:cbplate}
+::view-transition-group(cbplate){animation-duration:.32s;animation-timing-function:var(--ease)}
+.tabs{display:inline-flex;gap:.25rem;margin:.75rem 0 0;padding:.25rem;border-radius:999px;background:var(--soft)}
+.tab{min-height:2.75rem;min-width:2.75rem;padding:0 1rem;border-radius:999px;border:0;background:transparent;color:var(--text);font:800 1rem/1 var(--display);cursor:pointer;transition:background-color .32s var(--ease)}
+.tab[aria-pressed=true]{background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:.375rem;margin:1rem calc(-1 * var(--m)) 0}
+@media (min-width:36rem){.grid4{margin:1rem 0 0;gap:.5rem}}
+.g-tile{position:relative;aspect-ratio:1/1;overflow:hidden;background:#2A2760}
+@media (min-width:36rem){.g-tile{border-radius:1rem}}
+.g-tile img{width:100%;height:100%;object-fit:cover}
+.g-tile .lab{position:absolute;left:.5rem;top:.5rem;z-index:2}
+.g-lab{position:absolute;left:.5rem;bottom:.5rem;right:.5rem;width:max-content;max-width:calc(100% - 1rem);display:inline-flex;align-items:center;gap:.25rem;padding:.25rem .625rem;border-radius:.875rem;background:rgba(21,18,68,.82);color:#fff;font:800 1rem/1.25 var(--display)}
+.g-lab.ok{background:var(--lime);color:#151244}
+.tk{width:1rem;height:1rem;flex:none}
+.verdict{display:flex;gap:.625rem;align-items:flex-start;margin-top:1rem!important}
+.tick-lime{flex:none;display:grid;place-items:center;width:1.75rem;height:1.75rem;border-radius:50%;background:var(--lime);color:#151244;margin-top:.0625rem}
+.tick-lime .tk{width:1.125rem;height:1.125rem}
+.verdict b{font-family:var(--display);font-weight:800}
+a.more{font-weight:700}
+.pic916{width:min(100%,17rem);aspect-ratio:9/16;border-radius:1.25rem;overflow:hidden;background:#2A2760;box-shadow:0 0 0 1px var(--line)}
+.pic916 img{width:100%;height:100%;object-fit:cover}
+.f916 .label{max-width:30rem}
+.still1 .pic{position:relative;aspect-ratio:1/1;border-radius:1.25rem;overflow:hidden;background:#2A2760;margin:0 calc(-1 * var(--m))}
+@media (max-width:35.99rem){.still1 .pic{border-radius:0}}
+@media (min-width:36rem){.still1 .pic{margin:0}}
+.still1 img{width:100%;height:100%;object-fit:cover}
+.still1 .lab.tl{position:absolute;left:.75rem;top:.75rem}
+.sets{margin:.5rem 0 0;display:grid;gap:0}
+.sets div{display:grid;grid-template-columns:5.5rem 1fr;gap:.75rem;padding:.5rem 0;border-top:1px solid var(--line)}
+.sets dt{font:800 1rem/1.4 var(--display)}
+.sets dd{margin:0;color:var(--sec);font-size:1rem;line-height:1.4}
+.intro{max-width:40rem}
+.ex-plans{display:grid;gap:.75rem;margin-top:1.25rem}
+.ex-plans .plan{padding:1rem 1.125rem;border-radius:1.25rem;background:var(--card);border:1px solid var(--line)}
+.ex-plans .plan h3{margin:0 0 .25rem}
+.ex-plans dl{margin:0}
+.ex-plans dl div{padding:.5rem 0;border-top:1px solid var(--line)}
+.ex-plans dt{font:800 1.1875rem/1.3 var(--display)}
+.ex-plans dd{margin:0;color:var(--sec);font-size:1rem;line-height:1.45}
+.plans-fine{margin-top:1.25rem;max-width:44rem;padding-top:.75rem;border-top:2px solid var(--text)}
+.plans-fine p{font-size:1rem;color:var(--sec);margin:0 0 .625rem}
+.plans-fine>p:first-child{color:var(--text);font-weight:700}
+.cancel{display:flex;flex-direction:column}
+.os-android .cancel .c-and{order:-1}
+.ex-band{background:#E7C547;color:#151244;padding:2.5rem 0}
+.ex-band h2{color:#151244}
+.ex-band p{color:#151244;max-width:40rem}
+.ex-band a{color:#151244}
+.ex-band :focus-visible{outline-color:#151244}
+.ex-band .checks{margin:0 0 1rem}
+.ex-band .checks li{color:#151244}
+.ex-band .checks li::before{border-color:#151244}
+.ex-note{font-size:1rem;color:var(--sec);margin:1.5rem 0 0;max-width:44rem}
+.ex-band+.wrap+.newsletter,.ex .ex-note+*{margin-top:0}
+.ex-learn .crumbs{margin:.5rem 0 0}
+.ex-learn h1{margin-top:.25rem}
+.ex-learn .answer{font-size:1.1875rem;line-height:1.55;margin:0 0 1rem;max-width:40rem}
+.l-after{padding-bottom:1rem}
+.cross{margin:.5rem 0 0!important}
+.cross a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:700}
+.lead2{font-weight:700}
+.discs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:1.25rem 0 .75rem;max-width:30rem}
+.disc{display:flex;flex-direction:column;align-items:center;gap:.375rem;padding:.25rem;border:0;background:none;color:var(--text);font:800 1.0625rem/1.2 var(--display);cursor:pointer;border-radius:1rem}
+.d-pic{position:relative;display:block;width:100%;aspect-ratio:1/1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px var(--card),0 0 0 4px var(--line);transition:box-shadow .12s ease-out,transform .12s ease-out}
+.disc:active .d-pic{transform:translateY(2px)}
+.disc[aria-pressed=true] .d-pic{box-shadow:0 0 0 3px var(--card),0 0 0 6px var(--text)}
+.d-pic>span,.d-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.d-dog{opacity:0;transition:opacity .32s var(--ease)}
+.toy.dog .d-dog{opacity:1}
+.d-v{display:inline-flex;align-items:center;gap:.25rem;padding:.125rem .625rem;border-radius:999px;background:var(--soft);font-size:1rem;opacity:0;transform:translateY(16px);transition:opacity .32s var(--ease),transform .32s var(--ease)}
+.d-v.ok{background:var(--lime);color:#151244}
+.toy.dog .d-v{opacity:1;transform:none}
+.toy.dog .disc:nth-child(2) .d-v{transition-delay:40ms}
+.toy.dog .disc:nth-child(3) .d-v{transition-delay:80ms}
+.toy-fb{min-height:1.5em;max-width:40rem}
+.toy-fb:empty{display:none}
+.toy-fb.in{animation:zl-rise .32s var(--ease) both}
+.toy-fb b{font-family:var(--display);font-weight:800}
+@keyframes zl-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.ex-learn .srcs{padding:0}
+.rise{opacity:0;transform:translateY(16px)}
+.rise.risen{opacity:1;transform:none;transition:opacity .32s var(--ease),transform .32s var(--ease)}
+@media (prefers-reduced-motion:reduce){
+.rise{transform:none}.rise.risen{transition:opacity .12s linear}
+.door,.tab,.d-dog,.d-v,.toy.dog .d-v{transition:none!important}
+.d-v{transform:none}.toy-fb.in{animation:none}
+::view-transition-group(cbplate){animation:none}
+}
+@media (min-width:60rem){
+.ex{--m:2.5rem;font-size:1.1875rem}
+.ex h1{font-size:3.25rem;margin-top:2rem}
+.ex h2{font-size:2.375rem}
+.ex h3{font-size:1.375rem}
+.ex .label,.ex .fine,.plans-fine p,.ex-plans dd,.sets dd,.ex-note{font-size:1rem}
+.ex-sect,.ex-band{padding:4rem 0}
+.ex-grid,.hero-demo,.l-hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:4rem;align-items:center}
+.ex-hero{padding:1.5rem 0 4rem}
+.hero-demo .split{height:min(720px,calc(100vh - 9rem));min-height:480px}
+.l-hero{grid-template-areas:"top plate" "after plate";align-items:start;padding-bottom:3rem}
+.l-top{grid-area:top;align-self:end}.l-hero .ex-plate{grid-area:plate}.l-after{grid-area:after}
+.l-hero .split{height:min(720px,calc(100vh - 11rem));min-height:480px}
+.ex-soft .ex-grid,.ex-gold .ex-grid{align-items:start}
+.cb-demo .split{aspect-ratio:auto;height:min(560px,calc(100vh - 14rem))}
+.ball{grid-template-areas:"h grid" "ans grid";align-items:start}
+.ball:has(>.photo-todo){grid-template-areas:"h todo" "ans grid"}.ball>.photo-todo{grid-area:todo;align-self:end}
+.ball>h2{grid-area:h;align-self:end}.ball .grid4{grid-area:grid;margin:0;max-width:720px}.ball-ans{grid-area:ans}
+.pic916{width:min(100%,22rem)}
+.f916{justify-self:center}
+.still1 .pic{max-height:720px}
+.ex-plans{grid-template-columns:repeat(3,1fr);gap:1rem}
+.ex-band .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:4rem;align-items:center}
+.ex-band .wrap>*{grid-column:1}
+.ex-band .badgerow{grid-column:2;grid-row:1/span 4;justify-content:flex-end}
+}
+@media (max-width:24.9rem){.door{font-size:1rem;padding:.375rem .375rem;gap:.25rem}}
+.ex-sect>.wrap>.ex-copy,.toy{max-width:44rem}</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"How do dogs see?","description":"Your dog sees blues and yellows, but reds and greens look alike to them. Fine detail looks softer than it does to you, about 20/75 against 20/20, and they’re quick to notice movement.","inLanguage":"en","datePublished":"2026-11-14","dateModified":"2026-12-03","author":{"@type":"Person","name":"Xavi Heras"},"publisher":{"@type":"Person","name":"Xavi Heras"},"image":"https://xaviheras.github.io/zoolens/og/dogs-en.jpg","mainEntityOfPage":"https://xaviheras.github.io/zoolens/how-dogs-see/","mentions":{"@type":"MobileApplication","@id":"https://xaviheras.github.io/zoolens/#app","name":"Zoolens"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Zoolens","item":"https://xaviheras.github.io/zoolens/"},{"@type":"ListItem","position":2,"name":"How dogs see","item":"https://xaviheras.github.io/zoolens/how-dogs-see/"}]}]</script>
+<script type="application/json" id="zl">{"lang":"en","img":"../img/","assets":"../assets/","t":{"working":"Working, in this tab…","done":"Done. Nothing left this tab.","camOn":"Camera on. The picture stays in this tab; nothing is recorded or sent.","camBlocked":"The camera is blocked. You can allow it in your browser’s settings, or drag the line on the photo instead.","noCam":"No camera here? Drag the line on the photo instead.","heic":"This browser can’t open HEIC photos. Try a JPEG or PNG.","badFile":"That file isn’t an image this browser can open. Try a JPEG or PNG.","camPaused":"Camera stopped to save battery.","camRestart":"Start it again","premiumNote":"Mantis shrimp is Premium, so here it’s a still. On your own picture you can try Dog, Cat and Bee.","stays":"Your picture stays in this browser tab. Nothing is recorded or sent.","dogStill":"Dogs notice movement: in the app, moving things stay sharp; in a still photo nothing moves, so the view is a little dimmer and softer.","blurNote":"Blur is exaggerated so it shows on a screen.","likeItNone":"Like it? The app does this live, with 35 more animals.","likeIt":"Like it? The app does this live, with 35 more animals. Tell me when it’s out","yourPhoto":"Your photo, split: your eyes on the left, the animal’s on the right.","yourCam":"Your camera, split: your eyes on the left, the animal’s on the right.","yourEyes":"Your eyes","markLine":"Zoolens · a simulation","shareText":"Seen through animal eyes with Zoolens","camWhy":"To show your camera as %s might see it, your browser will ask for the camera. The picture stays in this tab. Nothing is recorded or sent.","months":["Newborn","1 month","2 months","3 months","4 months","5 months","6 months","7 months","8 months","9 months","10 months","11 months","12 months"]},"eyes":{"dog":{"name":"Dog","who":"a dog","scene":"dog","lab":"Dog \u003cspan class=\"free\">Free\u003c/span>","cap":"\u003cb>Dog\u003c/b> · Reds and greens look alike; blues and yellows stay.","aria":"Compare your eyes with a dog’s","vt":"%d% dog view","vis":"Dog vision","file":"zoolens-dog-vision.jpg","premium":false,"alt":"Right: the same photo with Zoolens’s Dog effect: the red ball fades towards the colour of the grass."}},"scenes":{"dog":{"alt":"Left: the photo as people see it, a white puppy holding a red ball on clover."},"flowers":{"alt":"Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies."},"chart":{"alt":"Left: a pie chart with red, green, blue and orange slices, as most people see it."},"face":{"alt":"Left: a face as people see it."}},"signup":"none","social":false}</script>
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
@@ -609,90 +804,51 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <a class="pill solid" href="#get" data-get>Get it free</a>
  </nav>
 </div></header>
-<main id="main">
+<main id="main" class="ex ex-learn">
 <div class="wrap">
  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Zoolens</a> › <span aria-current="page">How dogs see</span></nav>
- <h1>How do dogs see? Try it with your camera</h1>
- <p class="answer">Your dog sees blues and yellows, but reds and greens look alike to them. Fine detail looks softer than it does to you, about 20/75 against 20/20, and they notice movement straight away.</p>
- <div class="topic" id="demo" data-topic data-demo data-eyes="dog" data-sweep data-facing="environment">
-  <div class="stage-col"><div class="split" data-split data-scene="dog" data-vt="%d% dog view">
- <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../img/dog-dog-sq.avif"><source type="image/webp" srcset="../img/dog-dog-sq.webp"><img src="../img/dog-dog-sq.jpg" width="800" height="800" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-human-p45.jpg"><source type="image/avif" srcset="../img/dog-human-sq.avif"><source type="image/webp" srcset="../img/dog-human-sq.webp"><img src="../img/dog-human-sq.jpg" width="800" height="800" alt="Left: the photo as people see it, a white puppy holding a red ball on clover. Right: the same photo with Zoolens’s Dog effect: the red ball fades towards the colour of the grass." fetchpriority="high" decoding="async"></picture></div></div>
- <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Dog <span class="free">Free</span></span>
- <div class="ctl line" aria-hidden="true"></div><div class="ctl ring" aria-hidden="true"></div>
- <div class="ctl handle" data-handle role="slider" tabindex="0" aria-label="Compare your eyes with a dog’s" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" aria-valuetext="60% dog view"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16c3.2-5.2 7.4-7.8 12.5-7.8S25.3 10.8 28.5 16c-3.2 5.2-7.4 7.8-12.5 7.8S6.7 21.2 3.5 16z"/><circle cx="16" cy="16" r="4.2" fill="currentColor" stroke="none"/><path d="M1.5 9.5 0 16l1.5 6.5M30.5 9.5 32 16l-1.5 6.5" stroke-width="1.6"/></svg></div>
-</div></div>
-  <div class="flow">
-   <div class="ctlbox">
-    <p class="cap" data-cap aria-live="polite"><b>Dog</b> · Reds and greens look alike; blues and yellows stay.</p>
-    <div class="bar" data-trybar><button type="button" class="btn" data-cam><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8h3.5l1.8-2.5h7.4L17.5 8H21v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg>Try it with your camera</button></div>
-<div class="bar" data-resbar hidden><button type="button" class="btn" data-act="share" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/></svg>Share</button><button type="button" class="btn" data-act="save"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14"/></svg>Save picture</button><button type="button" class="btn ghost" data-act="flip" data-camonly hidden>Flip camera</button><button type="button" class="btn ghost" data-act="stopcam" data-camonly hidden>Stop camera</button><button type="button" class="btn ghost" data-act="back">Back to the sample</button></div>
-<p class="note" data-note aria-live="polite"></p>
-<input type="file" accept="image/*" class="sr" tabindex="-1" aria-hidden="true">
-    <p class="fine pnote">A simulation based on vision research, not an exact picture of what your dog sees. The blur is exaggerated so it shows on a screen.</p>
-   </div>
-   <aside class="bridge"><p>In the app you see it live with your dog in front of you, and you can record it on video. Dog is free.</p><div class="stores">
- <p class="badges"><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a> <a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a></p>
- <p class="also also-ios">Also available on <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">Also available on <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
-</div></aside>
-<section class="q" data-fx="" aria-labelledby="q0">
-  <div class="txt">
-   <div class="core">
-   <h2 id="q0">What colours can dogs see?</h2>
-   <p>They don’t see in black and white. They have two kinds of colour cones, and you have three: blues and yellows come through, but reds and greens get mixed up. Drag the line to compare.</p></div>
-   <p>And in people? Try the <a href="../color-blind-simulator/">colour-blind simulator</a>.</p>
-  </div>
- </section>
-<section class="q" data-fx="ring" aria-labelledby="q1">
-  <div class="still" aria-hidden="true"><div class="split static ring-on" data-split data-scene="dog">
- <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../img/dog-dog-sq.avif"><source type="image/webp" srcset="../img/dog-dog-sq.webp"><img src="../img/dog-dog-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-human-p45.jpg"><source type="image/avif" srcset="../img/dog-human-sq.avif"><source type="image/webp" srcset="../img/dog-human-sq.webp"><img src="../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
- <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Dog <span class="free">Free</span></span>
- <div class="ctl line" aria-hidden="true"></div><div class="ctl ring" aria-hidden="true"></div>
-</div></div>
-  <div class="txt">
-   <div class="core">
-   <h2 id="q1">Which toy colour is easiest for a dog to see?</h2>
-   <p>A blue or yellow one is likely to stand out more. On grass, a red ball almost disappears for a dog, because red and green look alike.</p></div>
-   <p class="sr">The puppy photo with a ring around the red ball: on the dog’s side, the ball is close to the colour of the grass.</p>
-  </div>
- </section>
-<section class="q" data-fx="zoom" aria-labelledby="q2">
-  <div class="still" aria-hidden="true"><div class="split static zoom-on" data-split data-scene="dog">
- <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-dog-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-dog-p45.jpg"><source type="image/avif" srcset="../img/dog-dog-sq.avif"><source type="image/webp" srcset="../img/dog-dog-sq.webp"><img src="../img/dog-dog-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/dog-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/dog-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/dog-human-p45.jpg"><source type="image/avif" srcset="../img/dog-human-sq.avif"><source type="image/webp" srcset="../img/dog-human-sq.webp"><img src="../img/dog-human-sq.jpg" width="800" height="800" alt="" loading="lazy" decoding="async"></picture></div></div>
+ <div class="demo l-hero" id="demo" data-demo data-sweep data-facing="environment" data-eyes="dog" data-fixed-scene="flowers" data-caps="{&quot;dog&quot;:&quot;&lt;b&gt;Dog&lt;/b&gt; · Drag the line. The red poppies sink into the grass; the blue cornflowers stay blue. Dogs don’t see in black and white.&quot;}">
+  <div class="l-top"><h1>How do dogs see?</h1><p class="answer">Your dog sees blues and yellows, but reds and greens look alike to them. Fine detail looks softer than it does to you, about 20/75 against 20/20, and they’re quick to notice movement.</p></div>
+  <div class="ex-plate">
+   <p class="photo-todo"><b>Foto nueva F6</b> · Portada de «Cómo ven los perros». Un perro corriendo hacia la cámara sobre el césped con un juguete en la boca. Distinta de la portada de inicio. Horizontal, perro en el centro.</p>
+   <div class="split" data-split data-scene="flowers" data-mob="hero" data-vt="%d% dog view" style="--x:50">
+ <div data-layers><div class="lyr animal"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-dog-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-dog-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-dog-p45.jpg"><source type="image/avif" srcset="../img/flowers-dog-hero.avif"><source type="image/webp" srcset="../img/flowers-dog-hero.webp"><img src="../img/flowers-dog-hero.jpg" width="1120" height="840" alt="" fetchpriority="high" decoding="async"></picture></div><div class="lyr plain"><picture><source media="(min-width: 960px)" type="image/avif" srcset="../img/flowers-human-p45.avif"><source media="(min-width: 960px)" type="image/webp" srcset="../img/flowers-human-p45.webp"><source media="(min-width: 960px)" srcset="../img/flowers-human-p45.jpg"><source type="image/avif" srcset="../img/flowers-human-hero.avif"><source type="image/webp" srcset="../img/flowers-human-hero.webp"><img src="../img/flowers-human-hero.jpg" width="1120" height="840" alt="Left: meadow flowers as people see them, red poppies, blue cornflowers and daisies. Right: the same meadow through the Dog effect: the poppies turn olive like the grass, and the cornflowers stay blue." fetchpriority="high" decoding="async"></picture></div></div>
  <span class="ctl lab lab-l">Your eyes</span><span class="ctl lab lab-r">Dog <span class="free">Free</span></span>
  <div class="ctl line" aria-hidden="true"></div>
-</div></div>
-  <div class="txt">
-   <div class="core">
-   <h2 id="q2">How sharp is a dog’s sight?</h2>
-   <p>About 20/75. What you can make out from 75 feet (23 m), a dog has to see from 20 feet (6 m). The picture zooms in on the face so you can see the difference.</p></div>
-   <p class="sr">The puppy’s face, zoomed in: sharp on your side, softer on the dog’s side.</p>
-  </div>
- </section>
-<section class="q" data-fx="demo" aria-labelledby="q3">
-  <div class="txt">
-   <div class="core">
-   <h2 id="q3">How might your dog see you?</h2>
-   <p>Stand in front of the camera and see yourself through their eyes. The picture stays in this tab: nothing is recorded or sent.</p></div>
-   <div class="row qbtn"><button type="button" class="btn ghost" data-cam="demo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8h3.5l1.8-2.5h7.4L17.5 8H21v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg>Try it with your camera</button></div><p>Move around: moving things stay sharp, as in the app.</p>
-  </div>
- </section>
+ <div class="ctl handle" data-handle role="slider" tabindex="0" aria-label="Compare your eyes with a dog’s" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% dog view"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16c3.2-5.2 7.4-7.8 12.5-7.8S25.3 10.8 28.5 16c-3.2 5.2-7.4 7.8-12.5 7.8S6.7 21.2 3.5 16z"/><circle cx="16" cy="16" r="4.2" fill="currentColor" stroke="none"/><path d="M1.5 9.5 0 16l1.5 6.5M30.5 9.5 32 16l-1.5 6.5" stroke-width="1.6"/></svg></div>
+</div>
+   <div class="bar" data-trybar></div>
+<div class="bar" data-resbar hidden><button type="button" class="btn" data-act="share" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/></svg>Share</button><button type="button" class="btn" data-act="save"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14"/></svg>Save picture</button><button type="button" class="btn ghost" data-act="flip" data-camonly hidden>Flip camera</button><button type="button" class="btn ghost" data-act="back">Stop camera</button></div>
+<p class="note" data-note aria-live="polite"></p>
+<input type="file" accept="image/*" class="sr" tabindex="-1" aria-hidden="true">
   </div>
  </div>
- <div class="after">
-  <section class="q"><h2>Do dogs notice movement?</h2><p>A lot. Things that move jump out at them; still things, much less. That’s why, in the app and with the camera here, moving things stay sharp and still things look a little dull. In a still photo nothing moves, so the whole picture shows the still view.</p></section><section class="q"><h2>How do dogs see at night?</h2><p>Better than you, though no one knows exactly how much. They have lots of rods, the cells that work in dim light, and behind the retina a layer that reflects light, the tapetum lucidum: it’s what makes their eyes shine in flash photos. The Dog view on this page doesn’t simulate the dark; in the app, the <a href="../how-cats-see/">Cat view</a> does.</p></section><section class="q"><h2>How this works</h2><p>The demo uses the same colour maths as Zoolens. The dog’s colours come from one setting of a general colour-vision model (Machado and others, 2009): the green-blind (deuteranopia) setting, applied in linear light. The blur comes from the 20/75 figure and is exaggerated 3.5 times so it shows on a screen. Everything happens in this tab: once the demo has started, you can turn on airplane mode and it still works.</p></section>
-  <section class="q srcs"><details><summary>Sources (5)</summary><ol class="sources"><li>Neitz J, Geist T, Jacobs GH (1989). Color vision in the dog. <i>Visual Neuroscience</i> 3(2):119-125. <a href="https://doi.org/10.1017/S0952523800004430">doi.org/10.1017/S0952523800004430</a></li><li>Miller PE, Murphy CJ (1995). Vision in dogs. <i>JAVMA</i> 207(12):1623-1634. <a href="https://pubmed.ncbi.nlm.nih.gov/7493905/">pubmed.ncbi.nlm.nih.gov/7493905/</a></li><li>University of Wisconsin–Madison News, “Curiosities: How well do dogs see at night?” (18 July 2007). <a href="https://news.wisc.edu/?p=10957">news.wisc.edu/?p=10957</a></li><li>American Kennel Club, “Can Dogs See in the Dark?”. <a href="https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/">www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/</a></li><li>Machado GM, Oliveira MM, Fernandes LAF (2009). A physiologically-based model for simulation of color vision deficiency. <i>IEEE TVCG</i> 15(6):1291-1298. <a href="https://doi.org/10.1109/TVCG.2009.113">doi.org/10.1109/TVCG.2009.113</a></li></ol></details></section>
- </div>
 </div>
-<section class="band band-gold" aria-labelledby="close-h"><div class="wrap"><div class="closing">
- <h2 id="close-h">Want to try it on your phone?</h2>
- <div class="signup" id="get">
- <p class="status">Free on the App Store and Google Play</p>
- <div class="stores">
- <p class="badges"><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a> <a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a></p>
- <p class="also also-ios">Also available on <a href="https://play.google.com/store/apps" rel="noopener">Android</a></p><p class="also also-and">Also available on <a href="https://www.apple.com/app-store/" rel="noopener">iPhone</a></p>
- <div class="qr"><svg viewBox="0 0 41 41" width="112" height="112" aria-hidden="true" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM27 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM33 4h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM36 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM18 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM13 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM33 6h1v1h-1zM34 6h1v1h-1zM36 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM22 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM33 7h1v1h-1zM34 7h1v1h-1zM36 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM26 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM36 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM28 9h1v1h-1zM30 9h1v1h-1zM36 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM33 10h1v1h-1zM34 10h1v1h-1zM35 10h1v1h-1zM36 10h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM26 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM30 12h1v1h-1zM33 12h1v1h-1zM35 12h1v1h-1zM36 12h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM33 13h1v1h-1zM34 13h1v1h-1zM36 13h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM29 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM35 14h1v1h-1zM36 14h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM30 15h1v1h-1zM31 15h1v1h-1zM33 15h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM14 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM32 16h1v1h-1zM33 16h1v1h-1zM35 16h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM24 17h1v1h-1zM28 17h1v1h-1zM31 17h1v1h-1zM34 17h1v1h-1zM35 17h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM34 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM29 19h1v1h-1zM30 19h1v1h-1zM32 19h1v1h-1zM33 19h1v1h-1zM34 19h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM32 20h1v1h-1zM34 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM8 21h1v1h-1zM11 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM33 21h1v1h-1zM35 21h1v1h-1zM36 21h1v1h-1zM5 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM30 22h1v1h-1zM31 22h1v1h-1zM32 22h1v1h-1zM34 22h1v1h-1zM35 22h1v1h-1zM4 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM9 23h1v1h-1zM12 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM29 23h1v1h-1zM30 23h1v1h-1zM32 23h1v1h-1zM36 23h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM23 24h1v1h-1zM25 24h1v1h-1zM33 24h1v1h-1zM34 24h1v1h-1zM36 24h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM16 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM27 25h1v1h-1zM30 25h1v1h-1zM34 25h1v1h-1zM36 25h1v1h-1zM7 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM17 26h1v1h-1zM19 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM34 26h1v1h-1zM35 26h1v1h-1zM36 26h1v1h-1zM5 27h1v1h-1zM6 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM17 27h1v1h-1zM19 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM4 28h1v1h-1zM7 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM12 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM20 29h1v1h-1zM23 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM32 29h1v1h-1zM33 29h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM18 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM23 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM13 31h1v1h-1zM17 31h1v1h-1zM18 31h1v1h-1zM19 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM27 31h1v1h-1zM28 31h1v1h-1zM32 31h1v1h-1zM33 31h1v1h-1zM34 31h1v1h-1zM35 31h1v1h-1zM36 31h1v1h-1zM4 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM15 32h1v1h-1zM17 32h1v1h-1zM18 32h1v1h-1zM19 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM27 32h1v1h-1zM28 32h1v1h-1zM29 32h1v1h-1zM30 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1zM34 32h1v1h-1zM35 32h1v1h-1zM4 33h1v1h-1zM6 33h1v1h-1zM7 33h1v1h-1zM8 33h1v1h-1zM10 33h1v1h-1zM12 33h1v1h-1zM16 33h1v1h-1zM17 33h1v1h-1zM20 33h1v1h-1zM21 33h1v1h-1zM23 33h1v1h-1zM26 33h1v1h-1zM27 33h1v1h-1zM31 33h1v1h-1zM33 33h1v1h-1zM34 33h1v1h-1zM36 33h1v1h-1zM4 34h1v1h-1zM6 34h1v1h-1zM7 34h1v1h-1zM8 34h1v1h-1zM10 34h1v1h-1zM12 34h1v1h-1zM14 34h1v1h-1zM15 34h1v1h-1zM17 34h1v1h-1zM18 34h1v1h-1zM19 34h1v1h-1zM20 34h1v1h-1zM21 34h1v1h-1zM24 34h1v1h-1zM28 34h1v1h-1zM30 34h1v1h-1zM31 34h1v1h-1zM33 34h1v1h-1zM4 35h1v1h-1zM10 35h1v1h-1zM18 35h1v1h-1zM21 35h1v1h-1zM23 35h1v1h-1zM26 35h1v1h-1zM27 35h1v1h-1zM28 35h1v1h-1zM29 35h1v1h-1zM30 35h1v1h-1zM31 35h1v1h-1zM32 35h1v1h-1zM36 35h1v1h-1zM4 36h1v1h-1zM5 36h1v1h-1zM6 36h1v1h-1zM7 36h1v1h-1zM8 36h1v1h-1zM9 36h1v1h-1zM10 36h1v1h-1zM12 36h1v1h-1zM13 36h1v1h-1zM15 36h1v1h-1zM16 36h1v1h-1zM17 36h1v1h-1zM20 36h1v1h-1zM21 36h1v1h-1zM22 36h1v1h-1zM25 36h1v1h-1zM26 36h1v1h-1zM27 36h1v1h-1zM29 36h1v1h-1zM32 36h1v1h-1zM34 36h1v1h-1z" fill="#151244"/></svg><p>Scan it with your phone to get the app.</p></div>
-</div>
-</div>
+<section class="ex-sect" aria-labelledby="toy-h"><div class="wrap"><div class="toy" data-toy>
+ <h2 id="toy-h">Which toy colour is easiest for a dog to see?</h2><p>Tap the one you think a dog spots first on the grass.</p>
+ <div class="discs" role="group" aria-label="Three toy colours"><button type="button" class="disc" data-ok="0" aria-pressed="false"><span class="d-pic"><span class="d-you"><picture><source type="image/avif" srcset="../img/dog-human-disc.avif"><source type="image/webp" srcset="../img/dog-human-disc.webp"><img src="../img/dog-human-disc.jpg" width="280" height="280" alt="" loading="lazy" decoding="async"></picture></span><span class="d-dog"><picture><source type="image/avif" srcset="../img/dog-dog-disc.avif"><source type="image/webp" srcset="../img/dog-dog-disc.webp"><img src="../img/dog-dog-disc.jpg" width="280" height="280" alt="" loading="lazy" decoding="async"></picture></span></span><span class="d-name">Red</span><span class="d-v">Sinks</span></button><button type="button" class="disc" data-ok="1" aria-pressed="false"><span class="d-pic"><span class="d-you"><picture><source type="image/avif" srcset="../img/flowers-human-disc.avif"><source type="image/webp" srcset="../img/flowers-human-disc.webp"><img src="../img/flowers-human-disc.jpg" width="280" height="280" alt="" loading="lazy" decoding="async"></picture></span><span class="d-dog"><picture><source type="image/avif" srcset="../img/flowers-dog-disc.avif"><source type="image/webp" srcset="../img/flowers-dog-disc.webp"><img src="../img/flowers-dog-disc.jpg" width="280" height="280" alt="" loading="lazy" decoding="async"></picture></span></span><span class="d-name">Blue</span><span class="d-v ok"><svg class="tk" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Stands out</span></button><button type="button" class="disc" data-ok="1" aria-pressed="false"><span class="d-pic"><span class="d-you"><picture><source type="image/avif" srcset="../img/flowers-human-cham.avif"><source type="image/webp" srcset="../img/flowers-human-cham.webp"><img src="../img/flowers-human-cham.jpg" width="280" height="280" alt="" loading="lazy" decoding="async"></picture></span><span class="d-dog"><picture><source type="image/avif" srcset="../img/flowers-dog-cham.avif"><source type="image/webp" srcset="../img/flowers-dog-cham.webp"><img src="../img/flowers-dog-cham.jpg" width="280" height="280" alt="" loading="lazy" decoding="async"></picture></span></span><span class="d-name">Yellow</span><span class="d-v ok"><svg class="tk" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Stands out</span></button></div>
+ <p class="toy-fb" data-fb tabindex="-1" aria-live="polite"></p>
+ <p data-reveal-row><button type="button" class="linkbtn" data-reveal>Show the dog’s view</button></p>
+ <p class="photo-todo"><b>Foto nueva F7</b> · Juego de los juguetes. El mismo juguete (pelota o disco) en rojo, en azul y en amarillo, cada uno sobre el mismo césped y con la misma luz: 3 fotos cuadradas.</p>
+ <template data-msg="ok"><b>Yes.</b> A blue or yellow one is likely to stand out more for a dog.</template><template data-msg="no"><b>Not this one.</b> On grass, a red ball almost disappears for a dog, because red and green look alike.</template><template data-msg="plain">A blue or yellow one is likely to stand out more. On grass, a red ball almost disappears for a dog, because red and green look alike.</template>
+</div></div></section>
+<section class="ex-sect" aria-labelledby="know-h"><div class="wrap"><div class="ex-copy">
+ <h2 id="know-h">How do we know?</h2><p>Vision research finds that dogs have two kinds of colour cone, and people have three (<a href="https://doi.org/10.1017/S0952523800004430">Neitz, Geist &amp; Jacobs, 1989</a>).</p>
+</div></div></section>
+<section class="ex-sect" aria-labelledby="cam-h"><div class="wrap"><div class="ex-copy">
+ <h2 id="cam-h">Point it at your dog</h2><p class="lead2">In the free app it’s live, and you can keep the photo or the video to send to anyone: your own dog, through their eyes.</p><p>On a phone this opens the back camera, so you see your dog, not yourself. The picture stays in this tab: nothing is recorded or sent.</p>
+ <p><button type="button" class="btn gold" data-camgo="demo" data-on="Try it on your dog" data-off="Stop camera"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8h3.5l1.8-2.5h7.4L17.5 8H21v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg><span>Try it on your dog</span></button></p>
+ <p class="note" data-note-for="demo" aria-live="polite"></p>
+</div></div></section>
+<section class="ex-band" id="get" aria-labelledby="adds-h"><div class="wrap">
+ <h2 id="adds-h">What the free app adds</h2><ul class="checks"><li>Your own dog through their eyes, live, wherever you point it.</li><li>Photos and videos saved with the effect.</li><li>Dog, Cat, Bee and 12 human views, free.</li><li>No ads, no account.</li></ul><p>Free on the App Store and Google Play.</p><p class="badgerow"><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a></p>
+</div></section>
+<section class="ex-sect" aria-labelledby="more-h"><div class="wrap"><div class="ex-copy">
+ <h2 id="more-h">More about a dog’s eyes</h2>
+ <h3>How sharp is a dog’s sight?</h3><p>About 20/75. What you can make out from 75 feet (23 m), a dog has to see from 20 feet (6 m).</p>
+ <h3>Do dogs notice movement?</h3><p>Yes, they’re quick to notice things that move. That’s why, in the app, moving things stay sharp and still things look a little dull. In a still photo nothing moves, so the whole picture shows the still view.</p>
+ <h3>How do dogs see at night?</h3><p>Better than you, though no one knows exactly how much. They have lots of rods, the cells that work in dim light, and behind the retina a layer that reflects light, the tapetum lucidum: it’s what makes their eyes shine in flash photos. The Dog view on this page doesn’t simulate the dark; in the app, the <a href="../how-cats-see/">Cat view</a> does.</p>
+ <section class="q srcs"><details><summary>Sources (5)</summary><ol class="sources"><li>Neitz J, Geist T, Jacobs GH (1989). Color vision in the dog. <i>Visual Neuroscience</i> 3(2):119-125. <a href="https://doi.org/10.1017/S0952523800004430">doi.org/10.1017/S0952523800004430</a></li><li>Miller PE, Murphy CJ (1995). Vision in dogs. <i>JAVMA</i> 207(12):1623-1634. <a href="https://pubmed.ncbi.nlm.nih.gov/7493905/">pubmed.ncbi.nlm.nih.gov/7493905/</a></li><li>University of Wisconsin–Madison News, “Curiosities: How well do dogs see at night?” (18 July 2007). <a href="https://news.wisc.edu/?p=10957">news.wisc.edu/?p=10957</a></li><li>American Kennel Club, “Can Dogs See in the Dark?”. <a href="https://www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/">www.akc.org/expert-advice/lifestyle/can-dogs-see-in-the-dark/</a></li><li>Machado GM, Oliveira MM, Fernandes LAF (2009). A physiologically-based model for simulation of color vision deficiency. <i>IEEE TVCG</i> 15(6):1291-1298. <a href="https://doi.org/10.1109/TVCG.2009.113">doi.org/10.1109/TVCG.2009.113</a></li></ol></details></section>
 </div></div></section>
 </main>
 <section class="newsletter" id="newsletter" aria-labelledby="email-2-h" data-signup><div class="wrap">
@@ -705,8 +861,7 @@ h1{hyphens:manual;-webkit-hyphens:manual}
   <p class="fine" id="email-2-how">We only use your email to send you the newsletter. <a href="../privacy/#newsletter-data">How we handle your email</a></p>
  </form>
  <div class="done" data-done tabindex="-1" role="status" hidden>
-  <p><strong>Almost done:</strong> check your inbox and confirm with the link we just emailed to <span data-addr></span>.</p>
-  <p class="fine">Nothing after a few minutes? Look in your spam folder.</p>
+  <p>Thanks. The newsletter hasn’t started yet, so nothing was sent and your address wasn’t saved.</p>
   <button type="button" class="linkbtn" data-again>Use another address</button>
  </div>
 </div></section>
@@ -721,16 +876,22 @@ h1{hyphens:manual;-webkit-hyphens:manual}
  <nav class="f-links" aria-label="Learn"><span class="f-h">Learn</span><span class="f-list"><a href="../how-dogs-see/">How dogs see</a> <a href="../how-cats-see/">How cats see</a> <a href="../how-bees-see/">How bees see</a> <a href="../color-blind-simulator/">Colour-blind simulator</a> <a href="../how-babies-see/">How babies see</a> <a href="../how-fish-see/">How fish see</a> <a href="../how-birds-see/">How birds see</a> <a href="../how-animals-see/">How animals see</a> <a href="../blog/">Blog</a></span></nav>
  <nav class="f-links" aria-label="Zoolens"><span class="f-h">Zoolens</span><span class="f-list"><a href="../for-teachers/">For teachers</a> <a href="../press/">Press</a> <a href="../support/">Support</a> <a href="../privacy/">Privacy</a> <a href="../terms/">Terms of use</a></span></nav>
 </div></footer>
-<div class="getbar" data-getbar hidden><p><strong>Zoolens</strong> · Free</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Close">×</button></div>
-<script>(function(){var d=document,r=d.documentElement,os=/os-ios/.test(r.className)?'ios':/os-android/.test(r.className)?'android':'';
+<div class="getbar dock" data-getbar hidden><p>Free · No account · No ads</p><a class="b-ios" href="https://www.apple.com/app-store/" rel="noopener"><img src="../assets/stores/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a><a class="b-and" href="https://play.google.com/store/apps" rel="noopener"><img src="../assets/stores/google-play-en.webp" alt="Get it on Google Play" width="135" height="40"></a><button type="button" class="x" data-getbar-x aria-label="Close">×</button></div>
+<script>(function(){var d=document,r=d.documentElement,os=/os-ios/.test(r.className)?'ios':/os-android/.test(r.className)?'android':'',RM=matchMedia('(prefers-reduced-motion: reduce)');
 if(!d.getElementById('get')){var f=d.getElementById('get-foot');if(f)f.id='get';}
-var g=d.querySelector('[data-get]'),bar=d.querySelector('[data-getbar]');if(!os)return;
-if(g){var a=d.querySelector('.getbar .b-'+(os==='ios'?'ios':'and'));if(a)g.href=a.href;}
-if(!bar)return;var closed=false;try{closed=sessionStorage.getItem('zl-getbar')==='x'}catch(e){}if(closed)return;
-var seen=0,past=false;function upd(){bar.hidden=!(past&&!seen&&!closed);}
-addEventListener('scroll',function(){var p=scrollY>innerHeight*0.9;if(p!==past){past=p;upd();}},{passive:true});
-if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){seen+=e.isIntersecting?1:-1;if(seen<0)seen=0;});upd();});d.querySelectorAll('.stores,#newsletter').forEach(function(el){io.observe(el)});}
-bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('zl-getbar','x')}catch(e){}});})();
+var g=d.querySelector('[data-get]');
+function rows(){return Array.prototype.filter.call(d.querySelectorAll('.badgerow,.stores'),function(x){return x.offsetParent&&!x.closest('.dock')});}
+if(g)g.addEventListener('click',function(e){var all=rows();if(!all.length)return;var hb=d.querySelector('.hdr').getBoundingClientRect().bottom;
+var t=all.filter(function(x){return x.getBoundingClientRect().top>hb+8})[0]||all[all.length-1];e.preventDefault();
+t.scrollIntoView({behavior:RM.matches?'auto':'smooth',block:'center'});var a=Array.prototype.filter.call(t.querySelectorAll('a'),function(x){return x.offsetParent})[0];if(a)setTimeout(function(){a.focus({preventScroll:true})},RM.matches?0:400);});
+var bar=d.querySelector('[data-getbar]');if(!bar||!os)return;
+var closed=false;try{closed=sessionStorage.getItem('zl-getbar')==='x'}catch(e){}if(closed)return;
+r.classList.add('has-dock');bar.hidden=false;var on=false,seen=new Set(),past=false;
+function upd(){var v=past&&!seen.size&&!closed;if(v===on)return;on=v;bar.classList.toggle('on',v);bar.inert=!v;if(v)bar.removeAttribute('aria-hidden');else bar.setAttribute('aria-hidden','true');}
+upd();bar.inert=true;bar.setAttribute('aria-hidden','true');
+addEventListener('scroll',function(){var p=scrollY>innerHeight*0.5;if(p!==past){past=p;upd();}},{passive:true});
+if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);});upd();});d.querySelectorAll('.badgerow,.stores,.plans-fine,#newsletter').forEach(function(el){if(!el.closest('.dock'))io.observe(el)});}
+bar.querySelector('[data-getbar-x]').addEventListener('click',function(){closed=true;upd();r.classList.remove('has-dock');try{sessionStorage.setItem('zl-getbar','x')}catch(e){}var h=d.querySelector('[data-get]');if(h)h.focus({preventScroll:true});});})();
 (function(){var d=document;d.querySelectorAll('[data-dialog]').forEach(function(a){var dl=d.getElementById(a.getAttribute('data-dialog'));if(!dl||!dl.showModal)return;a.addEventListener('click',function(e){e.preventDefault();dl.showModal();});dl.addEventListener('click',function(e){if(e.target===dl||e.target.closest('[data-dialog-close]'))dl.close();});});})();</script>
 </body>
 </html>
