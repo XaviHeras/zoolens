@@ -140,7 +140,7 @@ var demos = [];
 function Demo(el) {
 var d = this; d.el = el; d.split = new Split($('[data-split]', el)); d.ids = el.getAttribute('data-eyes').split(',');
 d.fixed = el.getAttribute('data-fixed-scene') || ''; d.caps = el.hasAttribute('data-caps') ? JSON.parse(el.getAttribute('data-caps')) : {};
-d.eye = d.ids[0]; d.scene = d.fixed || C.eyes[d.eye].scene; d.mode = 'sample'; d.month = Number(el.getAttribute('data-month') || 0);
+d.eye = d.ids[0]; var pt = $('[data-scene-btn][aria-pressed=true]', el); d.scene = d.fixed || (pt && pt.getAttribute('data-scene-btn')) || C.eyes[d.eye].scene; d.mode = 'sample'; d.month = Number(el.getAttribute('data-month') || 0);
 d.notes = $$('[data-note-for="' + el.id + '"]'); d.mob = d.split.el.getAttribute('data-mob') || '';
 var pi = $('.lyr.plain img', d.split.el); d.plainAlt = pi ? pi.alt : '';
 d.cap = $('[data-cap]', el); d.note = $('[data-note]', el); d.chooser = $('.chooser', el); d.tryBar = $('[data-trybar]', el); d.resBar = $('[data-resbar]', el);
