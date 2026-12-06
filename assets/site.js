@@ -130,7 +130,7 @@ Split.prototype.label = function (html) { if (this.labR) { this.labR.innerHTML =
 var demoLoad = null;
 function loadDemo() {
 if (!demoLoad) demoLoad = new Promise(function (res, rej) {
-var s = doc.createElement('script'); s.src = C.assets + 'demo.js'; s.async = true;
+var s = doc.createElement('script'); s.src = C.assets + 'demo.js' + (C.v ? '?v=' + C.v : ''); s.async = true;
 s.onload = function () { res(window.ZLDemo); }; s.onerror = function () { demoLoad = null; rej(); };
 doc.head.appendChild(s);
 });

@@ -133,7 +133,7 @@ return cv;
 var engine = null, cpuLoad = null;
 function cpu() {
 if (!cpuLoad) cpuLoad = new Promise(function (res, rej) {
-var s = doc.createElement('script'); s.src = C.assets + 'demo-cpu.js'; s.onload = function () { res(window.ZLCPU); }; s.onerror = rej; doc.head.appendChild(s);
+var s = doc.createElement('script'); s.src = C.assets + 'demo-cpu.js' + (C.v ? '?v=' + C.v : ''); s.onload = function () { res(window.ZLCPU); }; s.onerror = rej; doc.head.appendChild(s);
 });
 return cpuLoad;
 }
