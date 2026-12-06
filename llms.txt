@@ -43,5 +43,5 @@ The effects are simulations based on vision research, not measurements: ultravio
 - [Press kit](https://xaviheras.github.io/zoolens/press/): Press kit for Zoolens, the camera app for iPhone and Android with 39 animal eyes and 12 human visions: key facts, prices, images, logos and contact.
 - [For teachers](https://xaviheras.github.io/zoolens/for-teachers/): Five primary-school activities on sight, colour and light, each a printable PDF with a teacher’s guide and a pupil worksheet. Uses a free browser demo.
 - [Terms of use](https://xaviheras.github.io/zoolens/terms/): what's free, the plans and their conditions
-- [Support](https://xaviheras.github.io/zoolens/support/): Zoolens help for iPhone and Android: contact, restoring purchases, cancelling a subscription, camera and microphone access, and the demo on this site.
+- [Support](https://xaviheras.github.io/zoolens/support/): Zoolens help for iPhone and Android: contact, restoring purchases, camera and microphone access, the mark on free photos, and the demo on this site.
 - [Privacy](https://xaviheras.github.io/zoolens/privacy/)
